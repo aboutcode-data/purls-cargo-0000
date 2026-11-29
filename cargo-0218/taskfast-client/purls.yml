@@ -19,6 +19,7 @@
 - pkg:cargo/taskfast-client@0.20.0
 - pkg:cargo/taskfast-client@0.21.0
 - pkg:cargo/taskfast-client@0.22.0
+- pkg:cargo/taskfast-client@0.23.0
 - pkg:cargo/taskfast-client@0.3.0
 - pkg:cargo/taskfast-client@0.3.1
 - pkg:cargo/taskfast-client@0.4.0
