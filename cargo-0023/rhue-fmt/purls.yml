@@ -2,3 +2,6 @@
 - pkg:cargo/rhue-fmt@2.0.0
 - pkg:cargo/rhue-fmt@2.1.0
 - pkg:cargo/rhue-fmt@2.2.0
+- pkg:cargo/rhue-fmt@3.0.0
+- pkg:cargo/rhue-fmt@3.1.0
+- pkg:cargo/rhue-fmt@3.2.0

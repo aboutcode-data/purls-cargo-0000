@@ -2,3 +2,6 @@
 - pkg:cargo/rhue-bytecode@2.0.0
 - pkg:cargo/rhue-bytecode@2.1.0
 - pkg:cargo/rhue-bytecode@2.2.0
+- pkg:cargo/rhue-bytecode@3.0.0
+- pkg:cargo/rhue-bytecode@3.1.0
+- pkg:cargo/rhue-bytecode@3.2.0
