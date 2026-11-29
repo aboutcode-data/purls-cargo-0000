@@ -138,3 +138,4 @@
 - pkg:cargo/lindera-cli@6.1.0
 - pkg:cargo/lindera-cli@6.2.0
 - pkg:cargo/lindera-cli@7.0.0
+- pkg:cargo/lindera-cli@7.1.0
