@@ -29,3 +29,5 @@
 - pkg:cargo/ldap-utils@0.6.7
 - pkg:cargo/ldap-utils@0.7.0
 - pkg:cargo/ldap-utils@0.8.0
+- pkg:cargo/ldap-utils@0.8.1
+- pkg:cargo/ldap-utils@0.8.2
