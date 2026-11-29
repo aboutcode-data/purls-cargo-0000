@@ -5,3 +5,4 @@
 - pkg:cargo/flodl-cli-macros@0.6.0
 - pkg:cargo/flodl-cli-macros@0.7.0
 - pkg:cargo/flodl-cli-macros@0.8.0
+- pkg:cargo/flodl-cli-macros@0.9.0
