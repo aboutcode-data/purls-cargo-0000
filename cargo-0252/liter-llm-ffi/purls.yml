@@ -123,3 +123,4 @@
 - pkg:cargo/liter-llm-ffi@2.7.5
 - pkg:cargo/liter-llm-ffi@2.7.6
 - pkg:cargo/liter-llm-ffi@2.7.7
+- pkg:cargo/liter-llm-ffi@2.7.8
