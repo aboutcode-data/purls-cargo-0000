@@ -1,3 +1,4 @@
 - pkg:cargo/pseudorandom@0.0.1
 - pkg:cargo/pseudorandom@0.0.2
 - pkg:cargo/pseudorandom@0.0.3
+- pkg:cargo/pseudorandom@0.0.4
