@@ -54,3 +54,6 @@
 - pkg:cargo/djvu-zp@0.43.0
 - pkg:cargo/djvu-zp@0.44.0
 - pkg:cargo/djvu-zp@0.44.1
+- pkg:cargo/djvu-zp@0.45.0
+- pkg:cargo/djvu-zp@0.46.0
+- pkg:cargo/djvu-zp@1.0.0-rc.1
