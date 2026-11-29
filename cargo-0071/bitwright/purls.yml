@@ -56,6 +56,9 @@
 - pkg:cargo/bitwright@0.32.28
 - pkg:cargo/bitwright@0.32.29
 - pkg:cargo/bitwright@0.32.3
+- pkg:cargo/bitwright@0.32.30
+- pkg:cargo/bitwright@0.32.31
+- pkg:cargo/bitwright@0.32.32
 - pkg:cargo/bitwright@0.32.4
 - pkg:cargo/bitwright@0.32.5
 - pkg:cargo/bitwright@0.32.6
