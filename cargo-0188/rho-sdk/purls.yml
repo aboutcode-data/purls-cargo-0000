@@ -67,3 +67,4 @@
 - pkg:cargo/rho-sdk@6.0.1
 - pkg:cargo/rho-sdk@6.1.0
 - pkg:cargo/rho-sdk@6.2.0
+- pkg:cargo/rho-sdk@6.3.0
