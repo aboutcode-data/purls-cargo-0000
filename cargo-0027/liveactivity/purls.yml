@@ -10,6 +10,7 @@
 - pkg:cargo/liveactivity@0.15.0
 - pkg:cargo/liveactivity@0.16.0
 - pkg:cargo/liveactivity@0.16.1
+- pkg:cargo/liveactivity@0.16.2
 - pkg:cargo/liveactivity@0.2.0
 - pkg:cargo/liveactivity@0.3.0
 - pkg:cargo/liveactivity@0.4.0
