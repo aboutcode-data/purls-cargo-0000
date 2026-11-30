@@ -1,3 +1,4 @@
 - pkg:cargo/protowire-pxf@0.70.0
 - pkg:cargo/protowire-pxf@0.75.0
 - pkg:cargo/protowire-pxf@1.0.0
+- pkg:cargo/protowire-pxf@1.2.0
