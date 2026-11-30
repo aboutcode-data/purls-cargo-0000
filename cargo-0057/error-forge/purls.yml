@@ -12,3 +12,7 @@
 - pkg:cargo/error-forge@0.9.7
 - pkg:cargo/error-forge@0.9.8
 - pkg:cargo/error-forge@1.0.0
+- pkg:cargo/error-forge@1.0.1
+- pkg:cargo/error-forge@1.0.2
+- pkg:cargo/error-forge@1.1.0
+- pkg:cargo/error-forge@1.2.0
