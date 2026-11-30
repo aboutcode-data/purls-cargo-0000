@@ -10,3 +10,4 @@
 - pkg:cargo/zipsign-api@0.1.5
 - pkg:cargo/zipsign-api@0.2.0
 - pkg:cargo/zipsign-api@0.2.1
+- pkg:cargo/zipsign-api@0.2.2
