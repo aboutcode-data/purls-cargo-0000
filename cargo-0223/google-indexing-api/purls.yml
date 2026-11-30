@@ -5,3 +5,4 @@
 - pkg:cargo/google-indexing-api@0.1.4
 - pkg:cargo/google-indexing-api@1.0.0
 - pkg:cargo/google-indexing-api@1.1.0
+- pkg:cargo/google-indexing-api@1.1.1
