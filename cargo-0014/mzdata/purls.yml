@@ -99,6 +99,7 @@
 - pkg:cargo/mzdata@0.67.3
 - pkg:cargo/mzdata@0.67.4
 - pkg:cargo/mzdata@0.68.0
+- pkg:cargo/mzdata@0.69.0
 - pkg:cargo/mzdata@0.7.0
 - pkg:cargo/mzdata@0.8.0
 - pkg:cargo/mzdata@0.9.0
