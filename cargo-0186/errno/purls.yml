@@ -23,6 +23,7 @@
 - pkg:cargo/errno@0.3.12
 - pkg:cargo/errno@0.3.13
 - pkg:cargo/errno@0.3.14
+- pkg:cargo/errno@0.3.15
 - pkg:cargo/errno@0.3.2
 - pkg:cargo/errno@0.3.3
 - pkg:cargo/errno@0.3.4
