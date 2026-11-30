@@ -1,1 +1,6 @@
+- pkg:cargo/protoedit@0.11.1
+- pkg:cargo/protoedit@0.12.0
+- pkg:cargo/protoedit@0.12.2
 - pkg:cargo/protoedit@0.8.1
+- pkg:cargo/protoedit@0.9.0
+- pkg:cargo/protoedit@0.9.1
