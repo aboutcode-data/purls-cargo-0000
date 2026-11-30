@@ -8,3 +8,5 @@
 - pkg:cargo/cqlite-core@0.16.1
 - pkg:cargo/cqlite-core@0.17.0
 - pkg:cargo/cqlite-core@0.18.0
+- pkg:cargo/cqlite-core@0.19.0
+- pkg:cargo/cqlite-core@0.19.1
