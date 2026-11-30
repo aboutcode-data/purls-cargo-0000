@@ -1,5 +1,6 @@
 - pkg:cargo/mzizi-mongodb@0.10.0
 - pkg:cargo/mzizi-mongodb@0.11.0
+- pkg:cargo/mzizi-mongodb@0.12.0
 - pkg:cargo/mzizi-mongodb@0.4.0
 - pkg:cargo/mzizi-mongodb@0.5.0
 - pkg:cargo/mzizi-mongodb@0.6.0
