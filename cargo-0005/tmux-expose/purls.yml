@@ -9,3 +9,5 @@
 - pkg:cargo/tmux-expose@0.5.1
 - pkg:cargo/tmux-expose@0.5.3
 - pkg:cargo/tmux-expose@0.6.0
+- pkg:cargo/tmux-expose@0.7.0
+- pkg:cargo/tmux-expose@0.8.0
