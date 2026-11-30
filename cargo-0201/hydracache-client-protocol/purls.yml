@@ -24,3 +24,4 @@
 - pkg:cargo/hydracache-client-protocol@0.71.0
 - pkg:cargo/hydracache-client-protocol@0.72.0
 - pkg:cargo/hydracache-client-protocol@0.73.0
+- pkg:cargo/hydracache-client-protocol@0.74.1

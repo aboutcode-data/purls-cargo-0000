@@ -19,6 +19,7 @@
 - pkg:cargo/hydra-sdk@16.0.0
 - pkg:cargo/hydra-sdk@17.0.0
 - pkg:cargo/hydra-sdk@17.0.1
+- pkg:cargo/hydra-sdk@17.0.2
 - pkg:cargo/hydra-sdk@2.0.0
 - pkg:cargo/hydra-sdk@2.0.1
 - pkg:cargo/hydra-sdk@2.1.0
