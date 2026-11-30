@@ -33,3 +33,4 @@
 - pkg:cargo/binstalk-bins@0.6.9
 - pkg:cargo/binstalk-bins@0.7.0
 - pkg:cargo/binstalk-bins@0.8.0
+- pkg:cargo/binstalk-bins@0.9.0
