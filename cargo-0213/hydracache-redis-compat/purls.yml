@@ -9,3 +9,4 @@
 - pkg:cargo/hydracache-redis-compat@0.71.0
 - pkg:cargo/hydracache-redis-compat@0.72.0
 - pkg:cargo/hydracache-redis-compat@0.73.0
+- pkg:cargo/hydracache-redis-compat@0.74.1
