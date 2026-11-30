@@ -67,3 +67,7 @@
 - pkg:cargo/shiguredo_webrtc@0.155.0
 - pkg:cargo/shiguredo_webrtc@0.156.0
 - pkg:cargo/shiguredo_webrtc@0.156.1-canary.0
+- pkg:cargo/shiguredo_webrtc@0.156.1-canary.1
+- pkg:cargo/shiguredo_webrtc@0.156.2
+- pkg:cargo/shiguredo_webrtc@0.157.0
+- pkg:cargo/shiguredo_webrtc@0.157.1-canary.0

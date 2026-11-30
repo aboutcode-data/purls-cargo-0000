@@ -32,6 +32,11 @@
 - pkg:cargo/shared-framework@0.0.38
 - pkg:cargo/shared-framework@0.0.39
 - pkg:cargo/shared-framework@0.0.4
+- pkg:cargo/shared-framework@0.0.40
+- pkg:cargo/shared-framework@0.0.41
+- pkg:cargo/shared-framework@0.0.42
+- pkg:cargo/shared-framework@0.0.43
+- pkg:cargo/shared-framework@0.0.44
 - pkg:cargo/shared-framework@0.0.5
 - pkg:cargo/shared-framework@0.0.6
 - pkg:cargo/shared-framework@0.0.7
