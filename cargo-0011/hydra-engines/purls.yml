@@ -14,6 +14,7 @@
 - pkg:cargo/hydra-engines@16.0.0
 - pkg:cargo/hydra-engines@17.0.0
 - pkg:cargo/hydra-engines@17.0.1
+- pkg:cargo/hydra-engines@17.0.2
 - pkg:cargo/hydra-engines@5.1.0
 - pkg:cargo/hydra-engines@6.0.0
 - pkg:cargo/hydra-engines@7.0.0
