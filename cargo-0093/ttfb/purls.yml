@@ -21,3 +21,4 @@
 - pkg:cargo/ttfb@1.8.0
 - pkg:cargo/ttfb@1.9.0
 - pkg:cargo/ttfb@1.9.1
+- pkg:cargo/ttfb@2.0.0
