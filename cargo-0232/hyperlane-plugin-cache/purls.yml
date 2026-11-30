@@ -1,0 +1,9 @@
+- pkg:cargo/hyperlane-plugin-cache@22.10.0
+- pkg:cargo/hyperlane-plugin-cache@22.11.0
+- pkg:cargo/hyperlane-plugin-cache@22.12.0
+- pkg:cargo/hyperlane-plugin-cache@22.13.0
+- pkg:cargo/hyperlane-plugin-cache@22.14.0
+- pkg:cargo/hyperlane-plugin-cache@22.14.1
+- pkg:cargo/hyperlane-plugin-cache@23.0.0
+- pkg:cargo/hyperlane-plugin-cache@23.1.0
+- pkg:cargo/hyperlane-plugin-cache@23.2.0
