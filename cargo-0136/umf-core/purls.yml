@@ -1,3 +1,4 @@
 - pkg:cargo/umf-core@0.10.11
 - pkg:cargo/umf-core@0.10.12
 - pkg:cargo/umf-core@0.10.13
+- pkg:cargo/umf-core@0.10.15
