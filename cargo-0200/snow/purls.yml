@@ -26,6 +26,9 @@
 - pkg:cargo/snow@0.10.0-alpha.1
 - pkg:cargo/snow@0.10.0-beta.1
 - pkg:cargo/snow@0.10.0-beta.2
+- pkg:cargo/snow@0.10.1
+- pkg:cargo/snow@0.10.2
+- pkg:cargo/snow@0.10.3
 - pkg:cargo/snow@0.2.0
 - pkg:cargo/snow@0.2.1
 - pkg:cargo/snow@0.3.0
@@ -68,3 +71,4 @@
 - pkg:cargo/snow@0.9.4
 - pkg:cargo/snow@0.9.5
 - pkg:cargo/snow@0.9.6
+- pkg:cargo/snow@0.9.7
