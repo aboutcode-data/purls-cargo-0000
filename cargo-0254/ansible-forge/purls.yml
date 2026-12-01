@@ -1,2 +1,6 @@
+- pkg:cargo/ansible-forge@0.1.10
+- pkg:cargo/ansible-forge@0.1.11
 - pkg:cargo/ansible-forge@0.1.6
 - pkg:cargo/ansible-forge@0.1.7
+- pkg:cargo/ansible-forge@0.1.8
+- pkg:cargo/ansible-forge@0.1.9
