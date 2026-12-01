@@ -235,6 +235,8 @@
 - pkg:cargo/vta-sdk@0.94.0
 - pkg:cargo/vta-sdk@0.94.1
 - pkg:cargo/vta-sdk@0.94.2
+- pkg:cargo/vta-sdk@0.94.3
 - pkg:cargo/vta-sdk@0.95.0
 - pkg:cargo/vta-sdk@0.96.0
 - pkg:cargo/vta-sdk@0.97.0
+- pkg:cargo/vta-sdk@0.98.0
