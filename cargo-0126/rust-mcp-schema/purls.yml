@@ -12,6 +12,8 @@
 - pkg:cargo/rust-mcp-schema@0.1.9
 - pkg:cargo/rust-mcp-schema@0.10.0
 - pkg:cargo/rust-mcp-schema@0.10.1
+- pkg:cargo/rust-mcp-schema@0.10.2
+- pkg:cargo/rust-mcp-schema@0.10.3
 - pkg:cargo/rust-mcp-schema@0.2.0
 - pkg:cargo/rust-mcp-schema@0.2.1
 - pkg:cargo/rust-mcp-schema@0.2.2
@@ -35,3 +37,5 @@
 - pkg:cargo/rust-mcp-schema@0.9.4
 - pkg:cargo/rust-mcp-schema@0.9.5
 - pkg:cargo/rust-mcp-schema@0.9.6
+- pkg:cargo/rust-mcp-schema@1.0.0
+- pkg:cargo/rust-mcp-schema@2.0.0
