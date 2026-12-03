@@ -1,0 +1,6 @@
+- pkg:cargo/rust-fs-xfs@0.12.0
+- pkg:cargo/rust-fs-xfs@0.12.1
+- pkg:cargo/rust-fs-xfs@0.13.0
+- pkg:cargo/rust-fs-xfs@0.14.0
+- pkg:cargo/rust-fs-xfs@0.14.1
+- pkg:cargo/rust-fs-xfs@0.14.2
