@@ -17,3 +17,4 @@
 - pkg:cargo/mingling@0.5.1
 - pkg:cargo/mingling@0.5.2
 - pkg:cargo/mingling@0.5.3
+- pkg:cargo/mingling@0.6.0
