@@ -2,4 +2,7 @@
 - pkg:cargo/appcore-contracts@1.0.1-rc.8
 - pkg:cargo/appcore-contracts@1.0.1-rc.9
 - pkg:cargo/appcore-contracts@1.0.2-rc
+- pkg:cargo/appcore-contracts@1.0.3-rc
+- pkg:cargo/appcore-contracts@1.0.4-rc
+- pkg:cargo/appcore-contracts@1.0.4-rc.1
 - pkg:cargo/appcore-contracts@2.0.0-alpha.1

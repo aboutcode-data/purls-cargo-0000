@@ -1,3 +1,5 @@
 - pkg:cargo/appcore-supervisor@1.0.0
 - pkg:cargo/appcore-supervisor@1.0.1
 - pkg:cargo/appcore-supervisor@1.0.1-rc.8
+- pkg:cargo/appcore-supervisor@1.0.2
+- pkg:cargo/appcore-supervisor@1.0.3-rc.1
