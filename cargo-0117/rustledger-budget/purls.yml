@@ -1,0 +1,3 @@
+- pkg:cargo/rustledger-budget@0.22.0
+- pkg:cargo/rustledger-budget@0.23.0
+- pkg:cargo/rustledger-budget@0.24.0
