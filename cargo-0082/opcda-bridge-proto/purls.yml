@@ -21,3 +21,5 @@
 - pkg:cargo/opcda-bridge-proto@0.4.4
 - pkg:cargo/opcda-bridge-proto@0.4.5
 - pkg:cargo/opcda-bridge-proto@0.4.6
+- pkg:cargo/opcda-bridge-proto@0.5.0
+- pkg:cargo/opcda-bridge-proto@0.6.0
