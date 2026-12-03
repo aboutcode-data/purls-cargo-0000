@@ -5,6 +5,7 @@
 - pkg:cargo/taulerbox@0.11.2
 - pkg:cargo/taulerbox@0.11.3
 - pkg:cargo/taulerbox@0.12.0
+- pkg:cargo/taulerbox@0.13.0
 - pkg:cargo/taulerbox@0.6.0
 - pkg:cargo/taulerbox@0.6.1
 - pkg:cargo/taulerbox@0.6.2
