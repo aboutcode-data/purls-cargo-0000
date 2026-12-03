@@ -1,3 +1,4 @@
+- pkg:cargo/openraft-memstore@0.10.0
 - pkg:cargo/openraft-memstore@0.10.0-alpha.15
 - pkg:cargo/openraft-memstore@0.10.0-alpha.16
 - pkg:cargo/openraft-memstore@0.10.0-alpha.17
@@ -18,6 +19,12 @@
 - pkg:cargo/openraft-memstore@0.10.0-alpha.32
 - pkg:cargo/openraft-memstore@0.10.0-alpha.33
 - pkg:cargo/openraft-memstore@0.10.0-alpha.34
+- pkg:cargo/openraft-memstore@0.10.0-alpha.35
+- pkg:cargo/openraft-memstore@0.10.0-alpha.36
+- pkg:cargo/openraft-memstore@0.10.0-alpha.37
+- pkg:cargo/openraft-memstore@0.10.0-alpha.38
+- pkg:cargo/openraft-memstore@0.10.1
+- pkg:cargo/openraft-memstore@0.10.2
 - pkg:cargo/openraft-memstore@0.6.6
 - pkg:cargo/openraft-memstore@0.6.8
 - pkg:cargo/openraft-memstore@0.6.9
@@ -52,6 +59,7 @@
 - pkg:cargo/openraft-memstore@0.9.23
 - pkg:cargo/openraft-memstore@0.9.24
 - pkg:cargo/openraft-memstore@0.9.25
+- pkg:cargo/openraft-memstore@0.9.26
 - pkg:cargo/openraft-memstore@0.9.3
 - pkg:cargo/openraft-memstore@0.9.4
 - pkg:cargo/openraft-memstore@0.9.5
