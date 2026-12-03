@@ -1,2 +1,4 @@
+- pkg:cargo/ferritls-backend-x86_64@0.10.0
 - pkg:cargo/ferritls-backend-x86_64@0.10.0-alpha.0
 - pkg:cargo/ferritls-backend-x86_64@0.9.1
+- pkg:cargo/ferritls-backend-x86_64@0.9.2
