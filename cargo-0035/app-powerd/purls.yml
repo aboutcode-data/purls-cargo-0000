@@ -2,3 +2,6 @@
 - pkg:cargo/app-powerd@1.0.0
 - pkg:cargo/app-powerd@1.1.1
 - pkg:cargo/app-powerd@1.2.0
+- pkg:cargo/app-powerd@2.0.0
+- pkg:cargo/app-powerd@2.0.1
+- pkg:cargo/app-powerd@2.0.2
