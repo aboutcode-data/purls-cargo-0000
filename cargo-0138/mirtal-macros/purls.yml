@@ -2,3 +2,8 @@
 - pkg:cargo/mirtal-macros@0.2.0
 - pkg:cargo/mirtal-macros@0.3.0
 - pkg:cargo/mirtal-macros@0.4.0
+- pkg:cargo/mirtal-macros@0.5.5
+- pkg:cargo/mirtal-macros@0.6.0
+- pkg:cargo/mirtal-macros@0.6.1
+- pkg:cargo/mirtal-macros@0.6.2
+- pkg:cargo/mirtal-macros@0.7.0
