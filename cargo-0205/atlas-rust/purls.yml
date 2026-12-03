@@ -1,0 +1,11 @@
+- pkg:cargo/atlas-rust@0.10.0
+- pkg:cargo/atlas-rust@0.12.0
+- pkg:cargo/atlas-rust@0.13.0
+- pkg:cargo/atlas-rust@0.13.1
+- pkg:cargo/atlas-rust@0.14.0
+- pkg:cargo/atlas-rust@0.16.4
+- pkg:cargo/atlas-rust@0.17.0
+- pkg:cargo/atlas-rust@0.17.1
+- pkg:cargo/atlas-rust@0.17.2
+- pkg:cargo/atlas-rust@0.9.0
+- pkg:cargo/atlas-rust@0.9.1
