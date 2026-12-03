@@ -26,5 +26,11 @@
 - pkg:cargo/quant1x@0.7.4
 - pkg:cargo/quant1x@0.7.5
 - pkg:cargo/quant1x@0.8.0
+- pkg:cargo/quant1x@0.8.10
+- pkg:cargo/quant1x@0.8.11
+- pkg:cargo/quant1x@0.8.13
+- pkg:cargo/quant1x@0.8.16
+- pkg:cargo/quant1x@0.8.18
 - pkg:cargo/quant1x@0.8.2
 - pkg:cargo/quant1x@0.8.3
+- pkg:cargo/quant1x@0.8.8
