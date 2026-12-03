@@ -2,3 +2,5 @@
 - pkg:cargo/ryll@0.1.4
 - pkg:cargo/ryll@0.1.5
 - pkg:cargo/ryll@0.1.7
+- pkg:cargo/ryll@0.2.0
+- pkg:cargo/ryll@0.3.0
