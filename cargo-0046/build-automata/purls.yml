@@ -1,3 +1,5 @@
 - pkg:cargo/build-automata@1.0.0
 - pkg:cargo/build-automata@1.0.1
 - pkg:cargo/build-automata@1.0.2
+- pkg:cargo/build-automata@1.0.3
+- pkg:cargo/build-automata@1.1.0
