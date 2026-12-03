@@ -5,3 +5,5 @@
 - pkg:cargo/rustytag@1.0.15
 - pkg:cargo/rustytag@1.0.17
 - pkg:cargo/rustytag@1.0.18
+- pkg:cargo/rustytag@1.0.20
+- pkg:cargo/rustytag@1.0.21
