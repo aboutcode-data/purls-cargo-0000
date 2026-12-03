@@ -27,7 +27,13 @@
 - pkg:cargo/rust-ci-cd-template@0.2.25
 - pkg:cargo/rust-ci-cd-template@0.2.26
 - pkg:cargo/rust-ci-cd-template@0.2.27
+- pkg:cargo/rust-ci-cd-template@0.2.28
+- pkg:cargo/rust-ci-cd-template@0.2.29
 - pkg:cargo/rust-ci-cd-template@0.2.3
+- pkg:cargo/rust-ci-cd-template@0.2.30
+- pkg:cargo/rust-ci-cd-template@0.2.31
+- pkg:cargo/rust-ci-cd-template@0.2.32
+- pkg:cargo/rust-ci-cd-template@0.2.33
 - pkg:cargo/rust-ci-cd-template@0.2.4
 - pkg:cargo/rust-ci-cd-template@0.2.5
 - pkg:cargo/rust-ci-cd-template@0.2.6
