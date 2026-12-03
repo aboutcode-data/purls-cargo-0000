@@ -1,2 +1,4 @@
 - pkg:cargo/rustfs-utils@0.0.3
 - pkg:cargo/rustfs-utils@0.0.4
+- pkg:cargo/rustfs-utils@1.0.0
+- pkg:cargo/rustfs-utils@1.0.1
