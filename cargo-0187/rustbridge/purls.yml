@@ -9,3 +9,4 @@
 - pkg:cargo/rustbridge@0.9.1
 - pkg:cargo/rustbridge@1.0.0
 - pkg:cargo/rustbridge@1.0.1
+- pkg:cargo/rustbridge@2.0.0
