@@ -26,3 +26,5 @@
 - pkg:cargo/pib-client-cached@0.39.0
 - pkg:cargo/pib-client-cached@0.40.0
 - pkg:cargo/pib-client-cached@0.41.0
+- pkg:cargo/pib-client-cached@0.42.0
+- pkg:cargo/pib-client-cached@0.43.0
