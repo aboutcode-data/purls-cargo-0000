@@ -39,6 +39,7 @@
 - pkg:cargo/tame-index@0.27.1
 - pkg:cargo/tame-index@0.27.2
 - pkg:cargo/tame-index@0.28.0
+- pkg:cargo/tame-index@0.28.1
 - pkg:cargo/tame-index@0.3.0
 - pkg:cargo/tame-index@0.3.1
 - pkg:cargo/tame-index@0.3.2
