@@ -9,3 +9,7 @@
 - pkg:cargo/cc-downloader@0.5.2
 - pkg:cargo/cc-downloader@0.6.0
 - pkg:cargo/cc-downloader@0.6.1
+- pkg:cargo/cc-downloader@1.0.0
+- pkg:cargo/cc-downloader@1.0.1
+- pkg:cargo/cc-downloader@1.1.0
+- pkg:cargo/cc-downloader@1.1.1
