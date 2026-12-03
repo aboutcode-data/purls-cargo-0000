@@ -1,4 +1,5 @@
 - pkg:cargo/roaring-landmask@0.10.1
+- pkg:cargo/roaring-landmask@0.11.0
 - pkg:cargo/roaring-landmask@0.2.0
 - pkg:cargo/roaring-landmask@0.2.1
 - pkg:cargo/roaring-landmask@0.2.4
