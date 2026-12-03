@@ -10,3 +10,4 @@
 - pkg:cargo/v_escape_codegen@0.1.9
 - pkg:cargo/v_escape_codegen@0.2.0
 - pkg:cargo/v_escape_codegen@0.2.1
+- pkg:cargo/v_escape_codegen@1.0.0
