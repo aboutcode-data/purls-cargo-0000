@@ -1,1 +1,8 @@
 - pkg:cargo/rustyphoenixgenericmock@1.8.0
+- pkg:cargo/rustyphoenixgenericmock@1.8.1
+- pkg:cargo/rustyphoenixgenericmock@1.8.2
+- pkg:cargo/rustyphoenixgenericmock@2.0.0
+- pkg:cargo/rustyphoenixgenericmock@2.0.1
+- pkg:cargo/rustyphoenixgenericmock@2.1.0
+- pkg:cargo/rustyphoenixgenericmock@2.1.1
+- pkg:cargo/rustyphoenixgenericmock@2.2.0
