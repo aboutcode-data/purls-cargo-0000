@@ -20,3 +20,6 @@
 - pkg:cargo/rust-releases-io@0.31.0
 - pkg:cargo/rust-releases-io@0.32.0
 - pkg:cargo/rust-releases-io@0.33.0
+- pkg:cargo/rust-releases-io@0.34.0
+- pkg:cargo/rust-releases-io@0.34.1
+- pkg:cargo/rust-releases-io@0.34.2

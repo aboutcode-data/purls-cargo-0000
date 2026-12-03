@@ -9,3 +9,6 @@
 - pkg:cargo/rusty-tpkt@0.8.0
 - pkg:cargo/rusty-tpkt@0.9.0
 - pkg:cargo/rusty-tpkt@1.0.0
+- pkg:cargo/rusty-tpkt@1.2.0
+- pkg:cargo/rusty-tpkt@1.3.0
+- pkg:cargo/rusty-tpkt@1.3.1
