@@ -93,6 +93,9 @@
 - pkg:cargo/rusty_lr_core@3.4.0
 - pkg:cargo/rusty_lr_core@3.4.1
 - pkg:cargo/rusty_lr_core@3.4.2
+- pkg:cargo/rusty_lr_core@3.40.0
+- pkg:cargo/rusty_lr_core@3.41.0
+- pkg:cargo/rusty_lr_core@3.42.0
 - pkg:cargo/rusty_lr_core@3.5.0
 - pkg:cargo/rusty_lr_core@3.6.0
 - pkg:cargo/rusty_lr_core@3.6.1
@@ -101,3 +104,13 @@
 - pkg:cargo/rusty_lr_core@3.7.2
 - pkg:cargo/rusty_lr_core@3.8.0
 - pkg:cargo/rusty_lr_core@3.9.0
+- pkg:cargo/rusty_lr_core@4.0.0
+- pkg:cargo/rusty_lr_core@4.1.0
+- pkg:cargo/rusty_lr_core@4.2.0
+- pkg:cargo/rusty_lr_core@4.3.0
+- pkg:cargo/rusty_lr_core@4.3.1
+- pkg:cargo/rusty_lr_core@4.4.0
+- pkg:cargo/rusty_lr_core@4.4.1
+- pkg:cargo/rusty_lr_core@4.5.0
+- pkg:cargo/rusty_lr_core@4.6.0
+- pkg:cargo/rusty_lr_core@4.7.0

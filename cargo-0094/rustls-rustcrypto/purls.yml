@@ -1,3 +1,4 @@
 - pkg:cargo/rustls-rustcrypto@0.0.0
 - pkg:cargo/rustls-rustcrypto@0.0.1-alpha
 - pkg:cargo/rustls-rustcrypto@0.0.2-alpha
+- pkg:cargo/rustls-rustcrypto@0.1.0-pre.0
