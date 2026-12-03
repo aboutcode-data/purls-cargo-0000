@@ -13,7 +13,11 @@
 - pkg:cargo/pliron@0.14.0
 - pkg:cargo/pliron@0.15.0
 - pkg:cargo/pliron@0.16.0
+- pkg:cargo/pliron@0.17.0
+- pkg:cargo/pliron@0.18.0
+- pkg:cargo/pliron@0.19.0
 - pkg:cargo/pliron@0.2.0
+- pkg:cargo/pliron@0.20.0
 - pkg:cargo/pliron@0.3.0
 - pkg:cargo/pliron@0.3.1
 - pkg:cargo/pliron@0.3.2

@@ -5,7 +5,11 @@
 - pkg:cargo/pliron-derive@0.14.0
 - pkg:cargo/pliron-derive@0.15.0
 - pkg:cargo/pliron-derive@0.16.0
+- pkg:cargo/pliron-derive@0.17.0
+- pkg:cargo/pliron-derive@0.18.0
+- pkg:cargo/pliron-derive@0.19.0
 - pkg:cargo/pliron-derive@0.2.0
+- pkg:cargo/pliron-derive@0.20.0
 - pkg:cargo/pliron-derive@0.3.0
 - pkg:cargo/pliron-derive@0.3.1
 - pkg:cargo/pliron-derive@0.3.2
