@@ -1,0 +1,8 @@
+- pkg:cargo/rocket_tera@1.0.0
+- pkg:cargo/rocket_tera@1.0.0-rc1
+- pkg:cargo/rocket_tera@1.0.0-rc2
+- pkg:cargo/rocket_tera@1.0.0-rc3
+- pkg:cargo/rocket_tera@2.0.0
+- pkg:cargo/rocket_tera@2.0.0-rc1
+- pkg:cargo/rocket_tera@2.0.0-rc2
+- pkg:cargo/rocket_tera@3.0.0-rc.1
