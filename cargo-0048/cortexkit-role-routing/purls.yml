@@ -59,3 +59,4 @@
 - pkg:cargo/cortexkit-role-routing@0.7.8
 - pkg:cargo/cortexkit-role-routing@0.7.9
 - pkg:cargo/cortexkit-role-routing@0.8.0
+- pkg:cargo/cortexkit-role-routing@0.8.1
