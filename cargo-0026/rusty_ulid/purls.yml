@@ -18,3 +18,5 @@
 - pkg:cargo/rusty_ulid@0.9.3
 - pkg:cargo/rusty_ulid@1.0.0
 - pkg:cargo/rusty_ulid@2.0.0
+- pkg:cargo/rusty_ulid@2.0.1
+- pkg:cargo/rusty_ulid@2.0.2

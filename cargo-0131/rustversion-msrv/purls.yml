@@ -1,2 +1,4 @@
 - pkg:cargo/rustversion-msrv@0.100.0
+- pkg:cargo/rustversion-msrv@0.100.1
+- pkg:cargo/rustversion-msrv@0.100.2
 - pkg:cargo/rustversion-msrv@0.99.16
