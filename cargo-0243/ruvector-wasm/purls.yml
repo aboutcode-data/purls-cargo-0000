@@ -2,3 +2,5 @@
 - pkg:cargo/ruvector-wasm@0.1.2
 - pkg:cargo/ruvector-wasm@0.1.22
 - pkg:cargo/ruvector-wasm@0.1.29
+- pkg:cargo/ruvector-wasm@2.3.0
+- pkg:cargo/ruvector-wasm@2.3.1
