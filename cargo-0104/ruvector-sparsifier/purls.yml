@@ -1,1 +1,2 @@
 - pkg:cargo/ruvector-sparsifier@2.0.6
+- pkg:cargo/ruvector-sparsifier@2.3.0
