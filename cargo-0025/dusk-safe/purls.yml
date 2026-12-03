@@ -3,3 +3,4 @@
 - pkg:cargo/dusk-safe@0.2.0-rc.0
 - pkg:cargo/dusk-safe@0.2.1
 - pkg:cargo/dusk-safe@0.3.0
+- pkg:cargo/dusk-safe@0.4.0
