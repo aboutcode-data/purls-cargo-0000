@@ -21,3 +21,4 @@
 - pkg:cargo/openslide-rs@2.2.0
 - pkg:cargo/openslide-rs@2.3.0
 - pkg:cargo/openslide-rs@2.4.0
+- pkg:cargo/openslide-rs@3.0.0
