@@ -28,4 +28,12 @@
 - pkg:cargo/miden-field@0.34.0
 - pkg:cargo/miden-field@0.35.0
 - pkg:cargo/miden-field@0.36.0
+- pkg:cargo/miden-field@0.36.1
+- pkg:cargo/miden-field@0.36.2
+- pkg:cargo/miden-field@0.36.3
+- pkg:cargo/miden-field@0.36.4
+- pkg:cargo/miden-field@0.36.5
+- pkg:cargo/miden-field@0.36.6
 - pkg:cargo/miden-field@0.9.0
+- pkg:cargo/miden-field@1.0.0-rc.0
+- pkg:cargo/miden-field@1.0.0-rc.1
