@@ -9,3 +9,5 @@
 - pkg:cargo/routefinder@0.5.2
 - pkg:cargo/routefinder@0.5.3
 - pkg:cargo/routefinder@0.5.4
+- pkg:cargo/routefinder@0.6.0
+- pkg:cargo/routefinder@0.6.1
