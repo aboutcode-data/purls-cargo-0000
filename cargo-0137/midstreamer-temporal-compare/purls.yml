@@ -1,3 +1,5 @@
 - pkg:cargo/midstreamer-temporal-compare@0.1.0
 - pkg:cargo/midstreamer-temporal-compare@0.1.1
 - pkg:cargo/midstreamer-temporal-compare@0.2.1
+- pkg:cargo/midstreamer-temporal-compare@0.2.2
+- pkg:cargo/midstreamer-temporal-compare@0.2.3
