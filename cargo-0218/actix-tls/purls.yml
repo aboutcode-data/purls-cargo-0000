@@ -25,3 +25,5 @@
 - pkg:cargo/actix-tls@3.3.0
 - pkg:cargo/actix-tls@3.4.0
 - pkg:cargo/actix-tls@3.5.0
+- pkg:cargo/actix-tls@3.6.0
+- pkg:cargo/actix-tls@3.6.1
