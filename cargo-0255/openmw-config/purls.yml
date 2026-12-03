@@ -17,3 +17,7 @@
 - pkg:cargo/openmw-config@1.0.4
 - pkg:cargo/openmw-config@1.0.5
 - pkg:cargo/openmw-config@1.1.0
+- pkg:cargo/openmw-config@2.0.0
+- pkg:cargo/openmw-config@2.0.1
+- pkg:cargo/openmw-config@3.0.1
+- pkg:cargo/openmw-config@3.0.2
