@@ -1,0 +1,4 @@
+- pkg:cargo/rust-webx-auth-ef@2.5.0
+- pkg:cargo/rust-webx-auth-ef@2.6.0
+- pkg:cargo/rust-webx-auth-ef@2.7.0
+- pkg:cargo/rust-webx-auth-ef@2.9.0
