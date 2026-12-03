@@ -2,3 +2,4 @@
 - pkg:cargo/robust-provider@0.2.0
 - pkg:cargo/robust-provider@1.0.0
 - pkg:cargo/robust-provider@1.0.1
+- pkg:cargo/robust-provider@1.0.2
