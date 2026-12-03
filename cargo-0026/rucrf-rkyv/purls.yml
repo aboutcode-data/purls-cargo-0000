@@ -1,2 +1,4 @@
 - pkg:cargo/rucrf-rkyv@0.3.3-rkyv.1
 - pkg:cargo/rucrf-rkyv@0.3.3-rkyv.2
+- pkg:cargo/rucrf-rkyv@0.3.3-rkyv.3
+- pkg:cargo/rucrf-rkyv@0.3.3-rkyv.4
