@@ -14,3 +14,7 @@
 - pkg:cargo/microvms-cli@0.9.0
 - pkg:cargo/microvms-cli@1.0.0
 - pkg:cargo/microvms-cli@1.0.1
+- pkg:cargo/microvms-cli@1.1.1
+- pkg:cargo/microvms-cli@1.2.0
+- pkg:cargo/microvms-cli@1.2.1
+- pkg:cargo/microvms-cli@1.3.0
