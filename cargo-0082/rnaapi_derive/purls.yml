@@ -13,3 +13,4 @@
 - pkg:cargo/rnaapi_derive@2.0.7
 - pkg:cargo/rnaapi_derive@2.0.8
 - pkg:cargo/rnaapi_derive@2.0.9
+- pkg:cargo/rnaapi_derive@2.1.1
