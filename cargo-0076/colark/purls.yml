@@ -16,6 +16,8 @@
 - pkg:cargo/colark@0.15.2
 - pkg:cargo/colark@0.16.0
 - pkg:cargo/colark@0.16.1
+- pkg:cargo/colark@0.16.2
+- pkg:cargo/colark@0.16.3
 - pkg:cargo/colark@0.8.1
 - pkg:cargo/colark@0.8.2
 - pkg:cargo/colark@0.8.3
