@@ -26,7 +26,14 @@
 - pkg:cargo/atuin-server-postgres@18.15.2
 - pkg:cargo/atuin-server-postgres@18.16.0
 - pkg:cargo/atuin-server-postgres@18.16.1
+- pkg:cargo/atuin-server-postgres@18.17.0
+- pkg:cargo/atuin-server-postgres@18.17.1
+- pkg:cargo/atuin-server-postgres@18.18.0
+- pkg:cargo/atuin-server-postgres@18.18.1
+- pkg:cargo/atuin-server-postgres@18.19.0
 - pkg:cargo/atuin-server-postgres@18.2.0
+- pkg:cargo/atuin-server-postgres@18.20.0
+- pkg:cargo/atuin-server-postgres@18.20.1
 - pkg:cargo/atuin-server-postgres@18.3.0
 - pkg:cargo/atuin-server-postgres@18.4.0
 - pkg:cargo/atuin-server-postgres@18.5.0
