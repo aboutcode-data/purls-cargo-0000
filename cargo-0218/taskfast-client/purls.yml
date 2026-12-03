@@ -28,3 +28,4 @@
 - pkg:cargo/taskfast-client@0.6.1
 - pkg:cargo/taskfast-client@0.8.0
 - pkg:cargo/taskfast-client@0.9.1
+- pkg:cargo/taskfast-client@1.0.0
