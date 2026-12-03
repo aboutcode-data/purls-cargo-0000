@@ -1,3 +1,4 @@
 - pkg:cargo/RustMock@0.3.0
 - pkg:cargo/RustMock@0.3.1
 - pkg:cargo/RustMock@0.3.3
+- pkg:cargo/RustMock@0.3.4

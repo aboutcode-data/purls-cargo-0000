@@ -4,3 +4,5 @@
 - pkg:cargo/rustls-post-quantum@0.2.2
 - pkg:cargo/rustls-post-quantum@0.2.3
 - pkg:cargo/rustls-post-quantum@0.2.4
+- pkg:cargo/rustls-post-quantum@0.3.0-dev.1
+- pkg:cargo/rustls-post-quantum@0.3.0-dev.2
