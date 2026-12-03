@@ -12,6 +12,10 @@
 - pkg:cargo/ruma-federation-api@0.13.0
 - pkg:cargo/ruma-federation-api@0.13.1
 - pkg:cargo/ruma-federation-api@0.14.0
+- pkg:cargo/ruma-federation-api@0.15.0
+- pkg:cargo/ruma-federation-api@0.16.0
+- pkg:cargo/ruma-federation-api@0.16.1
+- pkg:cargo/ruma-federation-api@0.17.0
 - pkg:cargo/ruma-federation-api@0.2.0
 - pkg:cargo/ruma-federation-api@0.3.0
 - pkg:cargo/ruma-federation-api@0.3.1
