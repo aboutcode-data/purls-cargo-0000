@@ -46,3 +46,17 @@
 - pkg:cargo/cctp-rs@5.0.0
 - pkg:cargo/cctp-rs@5.1.0
 - pkg:cargo/cctp-rs@5.1.1
+- pkg:cargo/cctp-rs@5.1.2
+- pkg:cargo/cctp-rs@5.2.0
+- pkg:cargo/cctp-rs@6.0.0
+- pkg:cargo/cctp-rs@6.0.1
+- pkg:cargo/cctp-rs@6.1.0
+- pkg:cargo/cctp-rs@6.2.0
+- pkg:cargo/cctp-rs@6.3.0
+- pkg:cargo/cctp-rs@6.4.0
+- pkg:cargo/cctp-rs@7.0.0
+- pkg:cargo/cctp-rs@7.0.1
+- pkg:cargo/cctp-rs@7.0.2
+- pkg:cargo/cctp-rs@7.1.0
+- pkg:cargo/cctp-rs@7.2.0
+- pkg:cargo/cctp-rs@8.0.0
