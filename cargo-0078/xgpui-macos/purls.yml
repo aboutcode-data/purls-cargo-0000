@@ -1,0 +1,15 @@
+- pkg:cargo/xgpui-macos@1.0.0
+- pkg:cargo/xgpui-macos@2.0.0
+- pkg:cargo/xgpui-macos@2.0.1
+- pkg:cargo/xgpui-macos@3.0.0
+- pkg:cargo/xgpui-macos@3.0.1
+- pkg:cargo/xgpui-macos@4.0.0
+- pkg:cargo/xgpui-macos@4.0.1
+- pkg:cargo/xgpui-macos@4.0.2
+- pkg:cargo/xgpui-macos@5.0.0
+- pkg:cargo/xgpui-macos@5.0.1
+- pkg:cargo/xgpui-macos@5.0.2
+- pkg:cargo/xgpui-macos@6.0.0
+- pkg:cargo/xgpui-macos@6.1.0
+- pkg:cargo/xgpui-macos@6.2.0
+- pkg:cargo/xgpui-macos@7.0.0
