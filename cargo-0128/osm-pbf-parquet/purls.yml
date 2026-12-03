@@ -1,0 +1,2 @@
+- pkg:cargo/osm-pbf-parquet@0.0.0-reserved
+- pkg:cargo/osm-pbf-parquet@0.2.0
