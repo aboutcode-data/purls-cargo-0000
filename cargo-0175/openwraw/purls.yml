@@ -14,3 +14,9 @@
 - pkg:cargo/openwraw@1.2.7
 - pkg:cargo/openwraw@1.2.8
 - pkg:cargo/openwraw@1.2.9
+- pkg:cargo/openwraw@2.0.0
+- pkg:cargo/openwraw@3.0.0
+- pkg:cargo/openwraw@4.0.0
+- pkg:cargo/openwraw@4.0.1
+- pkg:cargo/openwraw@4.0.2
+- pkg:cargo/openwraw@5.0.0
