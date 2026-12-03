@@ -1,0 +1,4 @@
+- pkg:cargo/athena-query-contracts@5.0.0
+- pkg:cargo/athena-query-contracts@5.1.0
+- pkg:cargo/athena-query-contracts@5.1.1
+- pkg:cargo/athena-query-contracts@5.2.0
