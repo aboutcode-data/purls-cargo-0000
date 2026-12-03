@@ -9,3 +9,4 @@
 - pkg:cargo/pluggable_interrupt_os@0.5.1
 - pkg:cargo/pluggable_interrupt_os@0.5.2
 - pkg:cargo/pluggable_interrupt_os@0.5.3
+- pkg:cargo/pluggable_interrupt_os@0.5.4

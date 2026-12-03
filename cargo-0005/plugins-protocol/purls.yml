@@ -6,3 +6,10 @@
 - pkg:cargo/plugins-protocol@0.7.2
 - pkg:cargo/plugins-protocol@0.7.3
 - pkg:cargo/plugins-protocol@0.7.5
+- pkg:cargo/plugins-protocol@0.8.0
+- pkg:cargo/plugins-protocol@0.8.1
+- pkg:cargo/plugins-protocol@0.8.2
+- pkg:cargo/plugins-protocol@0.8.3
+- pkg:cargo/plugins-protocol@0.8.4
+- pkg:cargo/plugins-protocol@0.8.5
+- pkg:cargo/plugins-protocol@0.8.6
