@@ -22,3 +22,9 @@
 - pkg:cargo/russh-sftp@2.1.0
 - pkg:cargo/russh-sftp@2.1.1
 - pkg:cargo/russh-sftp@2.1.2
+- pkg:cargo/russh-sftp@2.2.2
+- pkg:cargo/russh-sftp@2.3.0
+- pkg:cargo/russh-sftp@2.4.0
+- pkg:cargo/russh-sftp@3.0.0
+- pkg:cargo/russh-sftp@3.0.1
+- pkg:cargo/russh-sftp@4.0.0
