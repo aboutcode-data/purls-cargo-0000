@@ -12,6 +12,7 @@
 - pkg:cargo/rune-cli@0.13.3
 - pkg:cargo/rune-cli@0.13.4
 - pkg:cargo/rune-cli@0.14.1
+- pkg:cargo/rune-cli@0.14.2
 - pkg:cargo/rune-cli@0.2.0
 - pkg:cargo/rune-cli@0.2.1
 - pkg:cargo/rune-cli@0.2.2
