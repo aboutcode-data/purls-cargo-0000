@@ -29,3 +29,5 @@
 - pkg:cargo/acpi@6.0.1
 - pkg:cargo/acpi@6.1.0
 - pkg:cargo/acpi@6.1.1
+- pkg:cargo/acpi@7.0.0-pre1
+- pkg:cargo/acpi@7.0.0-pre2
