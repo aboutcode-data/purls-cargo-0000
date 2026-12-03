@@ -1,4 +1,9 @@
 - pkg:cargo/openjd-sessions@0.1.0
+- pkg:cargo/openjd-sessions@0.10.0
+- pkg:cargo/openjd-sessions@0.11.0
+- pkg:cargo/openjd-sessions@0.11.1
+- pkg:cargo/openjd-sessions@0.12.0
+- pkg:cargo/openjd-sessions@0.12.1
 - pkg:cargo/openjd-sessions@0.2.0
 - pkg:cargo/openjd-sessions@0.2.1
 - pkg:cargo/openjd-sessions@0.2.2
@@ -13,3 +18,15 @@
 - pkg:cargo/openjd-sessions@0.5.3
 - pkg:cargo/openjd-sessions@0.5.4
 - pkg:cargo/openjd-sessions@0.5.5
+- pkg:cargo/openjd-sessions@0.5.6
+- pkg:cargo/openjd-sessions@0.5.7
+- pkg:cargo/openjd-sessions@0.5.8
+- pkg:cargo/openjd-sessions@0.6.0
+- pkg:cargo/openjd-sessions@0.7.0
+- pkg:cargo/openjd-sessions@0.7.1
+- pkg:cargo/openjd-sessions@0.7.2
+- pkg:cargo/openjd-sessions@0.7.3
+- pkg:cargo/openjd-sessions@0.8.0
+- pkg:cargo/openjd-sessions@0.8.1
+- pkg:cargo/openjd-sessions@0.8.2
+- pkg:cargo/openjd-sessions@0.9.0
