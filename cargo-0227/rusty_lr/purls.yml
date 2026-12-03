@@ -105,6 +105,9 @@
 - pkg:cargo/rusty_lr@3.32.0
 - pkg:cargo/rusty_lr@3.33.0
 - pkg:cargo/rusty_lr@3.34.0
+- pkg:cargo/rusty_lr@3.35.0
+- pkg:cargo/rusty_lr@3.36.0
+- pkg:cargo/rusty_lr@3.37.0
 - pkg:cargo/rusty_lr@3.4.0
 - pkg:cargo/rusty_lr@3.5.0
 - pkg:cargo/rusty_lr@3.6.0
@@ -114,3 +117,11 @@
 - pkg:cargo/rusty_lr@3.8.1
 - pkg:cargo/rusty_lr@3.8.2
 - pkg:cargo/rusty_lr@3.9.0
+- pkg:cargo/rusty_lr@4.0.0
+- pkg:cargo/rusty_lr@4.1.0
+- pkg:cargo/rusty_lr@4.2.0
+- pkg:cargo/rusty_lr@4.3.0
+- pkg:cargo/rusty_lr@4.4.0
+- pkg:cargo/rusty_lr@4.5.0
+- pkg:cargo/rusty_lr@4.6.0
+- pkg:cargo/rusty_lr@4.7.0
