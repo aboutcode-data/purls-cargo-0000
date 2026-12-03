@@ -1,2 +1,12 @@
+- pkg:cargo/runkon-google@0.10.0-alpha
+- pkg:cargo/runkon-google@0.11.0-alpha
 - pkg:cargo/runkon-google@0.6.0-alpha
 - pkg:cargo/runkon-google@0.6.1-alpha
+- pkg:cargo/runkon-google@0.6.2-alpha
+- pkg:cargo/runkon-google@0.7.0-alpha
+- pkg:cargo/runkon-google@0.7.1-alpha
+- pkg:cargo/runkon-google@0.7.2-alpha
+- pkg:cargo/runkon-google@0.8.0-alpha
+- pkg:cargo/runkon-google@0.8.1-alpha
+- pkg:cargo/runkon-google@0.8.2-alpha
+- pkg:cargo/runkon-google@0.9.0-alpha
