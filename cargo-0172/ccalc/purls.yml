@@ -1,4 +1,8 @@
 - pkg:cargo/ccalc@0.21.0%2B011
 - pkg:cargo/ccalc@0.25.0
 - pkg:cargo/ccalc@0.33.0
+- pkg:cargo/ccalc@0.43.0%2B000
+- pkg:cargo/ccalc@0.44.0
+- pkg:cargo/ccalc@0.47.0
+- pkg:cargo/ccalc@0.48.0
 - pkg:cargo/ccalc@0.7.0
