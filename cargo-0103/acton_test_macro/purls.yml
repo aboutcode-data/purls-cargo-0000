@@ -1,6 +1,7 @@
 - pkg:cargo/acton_test_macro@1.0.0
 - pkg:cargo/acton_test_macro@1.0.0-beta.1
 - pkg:cargo/acton_test_macro@1.0.1
+- pkg:cargo/acton_test_macro@10.0.0
 - pkg:cargo/acton_test_macro@3.3.0
 - pkg:cargo/acton_test_macro@3.3.1
 - pkg:cargo/acton_test_macro@3.4.0
@@ -15,3 +16,12 @@
 - pkg:cargo/acton_test_macro@8.0.2
 - pkg:cargo/acton_test_macro@8.1.0
 - pkg:cargo/acton_test_macro@8.1.1
+- pkg:cargo/acton_test_macro@8.2.0
+- pkg:cargo/acton_test_macro@9.0.0
+- pkg:cargo/acton_test_macro@9.0.1
+- pkg:cargo/acton_test_macro@9.1.0
+- pkg:cargo/acton_test_macro@9.2.0
+- pkg:cargo/acton_test_macro@9.2.1
+- pkg:cargo/acton_test_macro@9.3.0
+- pkg:cargo/acton_test_macro@9.4.0
+- pkg:cargo/acton_test_macro@9.4.1
