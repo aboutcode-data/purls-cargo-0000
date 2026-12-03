@@ -21,3 +21,4 @@
 - pkg:cargo/cflx@0.6.82
 - pkg:cargo/cflx@0.6.83
 - pkg:cargo/cflx@0.6.98
+- pkg:cargo/cflx@0.7.0
