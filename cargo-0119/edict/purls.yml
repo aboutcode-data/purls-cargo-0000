@@ -26,6 +26,7 @@
 - pkg:cargo/edict@0.6.0
 - pkg:cargo/edict@0.6.1
 - pkg:cargo/edict@1.0.0-rc1
+- pkg:cargo/edict@1.0.0-rc10
 - pkg:cargo/edict@1.0.0-rc2
 - pkg:cargo/edict@1.0.0-rc3
 - pkg:cargo/edict@1.0.0-rc4
@@ -33,3 +34,4 @@
 - pkg:cargo/edict@1.0.0-rc6
 - pkg:cargo/edict@1.0.0-rc7
 - pkg:cargo/edict@1.0.0-rc8
+- pkg:cargo/edict@1.0.0-rc9
