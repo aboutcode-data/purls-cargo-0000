@@ -5,6 +5,7 @@
 - pkg:cargo/openssh-tmux@0.2.10
 - pkg:cargo/openssh-tmux@0.2.11
 - pkg:cargo/openssh-tmux@0.2.12
+- pkg:cargo/openssh-tmux@0.2.13
 - pkg:cargo/openssh-tmux@0.2.2
 - pkg:cargo/openssh-tmux@0.2.3
 - pkg:cargo/openssh-tmux@0.2.4
