@@ -312,3 +312,5 @@
 - pkg:cargo/docling-pdf@2.9.0
 - pkg:cargo/docling-pdf@2.9.1
 - pkg:cargo/docling-pdf@2.9.2
+- pkg:cargo/docling-pdf@2.92.0
+- pkg:cargo/docling-pdf@2.94.2
