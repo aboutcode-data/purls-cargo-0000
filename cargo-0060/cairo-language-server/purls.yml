@@ -59,6 +59,13 @@
 - pkg:cargo/cairo-language-server@2.20.0-rc.0
 - pkg:cargo/cairo-language-server@2.20.0-rc.1
 - pkg:cargo/cairo-language-server@2.20.0-rc.2
+- pkg:cargo/cairo-language-server@2.21.0
+- pkg:cargo/cairo-language-server@2.21.0-rc.0
+- pkg:cargo/cairo-language-server@2.22.0
+- pkg:cargo/cairo-language-server@2.22.0-rc.0
+- pkg:cargo/cairo-language-server@2.22.0-rc.1
+- pkg:cargo/cairo-language-server@2.23.0-rc.0
+- pkg:cargo/cairo-language-server@2.23.0-rc.1
 - pkg:cargo/cairo-language-server@2.3.0
 - pkg:cargo/cairo-language-server@2.3.0-rc0
 - pkg:cargo/cairo-language-server@2.3.1

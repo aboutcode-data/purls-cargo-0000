@@ -31,3 +31,10 @@
 - pkg:cargo/cairo-lint@2.20.0-rc.0
 - pkg:cargo/cairo-lint@2.20.0-rc.1
 - pkg:cargo/cairo-lint@2.20.0-rc.2
+- pkg:cargo/cairo-lint@2.21.0
+- pkg:cargo/cairo-lint@2.21.0-rc.0
+- pkg:cargo/cairo-lint@2.22.0
+- pkg:cargo/cairo-lint@2.22.0-rc.0
+- pkg:cargo/cairo-lint@2.22.0-rc.1
+- pkg:cargo/cairo-lint@2.23.0-rc.0
+- pkg:cargo/cairo-lint@2.23.0-rc.1
