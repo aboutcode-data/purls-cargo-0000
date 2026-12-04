@@ -10,3 +10,5 @@
 - pkg:cargo/edge-http@0.6.0
 - pkg:cargo/edge-http@0.6.1
 - pkg:cargo/edge-http@0.7.0
+- pkg:cargo/edge-http@0.8.0
+- pkg:cargo/edge-http@0.9.0
