@@ -1,1 +1,5 @@
 - pkg:cargo/foundry-mcp-gateway@1.5.0
+- pkg:cargo/foundry-mcp-gateway@1.6.0
+- pkg:cargo/foundry-mcp-gateway@1.7.0
+- pkg:cargo/foundry-mcp-gateway@1.8.0
+- pkg:cargo/foundry-mcp-gateway@1.8.1
