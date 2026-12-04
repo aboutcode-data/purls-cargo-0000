@@ -12,3 +12,11 @@
 - pkg:cargo/ed448-goldilocks-plus@0.14.1
 - pkg:cargo/ed448-goldilocks-plus@0.15.0
 - pkg:cargo/ed448-goldilocks-plus@0.16.0
+- pkg:cargo/ed448-goldilocks-plus@0.17.0
+- pkg:cargo/ed448-goldilocks-plus@0.17.0-rc0
+- pkg:cargo/ed448-goldilocks-plus@0.17.0-rc1
+- pkg:cargo/ed448-goldilocks-plus@0.18.0
+- pkg:cargo/ed448-goldilocks-plus@0.18.0-rc0
+- pkg:cargo/ed448-goldilocks-plus@0.18.0-rc1
+- pkg:cargo/ed448-goldilocks-plus@0.18.1
+- pkg:cargo/ed448-goldilocks-plus@0.18.2
