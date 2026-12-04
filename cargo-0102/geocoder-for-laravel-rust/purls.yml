@@ -3,3 +3,4 @@
 - pkg:cargo/geocoder-for-laravel-rust@0.2.1
 - pkg:cargo/geocoder-for-laravel-rust@1.0.1
 - pkg:cargo/geocoder-for-laravel-rust@1.1.0
+- pkg:cargo/geocoder-for-laravel-rust@2.0.0
