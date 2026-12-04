@@ -36,6 +36,7 @@
 - pkg:cargo/arche@4.17.3
 - pkg:cargo/arche@4.17.4
 - pkg:cargo/arche@4.18.0
+- pkg:cargo/arche@4.19.0
 - pkg:cargo/arche@4.2.0
 - pkg:cargo/arche@4.3.0
 - pkg:cargo/arche@4.3.1
