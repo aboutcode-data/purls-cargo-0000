@@ -1,2 +1,8 @@
 - pkg:cargo/foundation_http@0.0.1
+- pkg:cargo/foundation_http@0.0.11
+- pkg:cargo/foundation_http@0.0.12
+- pkg:cargo/foundation_http@0.0.15
+- pkg:cargo/foundation_http@0.0.17
+- pkg:cargo/foundation_http@0.0.18
 - pkg:cargo/foundation_http@0.0.2
+- pkg:cargo/foundation_http@0.0.3
