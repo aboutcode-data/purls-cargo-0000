@@ -22,3 +22,4 @@
 - pkg:cargo/bun_bundler@0.2.3
 - pkg:cargo/bun_bundler@0.2.4
 - pkg:cargo/bun_bundler@0.2.5
+- pkg:cargo/bun_bundler@0.2.7
