@@ -17,3 +17,4 @@
 - pkg:cargo/opentide-falco@1.0.0-rc.4
 - pkg:cargo/opentide-falco@1.0.0-rc.5
 - pkg:cargo/opentide-falco@1.1.0
+- pkg:cargo/opentide-falco@1.2.0
