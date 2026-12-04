@@ -45,3 +45,4 @@
 - pkg:cargo/bunsen-contracts-macros@0.44.0
 - pkg:cargo/bunsen-contracts-macros@0.45.0
 - pkg:cargo/bunsen-contracts-macros@0.46.0
+- pkg:cargo/bunsen-contracts-macros@0.47.0
