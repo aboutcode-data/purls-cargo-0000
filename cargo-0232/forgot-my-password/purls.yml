@@ -25,3 +25,5 @@
 - pkg:cargo/forgot-my-password@1.5.1
 - pkg:cargo/forgot-my-password@1.5.2
 - pkg:cargo/forgot-my-password@1.5.3
+- pkg:cargo/forgot-my-password@1.5.4
+- pkg:cargo/forgot-my-password@1.5.4-rc.1
