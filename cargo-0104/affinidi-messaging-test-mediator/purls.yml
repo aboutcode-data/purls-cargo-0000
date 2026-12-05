@@ -95,7 +95,9 @@
 - pkg:cargo/affinidi-messaging-test-mediator@0.56.0
 - pkg:cargo/affinidi-messaging-test-mediator@0.57.0
 - pkg:cargo/affinidi-messaging-test-mediator@0.58.0
+- pkg:cargo/affinidi-messaging-test-mediator@0.59.0
 - pkg:cargo/affinidi-messaging-test-mediator@0.6.0
+- pkg:cargo/affinidi-messaging-test-mediator@0.60.0
 - pkg:cargo/affinidi-messaging-test-mediator@0.7.0
 - pkg:cargo/affinidi-messaging-test-mediator@0.8.0
 - pkg:cargo/affinidi-messaging-test-mediator@0.9.0
