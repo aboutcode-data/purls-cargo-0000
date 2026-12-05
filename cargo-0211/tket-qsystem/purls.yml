@@ -22,3 +22,4 @@
 - pkg:cargo/tket-qsystem@0.29.1
 - pkg:cargo/tket-qsystem@0.30.0
 - pkg:cargo/tket-qsystem@0.30.1
+- pkg:cargo/tket-qsystem@0.30.2
