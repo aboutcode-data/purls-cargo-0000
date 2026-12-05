@@ -138,3 +138,7 @@
 - pkg:cargo/hyperlane_bootstrap@23.7.0
 - pkg:cargo/hyperlane_bootstrap@23.7.1
 - pkg:cargo/hyperlane_bootstrap@24.0.0
+- pkg:cargo/hyperlane_bootstrap@24.1.0
+- pkg:cargo/hyperlane_bootstrap@24.1.1
+- pkg:cargo/hyperlane_bootstrap@24.1.2
+- pkg:cargo/hyperlane_bootstrap@24.1.3
