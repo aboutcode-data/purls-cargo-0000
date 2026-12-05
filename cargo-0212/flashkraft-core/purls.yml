@@ -60,3 +60,4 @@
 - pkg:cargo/flashkraft-core@2.5.1
 - pkg:cargo/flashkraft-core@2.5.2
 - pkg:cargo/flashkraft-core@2.5.3
+- pkg:cargo/flashkraft-core@3.0.0
