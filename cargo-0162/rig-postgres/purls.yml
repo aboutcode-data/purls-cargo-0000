@@ -52,3 +52,4 @@
 - pkg:cargo/rig-postgres@0.46.0-rc.1
 - pkg:cargo/rig-postgres@0.47.0
 - pkg:cargo/rig-postgres@0.47.1
+- pkg:cargo/rig-postgres@0.47.2
