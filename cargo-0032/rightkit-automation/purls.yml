@@ -14,3 +14,5 @@
 - pkg:cargo/rightkit-automation@0.7.3
 - pkg:cargo/rightkit-automation@0.7.4
 - pkg:cargo/rightkit-automation@0.7.6
+- pkg:cargo/rightkit-automation@0.7.8
+- pkg:cargo/rightkit-automation@0.7.9
