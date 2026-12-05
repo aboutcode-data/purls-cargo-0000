@@ -27,7 +27,9 @@
 - pkg:cargo/printobserver-core@0.16.3
 - pkg:cargo/printobserver-core@0.17.0
 - pkg:cargo/printobserver-core@0.18.0
+- pkg:cargo/printobserver-core@0.19.0
 - pkg:cargo/printobserver-core@0.2.0
+- pkg:cargo/printobserver-core@0.20.0
 - pkg:cargo/printobserver-core@0.3.0
 - pkg:cargo/printobserver-core@0.4.0
 - pkg:cargo/printobserver-core@0.4.1
