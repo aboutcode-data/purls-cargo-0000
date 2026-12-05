@@ -1,3 +1,4 @@
+- pkg:cargo/proofmode@0.14.0
 - pkg:cargo/proofmode@0.2.0
 - pkg:cargo/proofmode@0.8.0
 - pkg:cargo/proofmode@0.8.1
