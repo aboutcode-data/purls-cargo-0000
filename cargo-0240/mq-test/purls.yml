@@ -1,6 +1,8 @@
 - pkg:cargo/mq-test@0.10.0
 - pkg:cargo/mq-test@0.10.1
 - pkg:cargo/mq-test@0.10.2
+- pkg:cargo/mq-test@0.11.0
+- pkg:cargo/mq-test@0.11.1
 - pkg:cargo/mq-test@0.5.26
 - pkg:cargo/mq-test@0.5.27
 - pkg:cargo/mq-test@0.5.28
