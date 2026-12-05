@@ -12,6 +12,8 @@
 - pkg:cargo/affinidi-did-resolver-cache-server@0.11.2
 - pkg:cargo/affinidi-did-resolver-cache-server@0.12.0
 - pkg:cargo/affinidi-did-resolver-cache-server@0.13.0
+- pkg:cargo/affinidi-did-resolver-cache-server@0.14.0
+- pkg:cargo/affinidi-did-resolver-cache-server@0.14.1
 - pkg:cargo/affinidi-did-resolver-cache-server@0.2.1
 - pkg:cargo/affinidi-did-resolver-cache-server@0.2.2
 - pkg:cargo/affinidi-did-resolver-cache-server@0.2.3
