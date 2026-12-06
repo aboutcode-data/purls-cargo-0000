@@ -2,3 +2,8 @@
 - pkg:cargo/aoc_leaderbot_aws_lambda_impl@1.0.0
 - pkg:cargo/aoc_leaderbot_aws_lambda_impl@2.0.0
 - pkg:cargo/aoc_leaderbot_aws_lambda_impl@3.0.0
+- pkg:cargo/aoc_leaderbot_aws_lambda_impl@4.0.0
+- pkg:cargo/aoc_leaderbot_aws_lambda_impl@4.0.1
+- pkg:cargo/aoc_leaderbot_aws_lambda_impl@4.0.2
+- pkg:cargo/aoc_leaderbot_aws_lambda_impl@4.0.3
+- pkg:cargo/aoc_leaderbot_aws_lambda_impl@4.0.4

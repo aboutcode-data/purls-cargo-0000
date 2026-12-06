@@ -56,3 +56,6 @@
 - pkg:cargo/bssl-cmake-sys@0.1.2607280
 - pkg:cargo/bssl-cmake-sys@0.1.2607300
 - pkg:cargo/bssl-cmake-sys@0.1.2608130
+- pkg:cargo/bssl-cmake-sys@0.1.2609290
+- pkg:cargo/bssl-cmake-sys@0.1.2610200
+- pkg:cargo/bssl-cmake-sys@0.1.2611050

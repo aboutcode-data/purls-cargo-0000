@@ -8,3 +8,11 @@
 - pkg:cargo/aoc_api@3.0.1
 - pkg:cargo/aoc_api@3.0.2
 - pkg:cargo/aoc_api@3.0.3
+- pkg:cargo/aoc_api@3.0.4
+- pkg:cargo/aoc_api@4.0.0
+- pkg:cargo/aoc_api@4.1.0
+- pkg:cargo/aoc_api@5.0.0
+- pkg:cargo/aoc_api@5.0.1
+- pkg:cargo/aoc_api@5.0.2
+- pkg:cargo/aoc_api@5.0.3
+- pkg:cargo/aoc_api@5.0.4
