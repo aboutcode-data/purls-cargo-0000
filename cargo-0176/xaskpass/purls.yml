@@ -20,3 +20,5 @@
 - pkg:cargo/xaskpass@2.5.8
 - pkg:cargo/xaskpass@2.5.9
 - pkg:cargo/xaskpass@2.6.0
+- pkg:cargo/xaskpass@3.0.0
+- pkg:cargo/xaskpass@3.0.1
