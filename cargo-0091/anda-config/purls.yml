@@ -41,6 +41,7 @@
 - pkg:cargo/anda-config@0.8.14
 - pkg:cargo/anda-config@0.8.15
 - pkg:cargo/anda-config@0.8.17
+- pkg:cargo/anda-config@0.8.18
 - pkg:cargo/anda-config@0.8.2
 - pkg:cargo/anda-config@0.8.3
 - pkg:cargo/anda-config@0.8.5
