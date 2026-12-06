@@ -5,3 +5,4 @@
 - pkg:cargo/open-client@0.4.0
 - pkg:cargo/open-client@1.0.0
 - pkg:cargo/open-client@1.1.0
+- pkg:cargo/open-client@1.1.1
