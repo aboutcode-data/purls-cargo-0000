@@ -10,3 +10,4 @@
 - pkg:cargo/anstyle-parse@0.2.6
 - pkg:cargo/anstyle-parse@0.2.7
 - pkg:cargo/anstyle-parse@1.0.0
+- pkg:cargo/anstyle-parse@1.0.1
