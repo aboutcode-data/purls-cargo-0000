@@ -18,3 +18,4 @@
 - pkg:cargo/hyperdb-compile-check@1.0.0-rc.4
 - pkg:cargo/hyperdb-compile-check@1.0.0-rc.5
 - pkg:cargo/hyperdb-compile-check@1.0.0-rc.6
+- pkg:cargo/hyperdb-compile-check@1.0.0-rc.7
