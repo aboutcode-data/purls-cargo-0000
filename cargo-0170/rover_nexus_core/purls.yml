@@ -10,3 +10,4 @@
 - pkg:cargo/rover_nexus_core@0.5.5
 - pkg:cargo/rover_nexus_core@0.5.6
 - pkg:cargo/rover_nexus_core@0.6.0
+- pkg:cargo/rover_nexus_core@0.6.1
