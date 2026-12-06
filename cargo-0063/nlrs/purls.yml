@@ -4,3 +4,5 @@
 - pkg:cargo/nlrs@0.2.3
 - pkg:cargo/nlrs@0.2.4
 - pkg:cargo/nlrs@0.2.5
+- pkg:cargo/nlrs@0.3.0
+- pkg:cargo/nlrs@0.4.0
