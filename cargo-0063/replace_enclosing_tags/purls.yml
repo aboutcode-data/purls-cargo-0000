@@ -1,1 +1,2 @@
 - pkg:cargo/replace_enclosing_tags@0.1.0
+- pkg:cargo/replace_enclosing_tags@1.0.0
