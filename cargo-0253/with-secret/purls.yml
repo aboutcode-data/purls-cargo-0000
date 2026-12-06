@@ -4,3 +4,4 @@
 - pkg:cargo/with-secret@0.16.0
 - pkg:cargo/with-secret@0.17.0
 - pkg:cargo/with-secret@0.17.2
+- pkg:cargo/with-secret@0.18.0
