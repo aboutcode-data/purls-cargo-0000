@@ -4,3 +4,9 @@
 - pkg:cargo/rp2350-linker@0.2.1
 - pkg:cargo/rp2350-linker@0.2.2
 - pkg:cargo/rp2350-linker@0.2.3
+- pkg:cargo/rp2350-linker@0.3.0
+- pkg:cargo/rp2350-linker@0.4.0
+- pkg:cargo/rp2350-linker@0.5.0
+- pkg:cargo/rp2350-linker@0.5.1
+- pkg:cargo/rp2350-linker@0.5.2
+- pkg:cargo/rp2350-linker@1.0.0
