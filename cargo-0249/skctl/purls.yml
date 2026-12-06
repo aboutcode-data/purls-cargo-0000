@@ -16,3 +16,4 @@
 - pkg:cargo/skctl@2.6.1
 - pkg:cargo/skctl@2.7.0
 - pkg:cargo/skctl@2.7.1
+- pkg:cargo/skctl@2.7.2
