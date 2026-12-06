@@ -3,3 +3,13 @@
 - pkg:cargo/reqsign-core@2.0.1
 - pkg:cargo/reqsign-core@2.0.2
 - pkg:cargo/reqsign-core@3.0.0
+- pkg:cargo/reqsign-core@3.0.1
+- pkg:cargo/reqsign-core@3.1.0
+- pkg:cargo/reqsign-core@3.2.0
+- pkg:cargo/reqsign-core@3.2.1
+- pkg:cargo/reqsign-core@3.3.0
+- pkg:cargo/reqsign-core@3.3.1
+- pkg:cargo/reqsign-core@3.3.2
+- pkg:cargo/reqsign-core@3.3.3
+- pkg:cargo/reqsign-core@3.3.4
+- pkg:cargo/reqsign-core@4.0.0
