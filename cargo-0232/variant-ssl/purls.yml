@@ -91,3 +91,4 @@
 - pkg:cargo/variant-ssl@0.18.3
 - pkg:cargo/variant-ssl@0.18.4
 - pkg:cargo/variant-ssl@0.18.5
+- pkg:cargo/variant-ssl@0.18.6
