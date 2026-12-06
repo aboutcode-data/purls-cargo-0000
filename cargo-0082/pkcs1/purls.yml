@@ -19,6 +19,7 @@
 - pkg:cargo/pkcs1@0.7.3
 - pkg:cargo/pkcs1@0.7.4
 - pkg:cargo/pkcs1@0.7.5
+- pkg:cargo/pkcs1@0.8.0
 - pkg:cargo/pkcs1@0.8.0-pre.0
 - pkg:cargo/pkcs1@0.8.0-rc.0
 - pkg:cargo/pkcs1@0.8.0-rc.1
