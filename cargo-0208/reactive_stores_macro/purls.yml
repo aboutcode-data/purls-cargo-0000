@@ -24,4 +24,11 @@
 - pkg:cargo/reactive_stores_macro@0.2.6
 - pkg:cargo/reactive_stores_macro@0.4.1
 - pkg:cargo/reactive_stores_macro@0.4.2
+- pkg:cargo/reactive_stores_macro@0.4.3
+- pkg:cargo/reactive_stores_macro@0.4.4
 - pkg:cargo/reactive_stores_macro@0.5.0-alpha
+- pkg:cargo/reactive_stores_macro@0.5.0-beta
+- pkg:cargo/reactive_stores_macro@0.5.0-beta2
+- pkg:cargo/reactive_stores_macro@0.5.0-rc0
+- pkg:cargo/reactive_stores_macro@0.5.0-rc1
+- pkg:cargo/reactive_stores_macro@0.5.0-rc2
