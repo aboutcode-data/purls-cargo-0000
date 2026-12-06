@@ -7,3 +7,4 @@
 - pkg:cargo/opentools@0.1.2
 - pkg:cargo/opentools@0.1.2-alpha
 - pkg:cargo/opentools@0.1.2-beta
+- pkg:cargo/opentools@0.2.0
