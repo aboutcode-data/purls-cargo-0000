@@ -81,7 +81,9 @@
 - pkg:cargo/tun-rs@2.8.16
 - pkg:cargo/tun-rs@2.8.17
 - pkg:cargo/tun-rs@2.8.18
+- pkg:cargo/tun-rs@2.8.19
 - pkg:cargo/tun-rs@2.8.2
+- pkg:cargo/tun-rs@2.8.20
 - pkg:cargo/tun-rs@2.8.3
 - pkg:cargo/tun-rs@2.8.4
 - pkg:cargo/tun-rs@2.8.5
