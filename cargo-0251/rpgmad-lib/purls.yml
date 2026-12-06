@@ -5,3 +5,7 @@
 - pkg:cargo/rpgmad-lib@4.0.0
 - pkg:cargo/rpgmad-lib@5.0.0
 - pkg:cargo/rpgmad-lib@5.0.1
+- pkg:cargo/rpgmad-lib@5.0.2
+- pkg:cargo/rpgmad-lib@6.0.0
+- pkg:cargo/rpgmad-lib@7.0.0
+- pkg:cargo/rpgmad-lib@8.0.0
