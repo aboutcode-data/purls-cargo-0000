@@ -59,3 +59,4 @@
 - pkg:cargo/wit-bindgen-csharp@0.61.1
 - pkg:cargo/wit-bindgen-csharp@0.62.0
 - pkg:cargo/wit-bindgen-csharp@0.63.0
+- pkg:cargo/wit-bindgen-csharp@0.64.0
