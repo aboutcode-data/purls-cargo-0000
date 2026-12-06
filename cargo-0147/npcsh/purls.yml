@@ -52,6 +52,7 @@
 - pkg:cargo/npcsh@2.1.25
 - pkg:cargo/npcsh@2.1.26
 - pkg:cargo/npcsh@2.1.27
+- pkg:cargo/npcsh@2.1.28
 - pkg:cargo/npcsh@2.1.3
 - pkg:cargo/npcsh@2.1.4
 - pkg:cargo/npcsh@2.1.5
