@@ -62,7 +62,14 @@
 - pkg:cargo/willbooster-tree-sitter-javascript@27.0.1
 - pkg:cargo/willbooster-tree-sitter-javascript@27.0.2
 - pkg:cargo/willbooster-tree-sitter-javascript@27.0.3
+- pkg:cargo/willbooster-tree-sitter-javascript@28.0.0
+- pkg:cargo/willbooster-tree-sitter-javascript@29.0.0
 - pkg:cargo/willbooster-tree-sitter-javascript@3.0.0
+- pkg:cargo/willbooster-tree-sitter-javascript@30.0.0
+- pkg:cargo/willbooster-tree-sitter-javascript@30.0.1
+- pkg:cargo/willbooster-tree-sitter-javascript@31.0.0
+- pkg:cargo/willbooster-tree-sitter-javascript@32.0.0
+- pkg:cargo/willbooster-tree-sitter-javascript@32.1.0
 - pkg:cargo/willbooster-tree-sitter-javascript@4.0.0
 - pkg:cargo/willbooster-tree-sitter-javascript@4.0.1
 - pkg:cargo/willbooster-tree-sitter-javascript@4.0.2
