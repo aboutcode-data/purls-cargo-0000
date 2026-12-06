@@ -14,11 +14,16 @@
 - pkg:cargo/reqwest-streams@0.15.0
 - pkg:cargo/reqwest-streams@0.16.0
 - pkg:cargo/reqwest-streams@0.17.0
+- pkg:cargo/reqwest-streams@0.18.0
+- pkg:cargo/reqwest-streams@0.19.0
+- pkg:cargo/reqwest-streams@0.19.1
 - pkg:cargo/reqwest-streams@0.2.0
 - pkg:cargo/reqwest-streams@0.2.2
 - pkg:cargo/reqwest-streams@0.2.3
 - pkg:cargo/reqwest-streams@0.2.4
 - pkg:cargo/reqwest-streams@0.2.5
+- pkg:cargo/reqwest-streams@0.20.0
+- pkg:cargo/reqwest-streams@0.21.0
 - pkg:cargo/reqwest-streams@0.3.0
 - pkg:cargo/reqwest-streams@0.4.0
 - pkg:cargo/reqwest-streams@0.5.0
