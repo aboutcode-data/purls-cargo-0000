@@ -4,3 +4,4 @@
 - pkg:cargo/lsm303dlhc-ng@0.3.3
 - pkg:cargo/lsm303dlhc-ng@0.3.4
 - pkg:cargo/lsm303dlhc-ng@0.4.0
+- pkg:cargo/lsm303dlhc-ng@0.5.0
