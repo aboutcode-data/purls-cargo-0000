@@ -13,3 +13,4 @@
 - pkg:cargo/rlobkit-app-events@0.6.2
 - pkg:cargo/rlobkit-app-events@0.6.3
 - pkg:cargo/rlobkit-app-events@0.7.0
+- pkg:cargo/rlobkit-app-events@0.8.0
