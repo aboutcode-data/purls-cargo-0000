@@ -1,1 +1,4 @@
 - pkg:cargo/register-actix-routes@0.1.1
+- pkg:cargo/register-actix-routes@1.0.0
+- pkg:cargo/register-actix-routes@1.0.1
+- pkg:cargo/register-actix-routes@1.0.2
