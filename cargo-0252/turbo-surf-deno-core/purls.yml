@@ -4,3 +4,5 @@
 - pkg:cargo/turbo-surf-deno-core@0.412.3
 - pkg:cargo/turbo-surf-deno-core@0.412.4
 - pkg:cargo/turbo-surf-deno-core@0.412.5
+- pkg:cargo/turbo-surf-deno-core@0.412.6
+- pkg:cargo/turbo-surf-deno-core@0.412.7
