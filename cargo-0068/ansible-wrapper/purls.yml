@@ -17,6 +17,7 @@
 - pkg:cargo/ansible-wrapper@2026.11.1
 - pkg:cargo/ansible-wrapper@2026.11.11
 - pkg:cargo/ansible-wrapper@2026.11.18
+- pkg:cargo/ansible-wrapper@2026.12.3
 - pkg:cargo/ansible-wrapper@2026.2.15
 - pkg:cargo/ansible-wrapper@2026.2.22
 - pkg:cargo/ansible-wrapper@2026.2.8
