@@ -247,3 +247,9 @@
 - pkg:cargo/vta-service@0.9.8
 - pkg:cargo/vta-service@0.9.9
 - pkg:cargo/vta-service@0.90.0
+- pkg:cargo/vta-service@0.91.0
+- pkg:cargo/vta-service@0.92.0
+- pkg:cargo/vta-service@0.93.0
+- pkg:cargo/vta-service@0.94.0
+- pkg:cargo/vta-service@0.95.0
+- pkg:cargo/vta-service@0.96.0
