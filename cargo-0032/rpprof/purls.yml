@@ -1,5 +1,12 @@
 - pkg:cargo/rpprof@0.16.0
 - pkg:cargo/rpprof@0.16.1
+- pkg:cargo/rpprof@0.16.2
+- pkg:cargo/rpprof@0.16.3
+- pkg:cargo/rpprof@0.16.4
 - pkg:cargo/rpprof@0.17.0
 - pkg:cargo/rpprof@0.18.0
 - pkg:cargo/rpprof@0.18.1
+- pkg:cargo/rpprof@0.18.2
+- pkg:cargo/rpprof@0.18.3
+- pkg:cargo/rpprof@0.18.4
+- pkg:cargo/rpprof@0.18.5
