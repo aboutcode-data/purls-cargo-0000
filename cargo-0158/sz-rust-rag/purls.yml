@@ -2,3 +2,4 @@
 - pkg:cargo/sz-rust-rag@1.4.0
 - pkg:cargo/sz-rust-rag@1.6.0
 - pkg:cargo/sz-rust-rag@1.7.0
+- pkg:cargo/sz-rust-rag@2.1.0

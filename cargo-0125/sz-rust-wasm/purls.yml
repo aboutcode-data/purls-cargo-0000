@@ -1,2 +1,3 @@
 - pkg:cargo/sz-rust-wasm@1.2.0
 - pkg:cargo/sz-rust-wasm@1.4.0
+- pkg:cargo/sz-rust-wasm@2.1.0
