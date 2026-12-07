@@ -14,6 +14,7 @@
 - pkg:cargo/rightkit-tauri-shell@0.8.12
 - pkg:cargo/rightkit-tauri-shell@0.8.13
 - pkg:cargo/rightkit-tauri-shell@0.8.14
+- pkg:cargo/rightkit-tauri-shell@0.8.15
 - pkg:cargo/rightkit-tauri-shell@0.8.2
 - pkg:cargo/rightkit-tauri-shell@0.8.5
 - pkg:cargo/rightkit-tauri-shell@0.8.6
