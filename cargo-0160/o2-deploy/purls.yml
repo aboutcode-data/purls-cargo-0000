@@ -100,3 +100,4 @@
 - pkg:cargo/o2-deploy@0.7.0-rc2
 - pkg:cargo/o2-deploy@0.7.0-rc3
 - pkg:cargo/o2-deploy@0.7.0-rc5
+- pkg:cargo/o2-deploy@0.7.0-rc6
