@@ -4,6 +4,7 @@
 - pkg:cargo/anda_db_hnsw@0.13.0
 - pkg:cargo/anda_db_hnsw@0.14.0
 - pkg:cargo/anda_db_hnsw@0.14.1
+- pkg:cargo/anda_db_hnsw@0.14.2
 - pkg:cargo/anda_db_hnsw@0.2.0
 - pkg:cargo/anda_db_hnsw@0.2.1
 - pkg:cargo/anda_db_hnsw@0.4.0
