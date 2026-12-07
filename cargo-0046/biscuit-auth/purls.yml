@@ -48,3 +48,4 @@
 - pkg:cargo/biscuit-auth@7.0.0-alpha.2
 - pkg:cargo/biscuit-auth@7.0.0-alpha.3
 - pkg:cargo/biscuit-auth@7.0.0-alpha.4
+- pkg:cargo/biscuit-auth@7.0.0-rc.1
