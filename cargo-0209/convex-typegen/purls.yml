@@ -6,3 +6,4 @@
 - pkg:cargo/convex-typegen@0.4.0
 - pkg:cargo/convex-typegen@1.0.0
 - pkg:cargo/convex-typegen@1.1.0
+- pkg:cargo/convex-typegen@1.1.1
