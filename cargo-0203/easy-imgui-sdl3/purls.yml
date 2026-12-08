@@ -6,3 +6,4 @@
 - pkg:cargo/easy-imgui-sdl3@0.23.1
 - pkg:cargo/easy-imgui-sdl3@0.24.0
 - pkg:cargo/easy-imgui-sdl3@0.25.0
+- pkg:cargo/easy-imgui-sdl3@0.26.0
