@@ -39,6 +39,8 @@
 - pkg:cargo/color-output@10.9.0
 - pkg:cargo/color-output@11.0.0
 - pkg:cargo/color-output@11.1.0
+- pkg:cargo/color-output@11.2.0
+- pkg:cargo/color-output@11.3.0
 - pkg:cargo/color-output@3.0.0
 - pkg:cargo/color-output@3.0.1
 - pkg:cargo/color-output@4.0.0
