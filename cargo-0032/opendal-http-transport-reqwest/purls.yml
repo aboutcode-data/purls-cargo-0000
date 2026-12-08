@@ -7,3 +7,4 @@
 - pkg:cargo/opendal-http-transport-reqwest@0.59.3
 - pkg:cargo/opendal-http-transport-reqwest@0.59.4
 - pkg:cargo/opendal-http-transport-reqwest@0.59.5
+- pkg:cargo/opendal-http-transport-reqwest@0.60.0

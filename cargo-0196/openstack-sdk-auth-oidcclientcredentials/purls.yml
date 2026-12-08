@@ -1,2 +1,3 @@
 - pkg:cargo/openstack-sdk-auth-oidcclientcredentials@0.22.7
 - pkg:cargo/openstack-sdk-auth-oidcclientcredentials@0.23.0
+- pkg:cargo/openstack-sdk-auth-oidcclientcredentials@0.24.0
