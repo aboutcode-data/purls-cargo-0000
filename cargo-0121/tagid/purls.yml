@@ -8,3 +8,5 @@
 - pkg:cargo/tagid@1.2.1
 - pkg:cargo/tagid@1.3.0
 - pkg:cargo/tagid@2.0.0
+- pkg:cargo/tagid@2.1.0
+- pkg:cargo/tagid@2.2.0
