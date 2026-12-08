@@ -4,3 +4,4 @@
 - pkg:cargo/russh-util@0.50.0
 - pkg:cargo/russh-util@0.51.0
 - pkg:cargo/russh-util@0.52.0
+- pkg:cargo/russh-util@0.66.0
