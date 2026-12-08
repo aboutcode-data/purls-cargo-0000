@@ -5,3 +5,4 @@
 - pkg:cargo/eryx-build@0.16.5
 - pkg:cargo/eryx-build@0.16.6
 - pkg:cargo/eryx-build@0.17.0
+- pkg:cargo/eryx-build@0.17.1
