@@ -21,3 +21,4 @@
 - pkg:cargo/openai_rust_sdk@2.0.7
 - pkg:cargo/openai_rust_sdk@3.0.0
 - pkg:cargo/openai_rust_sdk@3.0.1
+- pkg:cargo/openai_rust_sdk@3.0.2
