@@ -1,1 +1,3 @@
 - pkg:cargo/df-aster-core@0.0.1-beta
+- pkg:cargo/df-aster-core@1.0.0
+- pkg:cargo/df-aster-core@1.0.1
