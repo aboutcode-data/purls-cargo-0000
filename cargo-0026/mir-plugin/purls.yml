@@ -1,5 +1,6 @@
 - pkg:cargo/mir-plugin@0.100.0
 - pkg:cargo/mir-plugin@0.101.0
+- pkg:cargo/mir-plugin@0.102.0
 - pkg:cargo/mir-plugin@0.59.1
 - pkg:cargo/mir-plugin@0.59.2
 - pkg:cargo/mir-plugin@0.60.0
