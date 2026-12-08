@@ -1,1 +1,2 @@
 - pkg:cargo/acrylmicrovm-libgvproxy-sys@0.13.1
+- pkg:cargo/acrylmicrovm-libgvproxy-sys@0.13.2
