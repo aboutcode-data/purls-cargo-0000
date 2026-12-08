@@ -47,3 +47,4 @@
 - pkg:cargo/rust-rocksdb@0.53.0
 - pkg:cargo/rust-rocksdb@0.54.0
 - pkg:cargo/rust-rocksdb@0.54.1
+- pkg:cargo/rust-rocksdb@0.55.0
