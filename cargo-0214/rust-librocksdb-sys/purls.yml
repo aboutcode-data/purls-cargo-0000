@@ -42,3 +42,4 @@
 - pkg:cargo/rust-librocksdb-sys@0.48.1%2B11.8.1
 - pkg:cargo/rust-librocksdb-sys@0.49.0%2B11.12.0
 - pkg:cargo/rust-librocksdb-sys@0.49.1%2B11.12.0
+- pkg:cargo/rust-librocksdb-sys@0.50.0%2B11.14.0
