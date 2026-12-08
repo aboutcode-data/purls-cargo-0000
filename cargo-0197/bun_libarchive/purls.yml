@@ -13,3 +13,5 @@
 - pkg:cargo/bun_libarchive@0.1.9
 - pkg:cargo/bun_libarchive@0.2.0
 - pkg:cargo/bun_libarchive@0.2.1
+- pkg:cargo/bun_libarchive@0.2.2
+- pkg:cargo/bun_libarchive@0.2.3
