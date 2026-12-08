@@ -1,2 +1,4 @@
+- pkg:cargo/midimap@2026.12.6
+- pkg:cargo/midimap@2026.12.7
 - pkg:cargo/midimap@2026.4.25
 - pkg:cargo/midimap@2026.4.26
