@@ -31,6 +31,8 @@
 - pkg:cargo/quilt-cli@0.42.0-rc.1
 - pkg:cargo/quilt-cli@0.42.0-rc.2
 - pkg:cargo/quilt-cli@0.42.0-rc.3
+- pkg:cargo/quilt-cli@4.0.0-alpha.7
+- pkg:cargo/quilt-cli@4.0.0-alpha.8
 - pkg:cargo/quilt-cli@9.0.0-alpha.1
 - pkg:cargo/quilt-cli@9.0.0-alpha.2
 - pkg:cargo/quilt-cli@9.0.0-alpha.3
