@@ -96,6 +96,7 @@
 - pkg:cargo/iggy@0.12.1-edge.1
 - pkg:cargo/iggy@0.12.1-edge.2
 - pkg:cargo/iggy@0.12.1-edge.3
+- pkg:cargo/iggy@0.12.1-edge.4
 - pkg:cargo/iggy@0.2.0
 - pkg:cargo/iggy@0.2.10
 - pkg:cargo/iggy@0.2.11
