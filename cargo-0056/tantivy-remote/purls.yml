@@ -5,6 +5,7 @@
 - pkg:cargo/tantivy-remote@0.1.4
 - pkg:cargo/tantivy-remote@0.10.0
 - pkg:cargo/tantivy-remote@0.10.1
+- pkg:cargo/tantivy-remote@0.10.2
 - pkg:cargo/tantivy-remote@0.2.0
 - pkg:cargo/tantivy-remote@0.2.1
 - pkg:cargo/tantivy-remote@0.2.2
