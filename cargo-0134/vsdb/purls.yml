@@ -231,6 +231,7 @@
 - pkg:cargo/vsdb@19.0.3
 - pkg:cargo/vsdb@19.0.4
 - pkg:cargo/vsdb@19.0.5
+- pkg:cargo/vsdb@19.0.8
 - pkg:cargo/vsdb@2.0.0
 - pkg:cargo/vsdb@3.0.0
 - pkg:cargo/vsdb@4.0.0
