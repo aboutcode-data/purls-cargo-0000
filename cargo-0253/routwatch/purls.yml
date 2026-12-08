@@ -1,3 +1,4 @@
 - pkg:cargo/routwatch@0.10.6
 - pkg:cargo/routwatch@0.11.0
 - pkg:cargo/routwatch@0.11.1
+- pkg:cargo/routwatch@0.11.2
