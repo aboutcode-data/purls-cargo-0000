@@ -28,6 +28,8 @@
 - pkg:cargo/ifc-lite-ffi@31.1.1
 - pkg:cargo/ifc-lite-ffi@31.2.0
 - pkg:cargo/ifc-lite-ffi@31.3.0
+- pkg:cargo/ifc-lite-ffi@32.0.0
+- pkg:cargo/ifc-lite-ffi@33.0.0
 - pkg:cargo/ifc-lite-ffi@4.1.0
 - pkg:cargo/ifc-lite-ffi@4.1.1
 - pkg:cargo/ifc-lite-ffi@4.1.2
