@@ -6,3 +6,4 @@
 - pkg:cargo/cordex-axum@0.2.6
 - pkg:cargo/cordex-axum@0.3.0
 - pkg:cargo/cordex-axum@0.3.1
+- pkg:cargo/cordex-axum@0.3.2
