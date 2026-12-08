@@ -1,3 +1,5 @@
 - pkg:cargo/atomic-circuit-breaker@10.11.0
 - pkg:cargo/atomic-circuit-breaker@11.0.0
 - pkg:cargo/atomic-circuit-breaker@11.1.0
+- pkg:cargo/atomic-circuit-breaker@11.2.0
+- pkg:cargo/atomic-circuit-breaker@11.3.0
