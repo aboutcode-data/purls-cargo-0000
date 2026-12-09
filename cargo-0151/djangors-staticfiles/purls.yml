@@ -18,3 +18,4 @@
 - pkg:cargo/djangors-staticfiles@0.9.0
 - pkg:cargo/djangors-staticfiles@1.0.0
 - pkg:cargo/djangors-staticfiles@1.1.0
+- pkg:cargo/djangors-staticfiles@1.1.1
