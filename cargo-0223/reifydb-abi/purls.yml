@@ -13,3 +13,7 @@
 - pkg:cargo/reifydb-abi@0.4.9
 - pkg:cargo/reifydb-abi@0.5.0
 - pkg:cargo/reifydb-abi@0.5.6
+- pkg:cargo/reifydb-abi@0.6.0
+- pkg:cargo/reifydb-abi@0.7.0
+- pkg:cargo/reifydb-abi@0.8.0
+- pkg:cargo/reifydb-abi@0.8.1

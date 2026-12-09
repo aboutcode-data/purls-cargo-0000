@@ -3,3 +3,5 @@
 - pkg:cargo/reifydb-wire-format@0.4.13
 - pkg:cargo/reifydb-wire-format@0.5.0
 - pkg:cargo/reifydb-wire-format@0.5.6
+- pkg:cargo/reifydb-wire-format@0.6.0
+- pkg:cargo/reifydb-wire-format@0.7.0
