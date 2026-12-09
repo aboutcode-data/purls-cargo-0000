@@ -99,6 +99,17 @@
 - pkg:cargo/revm@38.0.0
 - pkg:cargo/revm@39.0.0
 - pkg:cargo/revm@4.0.0
+- pkg:cargo/revm@40.0.0
+- pkg:cargo/revm@40.0.1
+- pkg:cargo/revm@40.0.2
+- pkg:cargo/revm@40.0.3
+- pkg:cargo/revm@41.0.0
+- pkg:cargo/revm@42.0.0
+- pkg:cargo/revm@42.0.1
+- pkg:cargo/revm@43.0.0
+- pkg:cargo/revm@43.0.1
+- pkg:cargo/revm@43.0.2
+- pkg:cargo/revm@43.0.3
 - pkg:cargo/revm@5.0.0
 - pkg:cargo/revm@6.0.0
 - pkg:cargo/revm@6.1.0
