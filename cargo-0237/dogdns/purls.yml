@@ -1,3 +1,4 @@
+- pkg:cargo/dogdns@0.10.2
 - pkg:cargo/dogdns@0.7.12
 - pkg:cargo/dogdns@0.7.16
 - pkg:cargo/dogdns@0.8.0
