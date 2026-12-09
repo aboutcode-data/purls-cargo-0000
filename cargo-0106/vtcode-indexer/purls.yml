@@ -293,6 +293,12 @@
 - pkg:cargo/vtcode-indexer@0.186.0
 - pkg:cargo/vtcode-indexer@0.187.0
 - pkg:cargo/vtcode-indexer@0.188.0
+- pkg:cargo/vtcode-indexer@0.188.1
+- pkg:cargo/vtcode-indexer@0.188.2
+- pkg:cargo/vtcode-indexer@0.188.3
+- pkg:cargo/vtcode-indexer@0.188.4
+- pkg:cargo/vtcode-indexer@0.188.5
+- pkg:cargo/vtcode-indexer@0.189.0
 - pkg:cargo/vtcode-indexer@0.30.7
 - pkg:cargo/vtcode-indexer@0.31.0
 - pkg:cargo/vtcode-indexer@0.33.0
