@@ -49,6 +49,7 @@
 - pkg:cargo/willbooster-tree-sitter-haskell@31.0.0
 - pkg:cargo/willbooster-tree-sitter-haskell@31.1.0
 - pkg:cargo/willbooster-tree-sitter-haskell@31.2.0
+- pkg:cargo/willbooster-tree-sitter-haskell@31.2.1
 - pkg:cargo/willbooster-tree-sitter-haskell@4.0.0
 - pkg:cargo/willbooster-tree-sitter-haskell@4.1.0
 - pkg:cargo/willbooster-tree-sitter-haskell@4.1.1
