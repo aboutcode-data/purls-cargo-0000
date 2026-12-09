@@ -20,3 +20,4 @@
 - pkg:cargo/reglow@0.8.0
 - pkg:cargo/reglow@0.9.0
 - pkg:cargo/reglow@1.0.0
+- pkg:cargo/reglow@1.1.0
