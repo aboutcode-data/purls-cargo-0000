@@ -30,6 +30,7 @@
 - pkg:cargo/ret2script@1.7.4
 - pkg:cargo/ret2script@1.8.0
 - pkg:cargo/ret2script@1.8.1
+- pkg:cargo/ret2script@1.8.10
 - pkg:cargo/ret2script@1.8.2
 - pkg:cargo/ret2script@1.8.3
 - pkg:cargo/ret2script@1.8.4

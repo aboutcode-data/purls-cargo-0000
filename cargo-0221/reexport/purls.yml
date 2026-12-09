@@ -1,1 +1,5 @@
 - pkg:cargo/reexport@1.0.0
+- pkg:cargo/reexport@2.0.0
+- pkg:cargo/reexport@2.0.0-rc1
+- pkg:cargo/reexport@2.0.0-rc2
+- pkg:cargo/reexport@2.0.0-rc3
