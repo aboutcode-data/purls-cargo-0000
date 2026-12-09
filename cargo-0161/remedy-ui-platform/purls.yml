@@ -11,3 +11,6 @@
 - pkg:cargo/remedy-ui-platform@1.7.0
 - pkg:cargo/remedy-ui-platform@2.0.0
 - pkg:cargo/remedy-ui-platform@2.0.1
+- pkg:cargo/remedy-ui-platform@2.0.2
+- pkg:cargo/remedy-ui-platform@3.0.0
+- pkg:cargo/remedy-ui-platform@3.0.1
