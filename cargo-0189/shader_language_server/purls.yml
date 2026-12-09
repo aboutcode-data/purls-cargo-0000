@@ -30,3 +30,4 @@
 - pkg:cargo/shader_language_server@1.6.0
 - pkg:cargo/shader_language_server@1.6.2
 - pkg:cargo/shader_language_server@2.0.0
+- pkg:cargo/shader_language_server@2.1.0
