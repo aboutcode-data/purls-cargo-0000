@@ -1,4 +1,5 @@
 - pkg:cargo/tweetctl@0.10.0
 - pkg:cargo/tweetctl@0.11.0
 - pkg:cargo/tweetctl@0.11.1
+- pkg:cargo/tweetctl@0.11.2
 - pkg:cargo/tweetctl@0.9.0
