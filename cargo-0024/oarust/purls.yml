@@ -16,5 +16,6 @@
 - pkg:cargo/oarust@0.20.0
 - pkg:cargo/oarust@0.20.1
 - pkg:cargo/oarust@0.21.0
+- pkg:cargo/oarust@0.22.0
 - pkg:cargo/oarust@0.8.6
 - pkg:cargo/oarust@0.9.0
