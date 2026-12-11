@@ -8,3 +8,4 @@
 - pkg:cargo/rdns-server@1.18.0
 - pkg:cargo/rdns-server@1.19.0
 - pkg:cargo/rdns-server@1.20.0
+- pkg:cargo/rdns-server@1.21.0
