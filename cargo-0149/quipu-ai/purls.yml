@@ -20,7 +20,11 @@
 - pkg:cargo/quipu-ai@0.19.10
 - pkg:cargo/quipu-ai@0.19.11
 - pkg:cargo/quipu-ai@0.19.13
+- pkg:cargo/quipu-ai@0.19.18
+- pkg:cargo/quipu-ai@0.19.19
 - pkg:cargo/quipu-ai@0.19.2
+- pkg:cargo/quipu-ai@0.19.20
+- pkg:cargo/quipu-ai@0.19.21
 - pkg:cargo/quipu-ai@0.19.3
 - pkg:cargo/quipu-ai@0.19.4
 - pkg:cargo/quipu-ai@0.19.5
