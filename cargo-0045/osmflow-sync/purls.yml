@@ -8,3 +8,4 @@
 - pkg:cargo/osmflow-sync@0.16.1
 - pkg:cargo/osmflow-sync@0.16.2
 - pkg:cargo/osmflow-sync@0.17.0
+- pkg:cargo/osmflow-sync@0.18.0
