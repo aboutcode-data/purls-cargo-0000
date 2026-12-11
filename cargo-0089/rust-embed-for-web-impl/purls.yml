@@ -10,6 +10,7 @@
 - pkg:cargo/rust-embed-for-web-impl@11.3.0
 - pkg:cargo/rust-embed-for-web-impl@11.4.1
 - pkg:cargo/rust-embed-for-web-impl@11.5.0
+- pkg:cargo/rust-embed-for-web-impl@11.5.1
 - pkg:cargo/rust-embed-for-web-impl@7.0.0
 - pkg:cargo/rust-embed-for-web-impl@8.0.0
 - pkg:cargo/rust-embed-for-web-impl@8.1.0
