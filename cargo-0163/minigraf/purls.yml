@@ -26,3 +26,4 @@
 - pkg:cargo/minigraf@2.0.7
 - pkg:cargo/minigraf@2.0.8
 - pkg:cargo/minigraf@2.0.9
+- pkg:cargo/minigraf@3.0.0-alpha
