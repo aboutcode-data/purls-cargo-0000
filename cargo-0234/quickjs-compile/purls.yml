@@ -67,7 +67,12 @@
 - pkg:cargo/quickjs-compile@0.17.8
 - pkg:cargo/quickjs-compile@0.17.9
 - pkg:cargo/quickjs-compile@0.18.0
+- pkg:cargo/quickjs-compile@0.18.1
+- pkg:cargo/quickjs-compile@0.19.0
 - pkg:cargo/quickjs-compile@0.2.0
+- pkg:cargo/quickjs-compile@0.20.0
+- pkg:cargo/quickjs-compile@0.20.1
+- pkg:cargo/quickjs-compile@0.21.0
 - pkg:cargo/quickjs-compile@0.3.0
 - pkg:cargo/quickjs-compile@0.4.0
 - pkg:cargo/quickjs-compile@0.5.0
