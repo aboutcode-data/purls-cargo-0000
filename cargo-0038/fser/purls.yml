@@ -16,3 +16,5 @@
 - pkg:cargo/fser@0.5.5
 - pkg:cargo/fser@0.5.51
 - pkg:cargo/fser@0.5.6
+- pkg:cargo/fser@0.6.0
+- pkg:cargo/fser@0.6.1
