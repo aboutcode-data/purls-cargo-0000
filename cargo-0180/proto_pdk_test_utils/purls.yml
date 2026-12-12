@@ -143,6 +143,7 @@
 - pkg:cargo/proto_pdk_test_utils@0.52.2
 - pkg:cargo/proto_pdk_test_utils@0.52.3
 - pkg:cargo/proto_pdk_test_utils@0.52.4
+- pkg:cargo/proto_pdk_test_utils@0.53.0
 - pkg:cargo/proto_pdk_test_utils@0.6.0
 - pkg:cargo/proto_pdk_test_utils@0.6.1
 - pkg:cargo/proto_pdk_test_utils@0.6.2
