@@ -76,3 +76,6 @@
 - pkg:cargo/winload@0.2.3-beta.5
 - pkg:cargo/winload@0.2.3-beta.6
 - pkg:cargo/winload@0.2.3-rc.1
+- pkg:cargo/winload@0.2.4-beta.1
+- pkg:cargo/winload@0.2.4-beta.2
+- pkg:cargo/winload@0.2.5-rc.1
