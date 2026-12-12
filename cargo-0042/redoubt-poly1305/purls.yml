@@ -13,4 +13,5 @@
 - pkg:cargo/redoubt-poly1305@0.1.0-rc.22
 - pkg:cargo/redoubt-poly1305@0.1.0-rc.23
 - pkg:cargo/redoubt-poly1305@0.1.0-rc.24
+- pkg:cargo/redoubt-poly1305@0.1.0-rc.25
 - pkg:cargo/redoubt-poly1305@0.1.0-rc.9
