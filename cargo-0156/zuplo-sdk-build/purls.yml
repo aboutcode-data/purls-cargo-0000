@@ -3,3 +3,5 @@
 - pkg:cargo/zuplo-sdk-build@0.3.2
 - pkg:cargo/zuplo-sdk-build@0.3.3
 - pkg:cargo/zuplo-sdk-build@0.3.4
+- pkg:cargo/zuplo-sdk-build@0.3.5
+- pkg:cargo/zuplo-sdk-build@0.3.6
