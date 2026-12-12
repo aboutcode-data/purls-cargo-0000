@@ -1,1 +1,2 @@
 - pkg:cargo/dbmcp-miniglob@0.0.0
+- pkg:cargo/dbmcp-miniglob@0.24.0
