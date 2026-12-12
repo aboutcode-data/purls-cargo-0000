@@ -9,3 +9,4 @@
 - pkg:cargo/ridl-backend-podbuf@0.22.0
 - pkg:cargo/ridl-backend-podbuf@0.23.0
 - pkg:cargo/ridl-backend-podbuf@0.24.0
+- pkg:cargo/ridl-backend-podbuf@0.25.0
