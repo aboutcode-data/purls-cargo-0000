@@ -3,12 +3,15 @@
 - pkg:cargo/rightcommit@1.0.2
 - pkg:cargo/rightcommit@1.1.0
 - pkg:cargo/rightcommit@1.10.0
+- pkg:cargo/rightcommit@1.10.10
 - pkg:cargo/rightcommit@1.10.2
 - pkg:cargo/rightcommit@1.10.3
 - pkg:cargo/rightcommit@1.10.4
 - pkg:cargo/rightcommit@1.10.5
 - pkg:cargo/rightcommit@1.10.6
 - pkg:cargo/rightcommit@1.10.7
+- pkg:cargo/rightcommit@1.10.8
+- pkg:cargo/rightcommit@1.10.9
 - pkg:cargo/rightcommit@1.2.0
 - pkg:cargo/rightcommit@1.2.1
 - pkg:cargo/rightcommit@1.2.3
