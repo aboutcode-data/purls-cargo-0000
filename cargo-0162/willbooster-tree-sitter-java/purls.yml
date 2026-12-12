@@ -53,6 +53,7 @@
 - pkg:cargo/willbooster-tree-sitter-java@38.0.0
 - pkg:cargo/willbooster-tree-sitter-java@38.1.0
 - pkg:cargo/willbooster-tree-sitter-java@38.1.1
+- pkg:cargo/willbooster-tree-sitter-java@38.1.2
 - pkg:cargo/willbooster-tree-sitter-java@4.0.0
 - pkg:cargo/willbooster-tree-sitter-java@5.0.0
 - pkg:cargo/willbooster-tree-sitter-java@6.0.0
