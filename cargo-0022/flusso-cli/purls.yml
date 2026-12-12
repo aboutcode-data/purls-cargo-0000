@@ -17,6 +17,7 @@
 - pkg:cargo/flusso-cli@0.19.1
 - pkg:cargo/flusso-cli@0.19.2
 - pkg:cargo/flusso-cli@0.19.3
+- pkg:cargo/flusso-cli@0.19.4
 - pkg:cargo/flusso-cli@0.2.0
 - pkg:cargo/flusso-cli@0.3.0
 - pkg:cargo/flusso-cli@0.3.1

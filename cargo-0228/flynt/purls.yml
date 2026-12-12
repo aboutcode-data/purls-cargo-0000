@@ -3,3 +3,4 @@
 - pkg:cargo/flynt@0.5.1
 - pkg:cargo/flynt@0.5.2
 - pkg:cargo/flynt@0.5.3
+- pkg:cargo/flynt@0.6.0
