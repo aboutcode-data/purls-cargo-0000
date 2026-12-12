@@ -48,4 +48,5 @@
 - pkg:cargo/rpi-runtime@1.0.0
 - pkg:cargo/rpi-runtime@1.0.1
 - pkg:cargo/rpi-runtime@1.1.0
+- pkg:cargo/rpi-runtime@1.1.1
 - pkg:cargo/rpi-runtime@2.0.0
