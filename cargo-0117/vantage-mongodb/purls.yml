@@ -47,3 +47,4 @@
 - pkg:cargo/vantage-mongodb@4.2.0
 - pkg:cargo/vantage-mongodb@5.0.0
 - pkg:cargo/vantage-mongodb@5.0.1
+- pkg:cargo/vantage-mongodb@5.1.0
