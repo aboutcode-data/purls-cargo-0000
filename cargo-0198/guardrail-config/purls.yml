@@ -7,3 +7,4 @@
 - pkg:cargo/guardrail-config@0.5.0
 - pkg:cargo/guardrail-config@0.6.0
 - pkg:cargo/guardrail-config@0.7.0
+- pkg:cargo/guardrail-config@1.0.0
