@@ -1,2 +1,4 @@
 - pkg:cargo/errwise@0.6.0
 - pkg:cargo/errwise@0.6.1
+- pkg:cargo/errwise@0.6.2
+- pkg:cargo/errwise@0.7.0
