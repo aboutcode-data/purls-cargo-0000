@@ -54,3 +54,5 @@
 - pkg:cargo/twitch-tui@3.0.0-alpha.3
 - pkg:cargo/twitch-tui@3.0.0-alpha.4
 - pkg:cargo/twitch-tui@3.0.1
+- pkg:cargo/twitch-tui@3.0.2
+- pkg:cargo/twitch-tui@3.0.3
