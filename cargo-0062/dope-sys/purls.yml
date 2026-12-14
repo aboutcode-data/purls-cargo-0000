@@ -66,3 +66,4 @@
 - pkg:cargo/dope-sys@0.78.0
 - pkg:cargo/dope-sys@0.79.0
 - pkg:cargo/dope-sys@0.79.1
+- pkg:cargo/dope-sys@0.80.0
