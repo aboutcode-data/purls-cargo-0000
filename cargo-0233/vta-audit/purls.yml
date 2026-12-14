@@ -88,6 +88,8 @@
 - pkg:cargo/vta-audit@0.53.0
 - pkg:cargo/vta-audit@0.54.0
 - pkg:cargo/vta-audit@0.55.0
+- pkg:cargo/vta-audit@0.56.0
+- pkg:cargo/vta-audit@0.57.0
 - pkg:cargo/vta-audit@0.6.0
 - pkg:cargo/vta-audit@0.7.0
 - pkg:cargo/vta-audit@0.8.0
