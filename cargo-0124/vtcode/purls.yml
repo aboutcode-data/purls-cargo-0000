@@ -255,6 +255,7 @@
 - pkg:cargo/vtcode@0.189.2
 - pkg:cargo/vtcode@0.19.0
 - pkg:cargo/vtcode@0.19.1
+- pkg:cargo/vtcode@0.190.0
 - pkg:cargo/vtcode@0.20.0
 - pkg:cargo/vtcode@0.20.1
 - pkg:cargo/vtcode@0.20.10
