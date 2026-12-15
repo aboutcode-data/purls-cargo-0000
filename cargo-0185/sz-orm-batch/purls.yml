@@ -11,6 +11,7 @@
 - pkg:cargo/sz-orm-batch@10.13.5
 - pkg:cargo/sz-orm-batch@10.6.0
 - pkg:cargo/sz-orm-batch@10.7.0
+- pkg:cargo/sz-orm-batch@11.0.0
 - pkg:cargo/sz-orm-batch@2.0.0
 - pkg:cargo/sz-orm-batch@2.1.0
 - pkg:cargo/sz-orm-batch@2.3.0
