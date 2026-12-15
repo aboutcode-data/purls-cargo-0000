@@ -7,3 +7,5 @@
 - pkg:cargo/shielded_transport_pigeon@4.0.0
 - pkg:cargo/shielded_transport_pigeon@5.0.0
 - pkg:cargo/shielded_transport_pigeon@6.0.0
+- pkg:cargo/shielded_transport_pigeon@6.1.0
+- pkg:cargo/shielded_transport_pigeon@7.0.0
