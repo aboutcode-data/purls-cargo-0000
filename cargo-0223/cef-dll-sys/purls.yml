@@ -143,6 +143,8 @@
 - pkg:cargo/cef-dll-sys@156.4.0%2B156.0.26
 - pkg:cargo/cef-dll-sys@156.5.0%2B156.0.28
 - pkg:cargo/cef-dll-sys@156.6.0%2B156.0.30
+- pkg:cargo/cef-dll-sys@156.6.1%2B156.0.30
 - pkg:cargo/cef-dll-sys@156.7.0%2B156.0.31
 - pkg:cargo/cef-dll-sys@158.0.0%2B158.0.6
 - pkg:cargo/cef-dll-sys@158.1.0%2B158.0.7
+- pkg:cargo/cef-dll-sys@158.1.1%2B158.0.7
