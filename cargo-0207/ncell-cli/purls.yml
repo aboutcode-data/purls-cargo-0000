@@ -8,3 +8,4 @@
 - pkg:cargo/ncell-cli@0.5.6
 - pkg:cargo/ncell-cli@0.6.0
 - pkg:cargo/ncell-cli@0.6.1
+- pkg:cargo/ncell-cli@0.6.2
