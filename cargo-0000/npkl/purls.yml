@@ -8,3 +8,5 @@
 - pkg:cargo/npkl@1.0.7
 - pkg:cargo/npkl@1.0.8
 - pkg:cargo/npkl@1.1.0
+- pkg:cargo/npkl@1.2.0
+- pkg:cargo/npkl@1.2.1
