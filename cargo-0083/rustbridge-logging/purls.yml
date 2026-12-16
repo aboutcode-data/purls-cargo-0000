@@ -12,3 +12,5 @@
 - pkg:cargo/rustbridge-logging@1.0.0
 - pkg:cargo/rustbridge-logging@1.0.1
 - pkg:cargo/rustbridge-logging@2.0.0
+- pkg:cargo/rustbridge-logging@3.0.0
+- pkg:cargo/rustbridge-logging@3.1.0
