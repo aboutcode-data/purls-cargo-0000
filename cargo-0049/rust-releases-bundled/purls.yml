@@ -86,3 +86,5 @@
 - pkg:cargo/rust-releases-bundled@0.1.86
 - pkg:cargo/rust-releases-bundled@0.1.87
 - pkg:cargo/rust-releases-bundled@0.1.9
+- pkg:cargo/rust-releases-bundled@0.1.91
+- pkg:cargo/rust-releases-bundled@0.1.92
