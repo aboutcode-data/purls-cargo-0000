@@ -1,6 +1,9 @@
 - pkg:cargo/milo-macros@0.0.1
 - pkg:cargo/milo-macros@0.10.0
 - pkg:cargo/milo-macros@0.10.1
+- pkg:cargo/milo-macros@0.11.0
+- pkg:cargo/milo-macros@0.11.1
+- pkg:cargo/milo-macros@0.12.0
 - pkg:cargo/milo-macros@0.4.0
 - pkg:cargo/milo-macros@0.4.0-alpha.1
 - pkg:cargo/milo-macros@0.4.0-alpha.2
