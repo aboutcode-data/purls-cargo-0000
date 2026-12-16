@@ -75,5 +75,6 @@
 - pkg:cargo/ruda-store@0.21.76
 - pkg:cargo/ruda-store@0.21.77
 - pkg:cargo/ruda-store@0.21.78
+- pkg:cargo/ruda-store@0.21.79
 - pkg:cargo/ruda-store@0.21.8
 - pkg:cargo/ruda-store@0.21.9
