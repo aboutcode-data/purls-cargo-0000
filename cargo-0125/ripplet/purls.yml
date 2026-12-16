@@ -1,3 +1,5 @@
 - pkg:cargo/ripplet@0.2.0
 - pkg:cargo/ripplet@0.3.0
 - pkg:cargo/ripplet@0.4.0
+- pkg:cargo/ripplet@1.0.0
+- pkg:cargo/ripplet@1.1.0
