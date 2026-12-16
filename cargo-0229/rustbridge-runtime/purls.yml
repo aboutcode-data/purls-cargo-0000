@@ -12,3 +12,5 @@
 - pkg:cargo/rustbridge-runtime@1.0.0
 - pkg:cargo/rustbridge-runtime@1.0.1
 - pkg:cargo/rustbridge-runtime@2.0.0
+- pkg:cargo/rustbridge-runtime@3.0.0
+- pkg:cargo/rustbridge-runtime@3.1.0
