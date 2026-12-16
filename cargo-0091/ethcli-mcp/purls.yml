@@ -38,6 +38,7 @@
 - pkg:cargo/ethcli-mcp@0.6.14
 - pkg:cargo/ethcli-mcp@0.6.15
 - pkg:cargo/ethcli-mcp@0.6.16
+- pkg:cargo/ethcli-mcp@0.6.17
 - pkg:cargo/ethcli-mcp@0.6.2
 - pkg:cargo/ethcli-mcp@0.6.3
 - pkg:cargo/ethcli-mcp@0.6.4
