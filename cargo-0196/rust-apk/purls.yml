@@ -1,1 +1,2 @@
 - pkg:cargo/rust-apk@1.0.0
+- pkg:cargo/rust-apk@2.0.0
