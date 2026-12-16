@@ -19,3 +19,6 @@
 - pkg:cargo/roxyapi@2.8.0
 - pkg:cargo/roxyapi@2.8.1
 - pkg:cargo/roxyapi@2.9.0
+- pkg:cargo/roxyapi@3.0.0
+- pkg:cargo/roxyapi@3.0.1
+- pkg:cargo/roxyapi@3.1.0
