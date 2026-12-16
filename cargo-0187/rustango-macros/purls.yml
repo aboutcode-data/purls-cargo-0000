@@ -74,3 +74,5 @@
 - pkg:cargo/rustango-macros@0.8.0
 - pkg:cargo/rustango-macros@0.80.0
 - pkg:cargo/rustango-macros@0.90.0
+- pkg:cargo/rustango-macros@0.95.0
+- pkg:cargo/rustango-macros@0.96.0
