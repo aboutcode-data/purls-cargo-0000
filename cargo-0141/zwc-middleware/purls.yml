@@ -1,2 +1,3 @@
 - pkg:cargo/zwc-middleware@0.2.0
+- pkg:cargo/zwc-middleware@0.2.24
 - pkg:cargo/zwc-middleware@0.2.6
