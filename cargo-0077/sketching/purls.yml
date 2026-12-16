@@ -6,6 +6,7 @@
 - pkg:cargo/sketching@1.11.2
 - pkg:cargo/sketching@1.12.1
 - pkg:cargo/sketching@1.12.2
+- pkg:cargo/sketching@1.12.4
 - pkg:cargo/sketching@1.2.0
 - pkg:cargo/sketching@1.2.1
 - pkg:cargo/sketching@1.2.2
