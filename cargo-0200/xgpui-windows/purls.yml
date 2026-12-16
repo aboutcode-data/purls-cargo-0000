@@ -12,3 +12,6 @@
 - pkg:cargo/xgpui-windows@4.0.1
 - pkg:cargo/xgpui-windows@4.1.0
 - pkg:cargo/xgpui-windows@5.0.0
+- pkg:cargo/xgpui-windows@6.0.0
+- pkg:cargo/xgpui-windows@7.0.0
+- pkg:cargo/xgpui-windows@8.0.0

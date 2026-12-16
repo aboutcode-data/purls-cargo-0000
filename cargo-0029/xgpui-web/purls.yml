@@ -11,3 +11,7 @@
 - pkg:cargo/xgpui-web@4.0.0
 - pkg:cargo/xgpui-web@4.0.1
 - pkg:cargo/xgpui-web@5.0.0
+- pkg:cargo/xgpui-web@6.0.0
+- pkg:cargo/xgpui-web@7.0.0
+- pkg:cargo/xgpui-web@7.0.1
+- pkg:cargo/xgpui-web@8.0.0
