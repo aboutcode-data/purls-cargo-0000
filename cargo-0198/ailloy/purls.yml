@@ -33,3 +33,5 @@
 - pkg:cargo/ailloy@3.2.0
 - pkg:cargo/ailloy@3.3.0
 - pkg:cargo/ailloy@4.0.0
+- pkg:cargo/ailloy@5.0.0
+- pkg:cargo/ailloy@5.0.1
