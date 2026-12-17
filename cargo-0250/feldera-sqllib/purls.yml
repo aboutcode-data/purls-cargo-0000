@@ -286,6 +286,9 @@
 - pkg:cargo/feldera-sqllib@0.393.0
 - pkg:cargo/feldera-sqllib@0.394.0
 - pkg:cargo/feldera-sqllib@0.395.0
+- pkg:cargo/feldera-sqllib@0.396.0
+- pkg:cargo/feldera-sqllib@0.397.0
+- pkg:cargo/feldera-sqllib@0.398.0
 - pkg:cargo/feldera-sqllib@0.40.0
 - pkg:cargo/feldera-sqllib@0.41.0
 - pkg:cargo/feldera-sqllib@0.42.0
