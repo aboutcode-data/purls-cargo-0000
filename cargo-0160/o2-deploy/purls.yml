@@ -108,3 +108,4 @@
 - pkg:cargo/o2-deploy@0.8.0-rc1
 - pkg:cargo/o2-deploy@0.8.0-rc2
 - pkg:cargo/o2-deploy@0.8.0-rc3
+- pkg:cargo/o2-deploy@0.8.0-rc4
