@@ -23,6 +23,7 @@
 - pkg:cargo/picky@6.1.2
 - pkg:cargo/picky@6.2.0
 - pkg:cargo/picky@6.3.0
+- pkg:cargo/picky@7.0.0
 - pkg:cargo/picky@7.0.0-rc.1
 - pkg:cargo/picky@7.0.0-rc.10
 - pkg:cargo/picky@7.0.0-rc.11
