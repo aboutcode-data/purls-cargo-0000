@@ -31,3 +31,5 @@
 - pkg:cargo/ziyuan-sandbox-windows@1.56.0
 - pkg:cargo/ziyuan-sandbox-windows@1.57.0
 - pkg:cargo/ziyuan-sandbox-windows@1.58.0
+- pkg:cargo/ziyuan-sandbox-windows@1.58.1
+- pkg:cargo/ziyuan-sandbox-windows@1.59.0
