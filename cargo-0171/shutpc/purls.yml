@@ -1,2 +1,5 @@
 - pkg:cargo/shutpc@0.3.2
 - pkg:cargo/shutpc@0.3.3
+- pkg:cargo/shutpc@0.3.4
+- pkg:cargo/shutpc@0.3.5
+- pkg:cargo/shutpc@0.3.6
