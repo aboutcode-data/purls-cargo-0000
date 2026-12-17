@@ -12,6 +12,7 @@
 - pkg:cargo/flashkraft@0.3.0
 - pkg:cargo/flashkraft@0.3.1
 - pkg:cargo/flashkraft@0.3.2
+- pkg:cargo/flashkraft@0.3.4
 - pkg:cargo/flashkraft@0.5.8
 - pkg:cargo/flashkraft@0.6.3
 - pkg:cargo/flashkraft@0.6.7
@@ -71,3 +72,4 @@
 - pkg:cargo/flashkraft@3.0.2
 - pkg:cargo/flashkraft@3.0.3
 - pkg:cargo/flashkraft@3.0.4
+- pkg:cargo/flashkraft@3.0.5
