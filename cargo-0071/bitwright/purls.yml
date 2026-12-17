@@ -98,6 +98,8 @@
 - pkg:cargo/bitwright@0.37.3
 - pkg:cargo/bitwright@0.37.4
 - pkg:cargo/bitwright@0.37.5
+- pkg:cargo/bitwright@0.37.6
+- pkg:cargo/bitwright@0.37.7
 - pkg:cargo/bitwright@0.4.0
 - pkg:cargo/bitwright@0.4.1
 - pkg:cargo/bitwright@0.5.0
