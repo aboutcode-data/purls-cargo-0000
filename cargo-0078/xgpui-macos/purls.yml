@@ -1,5 +1,6 @@
 - pkg:cargo/xgpui-macos@1.0.0
 - pkg:cargo/xgpui-macos@10.0.0
+- pkg:cargo/xgpui-macos@10.0.1
 - pkg:cargo/xgpui-macos@2.0.0
 - pkg:cargo/xgpui-macos@2.0.1
 - pkg:cargo/xgpui-macos@3.0.0
