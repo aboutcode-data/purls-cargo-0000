@@ -236,6 +236,7 @@
 - pkg:cargo/hyperlane-plugin-websocket@22.9.0
 - pkg:cargo/hyperlane-plugin-websocket@23.0.0
 - pkg:cargo/hyperlane-plugin-websocket@23.1.0
+- pkg:cargo/hyperlane-plugin-websocket@23.10.0
 - pkg:cargo/hyperlane-plugin-websocket@23.2.0
 - pkg:cargo/hyperlane-plugin-websocket@23.3.0
 - pkg:cargo/hyperlane-plugin-websocket@23.3.1
@@ -250,6 +251,7 @@
 - pkg:cargo/hyperlane-plugin-websocket@23.7.0
 - pkg:cargo/hyperlane-plugin-websocket@23.8.0
 - pkg:cargo/hyperlane-plugin-websocket@23.9.0
+- pkg:cargo/hyperlane-plugin-websocket@24.0.0
 - pkg:cargo/hyperlane-plugin-websocket@3.0.0
 - pkg:cargo/hyperlane-plugin-websocket@3.0.1
 - pkg:cargo/hyperlane-plugin-websocket@3.0.2
