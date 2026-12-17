@@ -24,6 +24,7 @@
 - pkg:cargo/hyperlane-performance@22.9.0
 - pkg:cargo/hyperlane-performance@23.0.0
 - pkg:cargo/hyperlane-performance@23.1.0
+- pkg:cargo/hyperlane-performance@23.10.0
 - pkg:cargo/hyperlane-performance@23.2.0
 - pkg:cargo/hyperlane-performance@23.3.0
 - pkg:cargo/hyperlane-performance@23.3.1
@@ -38,3 +39,4 @@
 - pkg:cargo/hyperlane-performance@23.7.0
 - pkg:cargo/hyperlane-performance@23.8.0
 - pkg:cargo/hyperlane-performance@23.9.0
+- pkg:cargo/hyperlane-performance@24.0.0
