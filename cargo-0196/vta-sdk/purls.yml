@@ -15,6 +15,8 @@
 - pkg:cargo/vta-sdk@0.11.2
 - pkg:cargo/vta-sdk@0.11.3
 - pkg:cargo/vta-sdk@0.110.0
+- pkg:cargo/vta-sdk@0.111.0
+- pkg:cargo/vta-sdk@0.112.0
 - pkg:cargo/vta-sdk@0.12.0
 - pkg:cargo/vta-sdk@0.13.1
 - pkg:cargo/vta-sdk@0.13.2

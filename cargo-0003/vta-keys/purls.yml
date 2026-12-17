@@ -95,6 +95,8 @@
 - pkg:cargo/vta-keys@0.62.0
 - pkg:cargo/vta-keys@0.63.0
 - pkg:cargo/vta-keys@0.64.0
+- pkg:cargo/vta-keys@0.65.0
+- pkg:cargo/vta-keys@0.66.0
 - pkg:cargo/vta-keys@0.7.0
 - pkg:cargo/vta-keys@0.7.1
 - pkg:cargo/vta-keys@0.8.0

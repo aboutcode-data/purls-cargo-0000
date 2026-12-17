@@ -5,3 +5,5 @@
 - pkg:cargo/vti-passkey@0.5.0
 - pkg:cargo/vti-passkey@0.6.0
 - pkg:cargo/vti-passkey@0.7.0
+- pkg:cargo/vti-passkey@0.8.0
+- pkg:cargo/vti-passkey@0.9.0
