@@ -1,3 +1,5 @@
 - pkg:cargo/skytale-mcp@0.0.11
 - pkg:cargo/skytale-mcp@0.0.12
 - pkg:cargo/skytale-mcp@0.0.14
+- pkg:cargo/skytale-mcp@0.0.16
+- pkg:cargo/skytale-mcp@0.0.17
