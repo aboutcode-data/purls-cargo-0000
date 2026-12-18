@@ -4,3 +4,4 @@
 - pkg:cargo/uqa-pg-regex@0.6.3
 - pkg:cargo/uqa-pg-regex@0.7.0
 - pkg:cargo/uqa-pg-regex@0.7.5
+- pkg:cargo/uqa-pg-regex@0.8.0
