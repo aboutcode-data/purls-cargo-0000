@@ -8,3 +8,4 @@
 - pkg:cargo/guardrail-proxy@0.6.0
 - pkg:cargo/guardrail-proxy@0.7.0
 - pkg:cargo/guardrail-proxy@1.0.0
+- pkg:cargo/guardrail-proxy@1.0.1
