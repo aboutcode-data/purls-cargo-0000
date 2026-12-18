@@ -13,3 +13,4 @@
 - pkg:cargo/rust-okx@0.6.4
 - pkg:cargo/rust-okx@0.6.5
 - pkg:cargo/rust-okx@0.7.0
+- pkg:cargo/rust-okx@0.8.0
