@@ -6,6 +6,10 @@
 - pkg:cargo/runkon-google@0.13.1-alpha
 - pkg:cargo/runkon-google@0.14.0-alpha
 - pkg:cargo/runkon-google@0.15.0-alpha
+- pkg:cargo/runkon-google@0.16.0-alpha
+- pkg:cargo/runkon-google@0.17.0-alpha
+- pkg:cargo/runkon-google@0.18.0-alpha
+- pkg:cargo/runkon-google@0.19.0-alpha
 - pkg:cargo/runkon-google@0.6.0-alpha
 - pkg:cargo/runkon-google@0.6.1-alpha
 - pkg:cargo/runkon-google@0.6.2-alpha
