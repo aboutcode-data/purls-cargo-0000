@@ -2,3 +2,5 @@
 - pkg:cargo/rustx-webview@0.5.1
 - pkg:cargo/rustx-webview@0.5.2
 - pkg:cargo/rustx-webview@0.5.3
+- pkg:cargo/rustx-webview@0.6.0
+- pkg:cargo/rustx-webview@0.6.1
