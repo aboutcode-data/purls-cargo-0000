@@ -64,6 +64,7 @@
 - pkg:cargo/jwt-simple@0.15.3
 - pkg:cargo/jwt-simple@0.15.4
 - pkg:cargo/jwt-simple@0.15.5
+- pkg:cargo/jwt-simple@0.15.6
 - pkg:cargo/jwt-simple@0.2.0
 - pkg:cargo/jwt-simple@0.2.1
 - pkg:cargo/jwt-simple@0.2.2
