@@ -26,3 +26,8 @@
 - pkg:cargo/apr-format@0.75.4
 - pkg:cargo/apr-format@0.76.0
 - pkg:cargo/apr-format@0.76.1
+- pkg:cargo/apr-format@0.76.2
+- pkg:cargo/apr-format@0.77.0
+- pkg:cargo/apr-format@0.78.0
+- pkg:cargo/apr-format@0.79.1
+- pkg:cargo/apr-format@0.80.0
