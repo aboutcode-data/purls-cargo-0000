@@ -8,3 +8,4 @@
 - pkg:cargo/untwist-unminify@0.7.0
 - pkg:cargo/untwist-unminify@0.8.0
 - pkg:cargo/untwist-unminify@0.8.1
+- pkg:cargo/untwist-unminify@0.9.0
