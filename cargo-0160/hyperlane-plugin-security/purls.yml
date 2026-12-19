@@ -22,3 +22,4 @@
 - pkg:cargo/hyperlane-plugin-security@23.8.0
 - pkg:cargo/hyperlane-plugin-security@23.9.0
 - pkg:cargo/hyperlane-plugin-security@24.0.0
+- pkg:cargo/hyperlane-plugin-security@24.0.1
