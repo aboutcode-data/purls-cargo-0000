@@ -5,6 +5,7 @@
 - pkg:cargo/bulletin-transaction-storage-primitives@0.13.0
 - pkg:cargo/bulletin-transaction-storage-primitives@0.14.0
 - pkg:cargo/bulletin-transaction-storage-primitives@0.15.0
+- pkg:cargo/bulletin-transaction-storage-primitives@0.16.0
 - pkg:cargo/bulletin-transaction-storage-primitives@0.2.0-draft
 - pkg:cargo/bulletin-transaction-storage-primitives@0.3.0-draft
 - pkg:cargo/bulletin-transaction-storage-primitives@0.4.0-draft
