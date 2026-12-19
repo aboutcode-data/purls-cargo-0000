@@ -60,3 +60,5 @@
 - pkg:cargo/cctp-rs@7.1.0
 - pkg:cargo/cctp-rs@7.2.0
 - pkg:cargo/cctp-rs@8.0.0
+- pkg:cargo/cctp-rs@9.0.0
+- pkg:cargo/cctp-rs@9.0.1
