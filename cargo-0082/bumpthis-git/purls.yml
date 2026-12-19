@@ -4,3 +4,4 @@
 - pkg:cargo/bumpthis-git@0.6.6
 - pkg:cargo/bumpthis-git@0.7.0
 - pkg:cargo/bumpthis-git@0.7.1
+- pkg:cargo/bumpthis-git@0.8.0
