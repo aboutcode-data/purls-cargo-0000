@@ -1,1 +1,2 @@
 - pkg:cargo/earnest_tla_evaluator@0.4.1
+- pkg:cargo/earnest_tla_evaluator@0.5.0
