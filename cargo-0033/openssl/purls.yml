@@ -84,6 +84,7 @@
 - pkg:cargo/openssl@0.10.80
 - pkg:cargo/openssl@0.10.81
 - pkg:cargo/openssl@0.10.82
+- pkg:cargo/openssl@0.10.83
 - pkg:cargo/openssl@0.10.9
 - pkg:cargo/openssl@0.2.0
 - pkg:cargo/openssl@0.2.1
