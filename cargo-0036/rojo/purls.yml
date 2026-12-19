@@ -73,3 +73,4 @@
 - pkg:cargo/rojo@7.7.0-rc.1
 - pkg:cargo/rojo@7.7.1
 - pkg:cargo/rojo@7.8.0
+- pkg:cargo/rojo@7.8.1
