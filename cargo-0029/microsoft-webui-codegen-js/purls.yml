@@ -1,1 +1,2 @@
 - pkg:cargo/microsoft-webui-codegen-js@0.0.1-reserved
+- pkg:cargo/microsoft-webui-codegen-js@3.6.0
