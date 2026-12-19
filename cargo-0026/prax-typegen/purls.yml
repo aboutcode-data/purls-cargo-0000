@@ -16,6 +16,8 @@
 - pkg:cargo/prax-typegen@0.13.3
 - pkg:cargo/prax-typegen@0.14.0
 - pkg:cargo/prax-typegen@0.15.0
+- pkg:cargo/prax-typegen@0.16.0
+- pkg:cargo/prax-typegen@0.17.0
 - pkg:cargo/prax-typegen@0.7.0
 - pkg:cargo/prax-typegen@0.7.3
 - pkg:cargo/prax-typegen@0.8.0
