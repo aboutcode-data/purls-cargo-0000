@@ -5,3 +5,4 @@
 - pkg:cargo/tapid-resolver@0.0.5
 - pkg:cargo/tapid-resolver@0.0.6
 - pkg:cargo/tapid-resolver@0.0.8
+- pkg:cargo/tapid-resolver@0.0.9
