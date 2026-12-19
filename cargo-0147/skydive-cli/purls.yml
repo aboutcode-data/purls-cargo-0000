@@ -1,2 +1,5 @@
 - pkg:cargo/skydive-cli@0.1.0
 - pkg:cargo/skydive-cli@0.1.1
+- pkg:cargo/skydive-cli@0.1.2
+- pkg:cargo/skydive-cli@0.2.1
+- pkg:cargo/skydive-cli@0.3.0
