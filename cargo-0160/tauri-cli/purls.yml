@@ -153,6 +153,7 @@
 - pkg:cargo/tauri-cli@2.12.5
 - pkg:cargo/tauri-cli@2.12.6
 - pkg:cargo/tauri-cli@2.13.0
+- pkg:cargo/tauri-cli@2.13.1
 - pkg:cargo/tauri-cli@2.2.0
 - pkg:cargo/tauri-cli@2.2.1
 - pkg:cargo/tauri-cli@2.2.2
@@ -190,3 +191,4 @@
 - pkg:cargo/tauri-cli@3.0.0-alpha.4
 - pkg:cargo/tauri-cli@3.0.0-alpha.5
 - pkg:cargo/tauri-cli@3.0.0-alpha.6
+- pkg:cargo/tauri-cli@3.0.0-alpha.7
