@@ -19,3 +19,4 @@
 - pkg:cargo/cognicloud-sdk@1.0.0
 - pkg:cargo/cognicloud-sdk@2.0.0
 - pkg:cargo/cognicloud-sdk@3.0.0
+- pkg:cargo/cognicloud-sdk@3.1.0

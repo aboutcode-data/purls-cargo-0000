@@ -1,4 +1,5 @@
 - pkg:cargo/cognicode-graph-wasm@0.102.1
+- pkg:cargo/cognicode-graph-wasm@0.102.2
 - pkg:cargo/cognicode-graph-wasm@0.103.0
 - pkg:cargo/cognicode-graph-wasm@0.103.1
 - pkg:cargo/cognicode-graph-wasm@0.105.0

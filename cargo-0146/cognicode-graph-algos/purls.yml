@@ -2,3 +2,5 @@
 - pkg:cargo/cognicode-graph-algos@0.103.0
 - pkg:cargo/cognicode-graph-algos@0.103.1
 - pkg:cargo/cognicode-graph-algos@0.105.0
+- pkg:cargo/cognicode-graph-algos@0.108.0
+- pkg:cargo/cognicode-graph-algos@0.109.0
