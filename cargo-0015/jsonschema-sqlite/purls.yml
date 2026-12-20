@@ -1,0 +1,2 @@
+- pkg:cargo/jsonschema-sqlite@0.66.1
+- pkg:cargo/jsonschema-sqlite@0.67.0
