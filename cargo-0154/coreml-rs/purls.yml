@@ -13,3 +13,4 @@
 - pkg:cargo/coreml-rs@0.5.2
 - pkg:cargo/coreml-rs@0.5.3
 - pkg:cargo/coreml-rs@0.5.4
+- pkg:cargo/coreml-rs@2.0.0
