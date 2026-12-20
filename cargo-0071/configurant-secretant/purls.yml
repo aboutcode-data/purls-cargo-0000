@@ -2,6 +2,14 @@
 - pkg:cargo/configurant-secretant@0.10.1
 - pkg:cargo/configurant-secretant@0.11.0
 - pkg:cargo/configurant-secretant@0.11.2
+- pkg:cargo/configurant-secretant@0.11.3
+- pkg:cargo/configurant-secretant@0.11.4
+- pkg:cargo/configurant-secretant@0.11.6
+- pkg:cargo/configurant-secretant@0.12.1
+- pkg:cargo/configurant-secretant@0.12.2
+- pkg:cargo/configurant-secretant@0.14.1
+- pkg:cargo/configurant-secretant@0.14.8
+- pkg:cargo/configurant-secretant@0.15.0
 - pkg:cargo/configurant-secretant@0.8.10
 - pkg:cargo/configurant-secretant@0.8.11
 - pkg:cargo/configurant-secretant@0.8.12

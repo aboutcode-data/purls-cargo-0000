@@ -38,3 +38,4 @@
 - pkg:cargo/configparser@3.1.0
 - pkg:cargo/configparser@3.2.0
 - pkg:cargo/configparser@3.3.0
+- pkg:cargo/configparser@3.3.1
