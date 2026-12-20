@@ -1,0 +1,2 @@
+- pkg:cargo/commkit-hal-stm32f4xx@0.2.0
+- pkg:cargo/commkit-hal-stm32f4xx@0.3.0
