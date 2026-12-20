@@ -1,4 +1,5 @@
 - pkg:cargo/plana-bootloader@0.10.0
+- pkg:cargo/plana-bootloader@0.11.0
 - pkg:cargo/plana-bootloader@0.2.0
 - pkg:cargo/plana-bootloader@0.2.1
 - pkg:cargo/plana-bootloader@0.3.0
