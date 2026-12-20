@@ -13,6 +13,9 @@
 - pkg:cargo/pq-doctor@0.19.0
 - pkg:cargo/pq-doctor@0.20.0
 - pkg:cargo/pq-doctor@0.20.1
+- pkg:cargo/pq-doctor@0.22.0
+- pkg:cargo/pq-doctor@0.23.0
+- pkg:cargo/pq-doctor@0.24.0
 - pkg:cargo/pq-doctor@0.3.0
 - pkg:cargo/pq-doctor@0.3.1
 - pkg:cargo/pq-doctor@0.3.2
