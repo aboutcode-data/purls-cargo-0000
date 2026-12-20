@@ -8,3 +8,4 @@
 - pkg:cargo/rustfs-erasure-codec@9.0.0
 - pkg:cargo/rustfs-erasure-codec@9.1.0
 - pkg:cargo/rustfs-erasure-codec@9.2.0
+- pkg:cargo/rustfs-erasure-codec@9.2.1
