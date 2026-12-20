@@ -2,3 +2,5 @@
 - pkg:cargo/ruvis@0.1.0-alpha.1
 - pkg:cargo/ruvis@0.2.0
 - pkg:cargo/ruvis@0.2.1
+- pkg:cargo/ruvis@0.2.2
+- pkg:cargo/ruvis@0.2.3
