@@ -34,5 +34,11 @@
 - pkg:cargo/cosmostrix@100.1.4-rc.1
 - pkg:cargo/cosmostrix@100.2.0
 - pkg:cargo/cosmostrix@100.2.0-rc.1
+- pkg:cargo/cosmostrix@100.2.1
+- pkg:cargo/cosmostrix@100.2.2
+- pkg:cargo/cosmostrix@100.3.0
+- pkg:cargo/cosmostrix@100.3.1
+- pkg:cargo/cosmostrix@100.3.2
+- pkg:cargo/cosmostrix@100.3.3
 - pkg:cargo/cosmostrix@50.0.0-beta.7
 - pkg:cargo/cosmostrix@80.0.0-beta.1
