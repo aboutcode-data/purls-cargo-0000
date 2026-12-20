@@ -6,6 +6,10 @@
 - pkg:cargo/cortexkit-bus-testkit@0.11.0
 - pkg:cargo/cortexkit-bus-testkit@0.12.0
 - pkg:cargo/cortexkit-bus-testkit@0.13.0
+- pkg:cargo/cortexkit-bus-testkit@0.13.1
+- pkg:cargo/cortexkit-bus-testkit@0.14.0
+- pkg:cargo/cortexkit-bus-testkit@0.15.0
+- pkg:cargo/cortexkit-bus-testkit@0.16.0
 - pkg:cargo/cortexkit-bus-testkit@0.2.0
 - pkg:cargo/cortexkit-bus-testkit@0.2.1
 - pkg:cargo/cortexkit-bus-testkit@0.3.0

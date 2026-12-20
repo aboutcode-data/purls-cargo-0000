@@ -15,6 +15,15 @@
 - pkg:cargo/cortexkit-claustrum-client@0.2.0
 - pkg:cargo/cortexkit-claustrum-client@0.20.0
 - pkg:cargo/cortexkit-claustrum-client@0.20.1
+- pkg:cargo/cortexkit-claustrum-client@0.20.2
+- pkg:cargo/cortexkit-claustrum-client@0.20.3
+- pkg:cargo/cortexkit-claustrum-client@0.21.0
+- pkg:cargo/cortexkit-claustrum-client@0.22.0
+- pkg:cargo/cortexkit-claustrum-client@0.22.1
+- pkg:cargo/cortexkit-claustrum-client@0.22.2
+- pkg:cargo/cortexkit-claustrum-client@0.22.3
+- pkg:cargo/cortexkit-claustrum-client@0.23.0
+- pkg:cargo/cortexkit-claustrum-client@0.23.1
 - pkg:cargo/cortexkit-claustrum-client@0.3.0
 - pkg:cargo/cortexkit-claustrum-client@0.4.0
 - pkg:cargo/cortexkit-claustrum-client@0.5.0
