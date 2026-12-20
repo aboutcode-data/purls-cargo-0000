@@ -8,6 +8,7 @@
 - pkg:cargo/rustbgpd-fsm@0.15.0
 - pkg:cargo/rustbgpd-fsm@0.15.1
 - pkg:cargo/rustbgpd-fsm@0.16.0
+- pkg:cargo/rustbgpd-fsm@0.17.0
 - pkg:cargo/rustbgpd-fsm@0.2.0
 - pkg:cargo/rustbgpd-fsm@0.3.0
 - pkg:cargo/rustbgpd-fsm@0.3.1
