@@ -37,6 +37,10 @@
 - pkg:cargo/rproj@0.24.1
 - pkg:cargo/rproj@0.25.0
 - pkg:cargo/rproj@0.26.0
+- pkg:cargo/rproj@0.27.0
+- pkg:cargo/rproj@0.28.0
+- pkg:cargo/rproj@0.29.0
+- pkg:cargo/rproj@0.29.1
 - pkg:cargo/rproj@0.3.0
 - pkg:cargo/rproj@0.3.1
 - pkg:cargo/rproj@0.3.2

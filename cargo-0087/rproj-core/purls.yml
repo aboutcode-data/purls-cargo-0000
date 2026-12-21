@@ -5,3 +5,7 @@
 - pkg:cargo/rproj-core@0.24.1
 - pkg:cargo/rproj-core@0.25.0
 - pkg:cargo/rproj-core@0.26.0
+- pkg:cargo/rproj-core@0.27.0
+- pkg:cargo/rproj-core@0.28.0
+- pkg:cargo/rproj-core@0.29.0
+- pkg:cargo/rproj-core@0.29.1
