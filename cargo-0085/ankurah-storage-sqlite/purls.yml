@@ -1,3 +1,6 @@
+- pkg:cargo/ankurah-storage-sqlite@0.10.0
+- pkg:cargo/ankurah-storage-sqlite@0.10.1
+- pkg:cargo/ankurah-storage-sqlite@0.10.2
 - pkg:cargo/ankurah-storage-sqlite@0.7.16
 - pkg:cargo/ankurah-storage-sqlite@0.7.17
 - pkg:cargo/ankurah-storage-sqlite@0.7.18
