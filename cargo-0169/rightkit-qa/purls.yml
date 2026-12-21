@@ -19,6 +19,7 @@
 - pkg:cargo/rightkit-qa@0.10.27
 - pkg:cargo/rightkit-qa@0.10.29
 - pkg:cargo/rightkit-qa@0.10.3
+- pkg:cargo/rightkit-qa@0.10.30
 - pkg:cargo/rightkit-qa@0.10.4
 - pkg:cargo/rightkit-qa@0.10.5
 - pkg:cargo/rightkit-qa@0.10.6
