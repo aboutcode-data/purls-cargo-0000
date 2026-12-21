@@ -72,6 +72,7 @@
 - pkg:cargo/pipetest@2026.12.19
 - pkg:cargo/pipetest@2026.12.2
 - pkg:cargo/pipetest@2026.12.20
+- pkg:cargo/pipetest@2026.12.21
 - pkg:cargo/pipetest@2026.12.3
 - pkg:cargo/pipetest@2026.12.4
 - pkg:cargo/pipetest@2026.12.5
