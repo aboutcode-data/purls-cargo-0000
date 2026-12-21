@@ -17,6 +17,7 @@
 - pkg:cargo/ts-to-rust@0.1.125
 - pkg:cargo/ts-to-rust@0.1.126
 - pkg:cargo/ts-to-rust@0.1.127
+- pkg:cargo/ts-to-rust@0.1.129
 - pkg:cargo/ts-to-rust@0.1.13
 - pkg:cargo/ts-to-rust@0.1.14
 - pkg:cargo/ts-to-rust@0.1.15
