@@ -16,6 +16,7 @@
 - pkg:cargo/rings-node@0.39.0
 - pkg:cargo/rings-node@0.5.1
 - pkg:cargo/rings-node@0.7.0
+- pkg:cargo/rings-node@1.0.0
 - pkg:cargo/rings-node@1.0.0-pre.5
 - pkg:cargo/rings-node@1.0.0-pre.6
 - pkg:cargo/rings-node@1.0.0-pre.8
