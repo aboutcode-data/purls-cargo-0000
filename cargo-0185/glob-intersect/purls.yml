@@ -1,1 +1,2 @@
 - pkg:cargo/glob-intersect@0.3.1
+- pkg:cargo/glob-intersect@0.3.2
