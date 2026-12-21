@@ -8,3 +8,5 @@
 - pkg:cargo/proton-gallery-app-rs@0.3.3
 - pkg:cargo/proton-gallery-app-rs@0.3.4
 - pkg:cargo/proton-gallery-app-rs@0.3.5
+- pkg:cargo/proton-gallery-app-rs@0.4.0
+- pkg:cargo/proton-gallery-app-rs@0.5.0
