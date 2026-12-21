@@ -57,3 +57,5 @@
 - pkg:cargo/product-os-server@0.0.8
 - pkg:cargo/product-os-server@0.0.9
 - pkg:cargo/product-os-server@0.1.0
+- pkg:cargo/product-os-server@0.1.1
+- pkg:cargo/product-os-server@0.1.2
