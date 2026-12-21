@@ -1,4 +1,5 @@
 - pkg:cargo/procage-proxy@0.10.0
+- pkg:cargo/procage-proxy@0.11.0
 - pkg:cargo/procage-proxy@0.3.0
 - pkg:cargo/procage-proxy@0.3.2
 - pkg:cargo/procage-proxy@0.4.0
