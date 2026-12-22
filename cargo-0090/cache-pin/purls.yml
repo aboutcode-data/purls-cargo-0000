@@ -18,3 +18,4 @@
 - pkg:cargo/cache-pin@0.4.2
 - pkg:cargo/cache-pin@0.5.3
 - pkg:cargo/cache-pin@0.6.0
+- pkg:cargo/cache-pin@0.7.0
