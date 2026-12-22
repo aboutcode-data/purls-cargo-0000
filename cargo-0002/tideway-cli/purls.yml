@@ -48,3 +48,4 @@
 - pkg:cargo/tideway-cli@0.1.8
 - pkg:cargo/tideway-cli@0.1.9
 - pkg:cargo/tideway-cli@0.9.0
+- pkg:cargo/tideway-cli@0.9.1
