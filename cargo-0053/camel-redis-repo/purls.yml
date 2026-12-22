@@ -39,3 +39,5 @@
 - pkg:cargo/camel-redis-repo@0.70.0
 - pkg:cargo/camel-redis-repo@0.71.0
 - pkg:cargo/camel-redis-repo@0.72.0
+- pkg:cargo/camel-redis-repo@0.73.0
+- pkg:cargo/camel-redis-repo@0.74.0
