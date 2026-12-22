@@ -10,3 +10,4 @@
 - pkg:cargo/eloquent_core@2.0.3
 - pkg:cargo/eloquent_core@2.0.4
 - pkg:cargo/eloquent_core@2.1.0
+- pkg:cargo/eloquent_core@3.0.0
