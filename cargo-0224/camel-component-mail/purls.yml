@@ -10,3 +10,5 @@
 - pkg:cargo/camel-component-mail@0.70.0
 - pkg:cargo/camel-component-mail@0.71.0
 - pkg:cargo/camel-component-mail@0.72.0
+- pkg:cargo/camel-component-mail@0.73.0
+- pkg:cargo/camel-component-mail@0.74.0

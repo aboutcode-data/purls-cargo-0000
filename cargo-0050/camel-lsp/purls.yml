@@ -45,3 +45,5 @@
 - pkg:cargo/camel-lsp@0.70.0
 - pkg:cargo/camel-lsp@0.71.0
 - pkg:cargo/camel-lsp@0.72.0
+- pkg:cargo/camel-lsp@0.73.0
+- pkg:cargo/camel-lsp@0.74.0
