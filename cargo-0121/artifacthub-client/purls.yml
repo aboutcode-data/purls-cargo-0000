@@ -6,3 +6,4 @@
 - pkg:cargo/artifacthub-client@0.0.5
 - pkg:cargo/artifacthub-client@0.0.6
 - pkg:cargo/artifacthub-client@0.0.7
+- pkg:cargo/artifacthub-client@0.0.8
