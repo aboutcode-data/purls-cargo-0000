@@ -11,6 +11,7 @@
 - pkg:cargo/rust_string_utils@0.1.19
 - pkg:cargo/rust_string_utils@0.1.2
 - pkg:cargo/rust_string_utils@0.1.20
+- pkg:cargo/rust_string_utils@0.1.21
 - pkg:cargo/rust_string_utils@0.1.4
 - pkg:cargo/rust_string_utils@0.1.5
 - pkg:cargo/rust_string_utils@0.1.6
