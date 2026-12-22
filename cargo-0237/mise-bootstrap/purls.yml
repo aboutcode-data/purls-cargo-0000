@@ -2,4 +2,5 @@
 - pkg:cargo/mise-bootstrap@2026.10.0
 - pkg:cargo/mise-bootstrap@2026.11.0
 - pkg:cargo/mise-bootstrap@2026.12.0
+- pkg:cargo/mise-bootstrap@2026.12.1
 - pkg:cargo/mise-bootstrap@2026.9.0
