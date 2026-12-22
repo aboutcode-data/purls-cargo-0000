@@ -43,3 +43,4 @@
 - pkg:cargo/rusqlite_orm@3.5.0
 - pkg:cargo/rusqlite_orm@3.6.0
 - pkg:cargo/rusqlite_orm@3.6.1
+- pkg:cargo/rusqlite_orm@4.0.0
