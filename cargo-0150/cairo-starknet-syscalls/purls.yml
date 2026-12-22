@@ -1,3 +1,4 @@
 - pkg:cargo/cairo-starknet-syscalls@0.9.0-rc.10
+- pkg:cargo/cairo-starknet-syscalls@0.9.0-rc.11
 - pkg:cargo/cairo-starknet-syscalls@0.9.0-rc.8
 - pkg:cargo/cairo-starknet-syscalls@0.9.0-rc.9
