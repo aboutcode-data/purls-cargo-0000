@@ -1,3 +1,4 @@
 - pkg:cargo/dbt-lower@0.1.0
 - pkg:cargo/dbt-lower@1.0.0
 - pkg:cargo/dbt-lower@2.0.0
+- pkg:cargo/dbt-lower@2.0.1
