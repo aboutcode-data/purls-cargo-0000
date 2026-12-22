@@ -8,3 +8,4 @@
 - pkg:cargo/cargo-clean-global@1.2.4
 - pkg:cargo/cargo-clean-global@1.2.5
 - pkg:cargo/cargo-clean-global@1.2.6
+- pkg:cargo/cargo-clean-global@1.2.7
