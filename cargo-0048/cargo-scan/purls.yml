@@ -1,1 +1,2 @@
 - pkg:cargo/cargo-scan@0.1.0
+- pkg:cargo/cargo-scan@0.3.0
