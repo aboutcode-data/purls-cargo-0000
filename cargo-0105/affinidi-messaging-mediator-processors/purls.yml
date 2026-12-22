@@ -49,4 +49,6 @@
 - pkg:cargo/affinidi-messaging-mediator-processors@0.68.0
 - pkg:cargo/affinidi-messaging-mediator-processors@0.69.0
 - pkg:cargo/affinidi-messaging-mediator-processors@0.70.0
+- pkg:cargo/affinidi-messaging-mediator-processors@0.70.1
+- pkg:cargo/affinidi-messaging-mediator-processors@0.70.2
 - pkg:cargo/affinidi-messaging-mediator-processors@0.9.7
