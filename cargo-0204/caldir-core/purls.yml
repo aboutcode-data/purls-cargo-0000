@@ -22,6 +22,7 @@
 - pkg:cargo/caldir-core@0.17.5
 - pkg:cargo/caldir-core@0.17.6
 - pkg:cargo/caldir-core@0.17.7
+- pkg:cargo/caldir-core@0.17.8
 - pkg:cargo/caldir-core@0.2.0
 - pkg:cargo/caldir-core@0.3.0
 - pkg:cargo/caldir-core@0.3.1
