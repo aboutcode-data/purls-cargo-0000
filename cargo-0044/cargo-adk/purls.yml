@@ -11,3 +11,7 @@
 - pkg:cargo/cargo-adk@0.9.1
 - pkg:cargo/cargo-adk@1.0.0
 - pkg:cargo/cargo-adk@2.0.0
+- pkg:cargo/cargo-adk@2.1.0
+- pkg:cargo/cargo-adk@2.2.0
+- pkg:cargo/cargo-adk@2.3.0
+- pkg:cargo/cargo-adk@3.0.0

@@ -86,3 +86,4 @@
 - pkg:cargo/cargo-dinghy@0.8.2
 - pkg:cargo/cargo-dinghy@0.8.4
 - pkg:cargo/cargo-dinghy@0.8.5
+- pkg:cargo/cargo-dinghy@0.8.6
