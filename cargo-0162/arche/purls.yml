@@ -48,3 +48,6 @@
 - pkg:cargo/arche@4.7.0
 - pkg:cargo/arche@4.8.0
 - pkg:cargo/arche@4.9.0
+- pkg:cargo/arche@5.0.0
+- pkg:cargo/arche@5.1.0
+- pkg:cargo/arche@5.2.0
