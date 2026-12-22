@@ -1,5 +1,6 @@
 - pkg:cargo/projectx-client@1.0.0
 - pkg:cargo/projectx-client@1.0.1
+- pkg:cargo/projectx-client@10.0.0
 - pkg:cargo/projectx-client@2.0.0
 - pkg:cargo/projectx-client@2.1.0
 - pkg:cargo/projectx-client@3.0.0
