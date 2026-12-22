@@ -30,7 +30,16 @@
 - pkg:cargo/cadrum@0.8.15
 - pkg:cargo/cadrum@0.8.16
 - pkg:cargo/cadrum@0.8.16-alpha.1
+- pkg:cargo/cadrum@0.8.17
+- pkg:cargo/cadrum@0.8.18
+- pkg:cargo/cadrum@0.8.19
 - pkg:cargo/cadrum@0.8.2
+- pkg:cargo/cadrum@0.8.20
 - pkg:cargo/cadrum@0.8.3
 - pkg:cargo/cadrum@0.8.4
 - pkg:cargo/cadrum@0.8.5
+- pkg:cargo/cadrum@0.9.0
+- pkg:cargo/cadrum@0.9.1
+- pkg:cargo/cadrum@0.9.2
+- pkg:cargo/cadrum@0.9.3
+- pkg:cargo/cadrum@0.9.3-alpha.1
