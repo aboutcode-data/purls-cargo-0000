@@ -16,3 +16,5 @@
 - pkg:cargo/cargo-nidus@1.0.7
 - pkg:cargo/cargo-nidus@1.0.8
 - pkg:cargo/cargo-nidus@1.0.9
+- pkg:cargo/cargo-nidus@1.1.0
+- pkg:cargo/cargo-nidus@1.2.0
