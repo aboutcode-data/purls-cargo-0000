@@ -10,3 +10,5 @@
 - pkg:cargo/cargo-recursive-clean@0.2.300
 - pkg:cargo/cargo-recursive-clean@0.2.310
 - pkg:cargo/cargo-recursive-clean@0.2.4
+- pkg:cargo/cargo-recursive-clean@0.2.5
+- pkg:cargo/cargo-recursive-clean@0.3.100
