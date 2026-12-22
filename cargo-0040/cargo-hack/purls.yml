@@ -97,6 +97,9 @@
 - pkg:cargo/cargo-hack@0.6.43
 - pkg:cargo/cargo-hack@0.6.44
 - pkg:cargo/cargo-hack@0.6.45
+- pkg:cargo/cargo-hack@0.6.46
+- pkg:cargo/cargo-hack@0.6.47
+- pkg:cargo/cargo-hack@0.6.48
 - pkg:cargo/cargo-hack@0.6.5
 - pkg:cargo/cargo-hack@0.6.6
 - pkg:cargo/cargo-hack@0.6.7
