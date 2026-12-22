@@ -18,3 +18,4 @@
 - pkg:cargo/timezone_provider@0.2.4
 - pkg:cargo/timezone_provider@0.2.5
 - pkg:cargo/timezone_provider@0.2.6
+- pkg:cargo/timezone_provider@1.0.0
