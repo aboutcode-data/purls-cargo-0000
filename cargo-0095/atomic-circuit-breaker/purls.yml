@@ -3,3 +3,16 @@
 - pkg:cargo/atomic-circuit-breaker@11.1.0
 - pkg:cargo/atomic-circuit-breaker@11.2.0
 - pkg:cargo/atomic-circuit-breaker@11.3.0
+- pkg:cargo/atomic-circuit-breaker@11.4.0
+- pkg:cargo/atomic-circuit-breaker@11.4.1
+- pkg:cargo/atomic-circuit-breaker@11.4.2
+- pkg:cargo/atomic-circuit-breaker@11.5.0
+- pkg:cargo/atomic-circuit-breaker@11.6.0
+- pkg:cargo/atomic-circuit-breaker@11.7.0
+- pkg:cargo/atomic-circuit-breaker@11.8.0
+- pkg:cargo/atomic-circuit-breaker@12.0.0
+- pkg:cargo/atomic-circuit-breaker@12.1.0
+- pkg:cargo/atomic-circuit-breaker@12.2.0
+- pkg:cargo/atomic-circuit-breaker@12.3.0
+- pkg:cargo/atomic-circuit-breaker@13.0.0
+- pkg:cargo/atomic-circuit-breaker@14.0.0
