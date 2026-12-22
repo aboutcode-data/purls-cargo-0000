@@ -1,4 +1,5 @@
 - pkg:cargo/electra-network@0.1.0
+- pkg:cargo/electra-network@0.10.0
 - pkg:cargo/electra-network@0.9.10
 - pkg:cargo/electra-network@0.9.11
 - pkg:cargo/electra-network@0.9.12
