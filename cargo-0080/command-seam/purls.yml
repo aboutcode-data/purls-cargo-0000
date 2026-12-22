@@ -1,3 +1,5 @@
 - pkg:cargo/command-seam@0.15.0
 - pkg:cargo/command-seam@0.16.0
 - pkg:cargo/command-seam@0.16.1
+- pkg:cargo/command-seam@0.16.2
+- pkg:cargo/command-seam@0.16.3
