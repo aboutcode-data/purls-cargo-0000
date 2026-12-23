@@ -1,3 +1,4 @@
 - pkg:cargo/kiseri-duckdb@0.0.0
 - pkg:cargo/kiseri-duckdb@0.6.0
 - pkg:cargo/kiseri-duckdb@0.7.0
+- pkg:cargo/kiseri-duckdb@0.8.0
