@@ -10,3 +10,4 @@
 - pkg:cargo/anthropic@0.2.0
 - pkg:cargo/anthropic@0.3.0
 - pkg:cargo/anthropic@0.4.0
+- pkg:cargo/anthropic@0.5.0
