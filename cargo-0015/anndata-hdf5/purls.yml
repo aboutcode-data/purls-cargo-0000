@@ -11,3 +11,4 @@
 - pkg:cargo/anndata-hdf5@0.6.0
 - pkg:cargo/anndata-hdf5@0.7.0
 - pkg:cargo/anndata-hdf5@0.7.1
+- pkg:cargo/anndata-hdf5@0.7.2
