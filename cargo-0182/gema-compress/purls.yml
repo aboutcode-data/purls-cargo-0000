@@ -12,6 +12,7 @@
 - pkg:cargo/gema-compress@0.14.5
 - pkg:cargo/gema-compress@0.14.6
 - pkg:cargo/gema-compress@0.14.7
+- pkg:cargo/gema-compress@0.14.8
 - pkg:cargo/gema-compress@0.6.0
 - pkg:cargo/gema-compress@0.7.0
 - pkg:cargo/gema-compress@0.8.0
