@@ -138,3 +138,5 @@
 - pkg:cargo/russh@0.66.0
 - pkg:cargo/russh@0.66.1
 - pkg:cargo/russh@0.66.2
+- pkg:cargo/russh@0.67.0
+- pkg:cargo/russh@0.67.1
