@@ -12,3 +12,4 @@
 - pkg:cargo/pina_cli_renderer@0.25.1
 - pkg:cargo/pina_cli_renderer@0.26.0
 - pkg:cargo/pina_cli_renderer@0.26.1
+- pkg:cargo/pina_cli_renderer@0.27.0
