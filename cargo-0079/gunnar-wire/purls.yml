@@ -4,3 +4,4 @@
 - pkg:cargo/gunnar-wire@1.7.0
 - pkg:cargo/gunnar-wire@1.8.0
 - pkg:cargo/gunnar-wire@2.0.0
+- pkg:cargo/gunnar-wire@3.0.0
