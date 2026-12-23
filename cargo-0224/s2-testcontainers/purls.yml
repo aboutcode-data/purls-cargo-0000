@@ -54,3 +54,4 @@
 - pkg:cargo/s2-testcontainers@0.57.1
 - pkg:cargo/s2-testcontainers@0.58.0
 - pkg:cargo/s2-testcontainers@0.58.1
+- pkg:cargo/s2-testcontainers@0.59.0
