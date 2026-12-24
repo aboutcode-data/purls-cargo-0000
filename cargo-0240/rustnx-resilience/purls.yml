@@ -5,6 +5,8 @@
 - pkg:cargo/rustnx-resilience@0.13.0
 - pkg:cargo/rustnx-resilience@0.14.0
 - pkg:cargo/rustnx-resilience@0.14.1
+- pkg:cargo/rustnx-resilience@0.15.0
+- pkg:cargo/rustnx-resilience@0.15.1
 - pkg:cargo/rustnx-resilience@0.8.0
 - pkg:cargo/rustnx-resilience@0.8.1
 - pkg:cargo/rustnx-resilience@0.8.2
