@@ -14,3 +14,4 @@
 - pkg:cargo/ifc-lite-geometry-runtime@35.1.0
 - pkg:cargo/ifc-lite-geometry-runtime@36.0.0
 - pkg:cargo/ifc-lite-geometry-runtime@38.0.0
+- pkg:cargo/ifc-lite-geometry-runtime@38.0.1
