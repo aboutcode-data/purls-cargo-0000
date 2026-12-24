@@ -65,4 +65,6 @@
 - pkg:cargo/cartog-indexer@0.36.2
 - pkg:cargo/cartog-indexer@0.37.0
 - pkg:cargo/cartog-indexer@0.38.0
+- pkg:cargo/cartog-indexer@0.39.0
+- pkg:cargo/cartog-indexer@0.40.0
 - pkg:cargo/cartog-indexer@0.9.4
