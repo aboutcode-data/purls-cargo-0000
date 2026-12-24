@@ -51,6 +51,8 @@
 - pkg:cargo/zune-jpeg@0.5.16-rc2
 - pkg:cargo/zune-jpeg@0.5.16-rc3
 - pkg:cargo/zune-jpeg@0.5.17
+- pkg:cargo/zune-jpeg@0.5.18
+- pkg:cargo/zune-jpeg@0.5.19
 - pkg:cargo/zune-jpeg@0.5.2
 - pkg:cargo/zune-jpeg@0.5.3
 - pkg:cargo/zune-jpeg@0.5.4
