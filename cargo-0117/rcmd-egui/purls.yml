@@ -19,3 +19,4 @@
 - pkg:cargo/rcmd-egui@4.75.12
 - pkg:cargo/rcmd-egui@4.76.2
 - pkg:cargo/rcmd-egui@4.77.1
+- pkg:cargo/rcmd-egui@4.78.0
