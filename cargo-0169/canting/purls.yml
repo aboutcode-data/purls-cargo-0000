@@ -18,3 +18,5 @@
 - pkg:cargo/canting@1.5.2
 - pkg:cargo/canting@1.6.0
 - pkg:cargo/canting@1.7.0
+- pkg:cargo/canting@1.7.1
+- pkg:cargo/canting@1.8.0
