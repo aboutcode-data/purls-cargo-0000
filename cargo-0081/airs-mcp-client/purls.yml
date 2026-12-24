@@ -1,6 +1,7 @@
 - pkg:cargo/airs-mcp-client@8.2.0
 - pkg:cargo/airs-mcp-client@9.0.0
 - pkg:cargo/airs-mcp-client@9.1.0
+- pkg:cargo/airs-mcp-client@9.10.0
 - pkg:cargo/airs-mcp-client@9.2.0
 - pkg:cargo/airs-mcp-client@9.3.0
 - pkg:cargo/airs-mcp-client@9.4.0
