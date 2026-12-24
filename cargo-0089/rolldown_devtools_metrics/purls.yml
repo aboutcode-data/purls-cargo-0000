@@ -10,3 +10,4 @@
 - pkg:cargo/rolldown_devtools_metrics@1.3.4
 - pkg:cargo/rolldown_devtools_metrics@1.5.0
 - pkg:cargo/rolldown_devtools_metrics@1.5.1
+- pkg:cargo/rolldown_devtools_metrics@1.6.0
