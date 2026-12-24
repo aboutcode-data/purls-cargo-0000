@@ -41,4 +41,5 @@
 - pkg:cargo/bullet-rust-sdk@0.0.52
 - pkg:cargo/bullet-rust-sdk@0.0.53
 - pkg:cargo/bullet-rust-sdk@0.0.6
+- pkg:cargo/bullet-rust-sdk@0.1.0
 - pkg:cargo/bullet-rust-sdk@0.40.0
