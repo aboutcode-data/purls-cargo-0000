@@ -42,6 +42,8 @@
 - pkg:cargo/plotpy@1.22.0
 - pkg:cargo/plotpy@1.23.0
 - pkg:cargo/plotpy@1.24.0
+- pkg:cargo/plotpy@1.25.0
+- pkg:cargo/plotpy@1.25.1
 - pkg:cargo/plotpy@1.3.0
 - pkg:cargo/plotpy@1.4.0
 - pkg:cargo/plotpy@1.5.0
