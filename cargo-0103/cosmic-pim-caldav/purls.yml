@@ -16,3 +16,4 @@
 - pkg:cargo/cosmic-pim-caldav@6.0.0
 - pkg:cargo/cosmic-pim-caldav@7.0.0
 - pkg:cargo/cosmic-pim-caldav@8.0.0
+- pkg:cargo/cosmic-pim-caldav@8.0.1
