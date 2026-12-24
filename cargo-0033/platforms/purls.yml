@@ -37,3 +37,4 @@
 - pkg:cargo/platforms@4.3.0
 - pkg:cargo/platforms@4.4.0
 - pkg:cargo/platforms@4.4.1
+- pkg:cargo/platforms@4.5.0
