@@ -286,6 +286,7 @@
 - pkg:cargo/feldera-storage@0.398.0
 - pkg:cargo/feldera-storage@0.399.0
 - pkg:cargo/feldera-storage@0.40.0
+- pkg:cargo/feldera-storage@0.400.0
 - pkg:cargo/feldera-storage@0.41.0
 - pkg:cargo/feldera-storage@0.42.0
 - pkg:cargo/feldera-storage@0.43.0
