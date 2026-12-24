@@ -23,6 +23,7 @@
 - pkg:cargo/o2-deploy@0.1.9
 - pkg:cargo/o2-deploy@0.10.0-rc1
 - pkg:cargo/o2-deploy@0.10.0-rc2
+- pkg:cargo/o2-deploy@0.10.0-rc3
 - pkg:cargo/o2-deploy@0.11.0-rc1
 - pkg:cargo/o2-deploy@0.2.0
 - pkg:cargo/o2-deploy@0.2.1
