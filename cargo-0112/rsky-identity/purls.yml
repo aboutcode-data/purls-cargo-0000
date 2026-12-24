@@ -1,1 +1,3 @@
 - pkg:cargo/rsky-identity@0.2.0
+- pkg:cargo/rsky-identity@0.3.0
+- pkg:cargo/rsky-identity@0.4.0
