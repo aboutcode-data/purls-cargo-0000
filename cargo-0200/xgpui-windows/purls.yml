@@ -15,3 +15,4 @@
 - pkg:cargo/xgpui-windows@6.0.0
 - pkg:cargo/xgpui-windows@7.0.0
 - pkg:cargo/xgpui-windows@8.0.0
+- pkg:cargo/xgpui-windows@8.0.1
