@@ -1,3 +1,5 @@
 - pkg:cargo/runkon-ops@0.21.0-alpha
 - pkg:cargo/runkon-ops@0.22.0-alpha
 - pkg:cargo/runkon-ops@0.23.0-alpha
+- pkg:cargo/runkon-ops@0.24.0-alpha
+- pkg:cargo/runkon-ops@0.25.0-alpha
