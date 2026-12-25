@@ -10,3 +10,4 @@
 - pkg:cargo/rprompt@2.1.0
 - pkg:cargo/rprompt@2.1.1
 - pkg:cargo/rprompt@2.2.0
+- pkg:cargo/rprompt@2.3.0
