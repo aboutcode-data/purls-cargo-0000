@@ -54,6 +54,10 @@
 - pkg:cargo/willbooster-tree-sitter-css@3.2.3
 - pkg:cargo/willbooster-tree-sitter-css@3.2.4
 - pkg:cargo/willbooster-tree-sitter-css@3.3.0
+- pkg:cargo/willbooster-tree-sitter-css@30.0.0
+- pkg:cargo/willbooster-tree-sitter-css@31.0.0
+- pkg:cargo/willbooster-tree-sitter-css@32.0.0
+- pkg:cargo/willbooster-tree-sitter-css@32.0.1
 - pkg:cargo/willbooster-tree-sitter-css@4.0.0
 - pkg:cargo/willbooster-tree-sitter-css@5.0.0
 - pkg:cargo/willbooster-tree-sitter-css@5.0.1
