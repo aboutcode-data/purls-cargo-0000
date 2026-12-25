@@ -46,3 +46,4 @@
 - pkg:cargo/rpassword@7.5.3
 - pkg:cargo/rpassword@7.5.4
 - pkg:cargo/rpassword@7.5.5
+- pkg:cargo/rpassword@8.0.0
