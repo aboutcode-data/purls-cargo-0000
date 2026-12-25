@@ -18,3 +18,4 @@
 - pkg:cargo/tsoracle-standalone@1.5.0
 - pkg:cargo/tsoracle-standalone@1.5.1
 - pkg:cargo/tsoracle-standalone@1.5.2
+- pkg:cargo/tsoracle-standalone@2.0.0
