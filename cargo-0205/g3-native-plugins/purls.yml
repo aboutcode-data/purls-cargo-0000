@@ -12,3 +12,4 @@
 - pkg:cargo/g3-native-plugins@0.6.0
 - pkg:cargo/g3-native-plugins@0.7.0
 - pkg:cargo/g3-native-plugins@0.7.1
+- pkg:cargo/g3-native-plugins@0.7.2
