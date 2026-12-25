@@ -42,6 +42,7 @@
 - pkg:cargo/vta-service@0.11.8
 - pkg:cargo/vta-service@0.11.9
 - pkg:cargo/vta-service@0.110.0
+- pkg:cargo/vta-service@0.111.0
 - pkg:cargo/vta-service@0.12.0
 - pkg:cargo/vta-service@0.12.1
 - pkg:cargo/vta-service@0.12.10
