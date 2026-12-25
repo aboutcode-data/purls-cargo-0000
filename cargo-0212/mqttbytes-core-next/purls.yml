@@ -13,3 +13,4 @@
 - pkg:cargo/mqttbytes-core-next@0.35.0
 - pkg:cargo/mqttbytes-core-next@0.35.0-alpha
 - pkg:cargo/mqttbytes-core-next@0.35.0-alpha-1
+- pkg:cargo/mqttbytes-core-next@0.35.1-alpha
