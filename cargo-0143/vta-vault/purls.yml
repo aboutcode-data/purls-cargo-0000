@@ -100,5 +100,6 @@
 - pkg:cargo/vta-vault@0.68.0
 - pkg:cargo/vta-vault@0.69.0
 - pkg:cargo/vta-vault@0.7.0
+- pkg:cargo/vta-vault@0.70.0
 - pkg:cargo/vta-vault@0.8.0
 - pkg:cargo/vta-vault@0.9.0
