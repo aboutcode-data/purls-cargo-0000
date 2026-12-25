@@ -140,6 +140,12 @@
 - pkg:cargo/willbooster-tree-sitter-cpp@62.0.0
 - pkg:cargo/willbooster-tree-sitter-cpp@62.0.1
 - pkg:cargo/willbooster-tree-sitter-cpp@63.0.0
+- pkg:cargo/willbooster-tree-sitter-cpp@64.0.0
+- pkg:cargo/willbooster-tree-sitter-cpp@65.0.0
+- pkg:cargo/willbooster-tree-sitter-cpp@66.0.0
+- pkg:cargo/willbooster-tree-sitter-cpp@67.0.0
+- pkg:cargo/willbooster-tree-sitter-cpp@68.0.0
+- pkg:cargo/willbooster-tree-sitter-cpp@69.0.0
 - pkg:cargo/willbooster-tree-sitter-cpp@7.0.0
 - pkg:cargo/willbooster-tree-sitter-cpp@7.1.0
 - pkg:cargo/willbooster-tree-sitter-cpp@7.1.1
