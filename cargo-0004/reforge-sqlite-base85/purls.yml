@@ -1,1 +1,2 @@
 - pkg:cargo/reforge-sqlite-base85@0.1.0
+- pkg:cargo/reforge-sqlite-base85@0.1.1
