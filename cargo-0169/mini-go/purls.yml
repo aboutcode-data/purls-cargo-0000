@@ -18,3 +18,6 @@
 - pkg:cargo/mini-go@0.0.54-git.g2198141
 - pkg:cargo/mini-go@0.0.56-git.gd5136f7
 - pkg:cargo/mini-go@0.0.63-git.g97b433c
+- pkg:cargo/mini-go@0.0.66-git.g967bf68
+- pkg:cargo/mini-go@0.0.68-git.gf9c205d
+- pkg:cargo/mini-go@0.0.69-git.g71a06dc
