@@ -10,3 +10,4 @@
 - pkg:cargo/rustris@0.6.3
 - pkg:cargo/rustris@0.6.4
 - pkg:cargo/rustris@0.7.0
+- pkg:cargo/rustris@0.9.0
