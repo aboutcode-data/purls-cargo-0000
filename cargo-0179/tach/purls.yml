@@ -9,6 +9,7 @@
 - pkg:cargo/tach@0.3.16
 - pkg:cargo/tach@0.3.17
 - pkg:cargo/tach@0.3.18
+- pkg:cargo/tach@0.3.19
 - pkg:cargo/tach@0.3.4
 - pkg:cargo/tach@0.3.5
 - pkg:cargo/tach@0.3.6
