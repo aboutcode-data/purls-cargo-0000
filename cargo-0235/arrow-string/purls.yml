@@ -69,3 +69,4 @@
 - pkg:cargo/arrow-string@60.0.0
 - pkg:cargo/arrow-string@60.1.0
 - pkg:cargo/arrow-string@60.2.0
+- pkg:cargo/arrow-string@60.3.0

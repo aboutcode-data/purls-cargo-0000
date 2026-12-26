@@ -71,3 +71,4 @@
 - pkg:cargo/arrow-csv@60.0.0
 - pkg:cargo/arrow-csv@60.1.0
 - pkg:cargo/arrow-csv@60.2.0
+- pkg:cargo/arrow-csv@60.3.0
