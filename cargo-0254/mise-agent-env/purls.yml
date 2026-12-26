@@ -3,5 +3,6 @@
 - pkg:cargo/mise-agent-env@2026.10.1
 - pkg:cargo/mise-agent-env@2026.11.0
 - pkg:cargo/mise-agent-env@2026.12.0
+- pkg:cargo/mise-agent-env@2026.12.1
 - pkg:cargo/mise-agent-env@2026.9.0
 - pkg:cargo/mise-agent-env@2026.9.1
