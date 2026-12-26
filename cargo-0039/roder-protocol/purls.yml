@@ -14,3 +14,4 @@
 - pkg:cargo/roder-protocol@0.4.1
 - pkg:cargo/roder-protocol@0.4.2
 - pkg:cargo/roder-protocol@0.5.1
+- pkg:cargo/roder-protocol@0.6.9
