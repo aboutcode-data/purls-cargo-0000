@@ -2,3 +2,4 @@
 - pkg:cargo/atlas-luks@26.0.1-a
 - pkg:cargo/atlas-luks@26.0.2-a
 - pkg:cargo/atlas-luks@26.1.1-a
+- pkg:cargo/atlas-luks@26.2.0-a
