@@ -1,3 +1,5 @@
 - pkg:cargo/atlas-hfs@26.0.2-a
 - pkg:cargo/atlas-hfs@26.0.3-a
 - pkg:cargo/atlas-hfs@26.1.1-a
+- pkg:cargo/atlas-hfs@26.2.0-a
+- pkg:cargo/atlas-hfs@26.2.0-b
