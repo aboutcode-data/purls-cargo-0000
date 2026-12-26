@@ -28,6 +28,7 @@
 - pkg:cargo/aisdk@0.6.26
 - pkg:cargo/aisdk@0.6.27
 - pkg:cargo/aisdk@0.6.28
+- pkg:cargo/aisdk@0.6.29
 - pkg:cargo/aisdk@0.6.3
 - pkg:cargo/aisdk@0.6.4
 - pkg:cargo/aisdk@0.6.5
