@@ -2,3 +2,4 @@
 - pkg:cargo/connectllm@0.2.0
 - pkg:cargo/connectllm@0.2.1
 - pkg:cargo/connectllm@0.3.0
+- pkg:cargo/connectllm@0.4.1

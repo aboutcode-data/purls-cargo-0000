@@ -1,1 +1,2 @@
 - pkg:cargo/connectllm-conformance@0.3.0
+- pkg:cargo/connectllm-conformance@0.4.1
