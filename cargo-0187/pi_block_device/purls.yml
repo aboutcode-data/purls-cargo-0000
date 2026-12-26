@@ -1,1 +1,2 @@
 - pkg:cargo/pi_block_device@0.1.0
+- pkg:cargo/pi_block_device@0.2.1
