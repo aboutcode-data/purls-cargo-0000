@@ -9,3 +9,4 @@
 - pkg:cargo/cose2@0.6.0
 - pkg:cargo/cose2@0.7.0
 - pkg:cargo/cose2@1.0.0
+- pkg:cargo/cose2@1.1.0
