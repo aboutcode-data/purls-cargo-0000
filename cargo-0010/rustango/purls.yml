@@ -78,3 +78,5 @@
 - pkg:cargo/rustango@0.97.0
 - pkg:cargo/rustango@0.97.2
 - pkg:cargo/rustango@0.98.0
+- pkg:cargo/rustango@0.99.0
+- pkg:cargo/rustango@0.99.1
