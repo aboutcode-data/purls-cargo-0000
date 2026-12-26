@@ -60,3 +60,4 @@
 - pkg:cargo/quarb-tree-sitter@0.77.0
 - pkg:cargo/quarb-tree-sitter@0.78.0
 - pkg:cargo/quarb-tree-sitter@0.79.0
+- pkg:cargo/quarb-tree-sitter@0.80.0
