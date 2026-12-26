@@ -1,0 +1,4 @@
+- pkg:cargo/hyperlane-plugin-bulkhead@24.6.0
+- pkg:cargo/hyperlane-plugin-bulkhead@24.7.0
+- pkg:cargo/hyperlane-plugin-bulkhead@24.8.0
+- pkg:cargo/hyperlane-plugin-bulkhead@24.9.0
