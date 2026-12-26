@@ -18,3 +18,4 @@
 - pkg:cargo/rustscan@2.1.1
 - pkg:cargo/rustscan@2.3.0
 - pkg:cargo/rustscan@2.4.1
+- pkg:cargo/rustscan@3.0.0
