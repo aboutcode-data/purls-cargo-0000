@@ -44,3 +44,4 @@
 - pkg:cargo/quarb-lib-scipy@0.77.0
 - pkg:cargo/quarb-lib-scipy@0.78.0
 - pkg:cargo/quarb-lib-scipy@0.79.0
+- pkg:cargo/quarb-lib-scipy@0.80.0
