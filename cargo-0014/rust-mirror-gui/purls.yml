@@ -11,3 +11,4 @@
 - pkg:cargo/rust-mirror-gui@0.5.3
 - pkg:cargo/rust-mirror-gui@0.5.4
 - pkg:cargo/rust-mirror-gui@0.5.5
+- pkg:cargo/rust-mirror-gui@0.6.0
