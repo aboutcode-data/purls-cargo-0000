@@ -1,3 +1,4 @@
 - pkg:cargo/quadratique-core@0.12.4
 - pkg:cargo/quadratique-core@1.0.0
 - pkg:cargo/quadratique-core@1.0.1
+- pkg:cargo/quadratique-core@1.1.0
