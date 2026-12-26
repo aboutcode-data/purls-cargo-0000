@@ -8,3 +8,5 @@
 - pkg:cargo/rightkit-dictation-text-pipeline@0.2.6
 - pkg:cargo/rightkit-dictation-text-pipeline@0.2.7
 - pkg:cargo/rightkit-dictation-text-pipeline@0.2.8
+- pkg:cargo/rightkit-dictation-text-pipeline@0.3.0
+- pkg:cargo/rightkit-dictation-text-pipeline@0.3.2
