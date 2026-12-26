@@ -20,3 +20,5 @@
 - pkg:cargo/roder-tui@0.4.11
 - pkg:cargo/roder-tui@0.4.4
 - pkg:cargo/roder-tui@0.4.9
+- pkg:cargo/roder-tui@0.5.41
+- pkg:cargo/roder-tui@0.5.42
