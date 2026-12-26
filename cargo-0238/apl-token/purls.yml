@@ -5,6 +5,7 @@
 - pkg:cargo/apl-token@0.13.1
 - pkg:cargo/apl-token@0.13.2
 - pkg:cargo/apl-token@0.13.3
+- pkg:cargo/apl-token@0.14.0-rc.1
 - pkg:cargo/apl-token@0.5.1
 - pkg:cargo/apl-token@0.5.10
 - pkg:cargo/apl-token@0.5.11
