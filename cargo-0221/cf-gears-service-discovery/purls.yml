@@ -10,3 +10,4 @@
 - pkg:cargo/cf-gears-service-discovery@0.4.5
 - pkg:cargo/cf-gears-service-discovery@0.4.6
 - pkg:cargo/cf-gears-service-discovery@0.4.7
+- pkg:cargo/cf-gears-service-discovery@0.4.8
