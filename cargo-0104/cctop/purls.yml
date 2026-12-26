@@ -137,6 +137,8 @@
 - pkg:cargo/cctop@0.42.4
 - pkg:cargo/cctop@0.42.5
 - pkg:cargo/cctop@0.42.6
+- pkg:cargo/cctop@0.42.7
+- pkg:cargo/cctop@0.42.8
 - pkg:cargo/cctop@0.5.0
 - pkg:cargo/cctop@0.5.1
 - pkg:cargo/cctop@0.7.0
