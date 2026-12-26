@@ -13,6 +13,7 @@
 - pkg:cargo/acton-reactive@11.0.0
 - pkg:cargo/acton-reactive@11.1.0
 - pkg:cargo/acton-reactive@12.0.0
+- pkg:cargo/acton-reactive@12.0.1
 - pkg:cargo/acton-reactive@3.0.0-beta.1
 - pkg:cargo/acton-reactive@3.0.0-beta.2
 - pkg:cargo/acton-reactive@3.0.0-beta.3
