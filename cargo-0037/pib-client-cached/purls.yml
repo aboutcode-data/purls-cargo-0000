@@ -31,3 +31,4 @@
 - pkg:cargo/pib-client-cached@0.44.0
 - pkg:cargo/pib-client-cached@0.45.0
 - pkg:cargo/pib-client-cached@0.46.0
+- pkg:cargo/pib-client-cached@0.47.0
