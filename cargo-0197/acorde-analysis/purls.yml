@@ -64,3 +64,5 @@
 - pkg:cargo/acorde-analysis@3.3.0
 - pkg:cargo/acorde-analysis@3.3.1
 - pkg:cargo/acorde-analysis@3.4.0
+- pkg:cargo/acorde-analysis@3.5.0
+- pkg:cargo/acorde-analysis@3.6.0
