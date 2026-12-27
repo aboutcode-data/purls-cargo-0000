@@ -10,3 +10,5 @@
 - pkg:cargo/shlens-cli@0.3.5
 - pkg:cargo/shlens-cli@0.3.6
 - pkg:cargo/shlens-cli@0.4.0
+- pkg:cargo/shlens-cli@0.4.1
+- pkg:cargo/shlens-cli@0.4.2
