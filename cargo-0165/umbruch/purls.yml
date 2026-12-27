@@ -1,3 +1,4 @@
+- pkg:cargo/umbruch@0.10.0
 - pkg:cargo/umbruch@0.8.4
 - pkg:cargo/umbruch@0.9.2
 - pkg:cargo/umbruch@0.9.3
