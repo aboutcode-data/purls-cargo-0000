@@ -365,9 +365,14 @@
 - pkg:cargo/hyperlane@24.3.0
 - pkg:cargo/hyperlane@24.34.0
 - pkg:cargo/hyperlane@24.4.0
+- pkg:cargo/hyperlane@24.40.0
+- pkg:cargo/hyperlane@24.47.0
 - pkg:cargo/hyperlane@24.5.0
+- pkg:cargo/hyperlane@24.57.0
 - pkg:cargo/hyperlane@24.6.0
+- pkg:cargo/hyperlane@24.69.0
 - pkg:cargo/hyperlane@24.7.0
+- pkg:cargo/hyperlane@24.77.0
 - pkg:cargo/hyperlane@24.8.0
 - pkg:cargo/hyperlane@24.9.0
 - pkg:cargo/hyperlane@3.0.0
