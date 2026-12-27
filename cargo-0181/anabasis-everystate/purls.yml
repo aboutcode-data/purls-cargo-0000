@@ -8,3 +8,5 @@
 - pkg:cargo/anabasis-everystate@3.0.0
 - pkg:cargo/anabasis-everystate@3.1.0
 - pkg:cargo/anabasis-everystate@3.2.0
+- pkg:cargo/anabasis-everystate@4.0.0
+- pkg:cargo/anabasis-everystate@5.0.0
