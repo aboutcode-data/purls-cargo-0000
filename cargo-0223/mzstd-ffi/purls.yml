@@ -1,3 +1,4 @@
 - pkg:cargo/mzstd-ffi@0.2.18
 - pkg:cargo/mzstd-ffi@0.2.19
+- pkg:cargo/mzstd-ffi@0.2.20
 - pkg:cargo/mzstd-ffi@0.2.9
