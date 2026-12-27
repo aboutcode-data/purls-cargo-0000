@@ -77,3 +77,4 @@
 - pkg:cargo/flate2@1.1.7
 - pkg:cargo/flate2@1.1.8
 - pkg:cargo/flate2@1.1.9
+- pkg:cargo/flate2@1.2.0
