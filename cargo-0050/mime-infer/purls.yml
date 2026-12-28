@@ -5,3 +5,4 @@
 - pkg:cargo/mime-infer@4.1.0
 - pkg:cargo/mime-infer@5.0.0
 - pkg:cargo/mime-infer@6.0.0
+- pkg:cargo/mime-infer@6.0.1
