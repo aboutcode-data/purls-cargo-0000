@@ -2,6 +2,8 @@
 - pkg:cargo/dfe-clickhouse@0.1.11
 - pkg:cargo/dfe-clickhouse@0.1.12
 - pkg:cargo/dfe-clickhouse@0.1.13
+- pkg:cargo/dfe-clickhouse@0.1.14
+- pkg:cargo/dfe-clickhouse@0.1.15
 - pkg:cargo/dfe-clickhouse@0.1.4
 - pkg:cargo/dfe-clickhouse@0.1.5
 - pkg:cargo/dfe-clickhouse@0.1.6
