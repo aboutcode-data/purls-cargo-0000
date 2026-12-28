@@ -128,3 +128,4 @@
 - pkg:cargo/rusty_lr@4.8.0
 - pkg:cargo/rusty_lr@4.9.0
 - pkg:cargo/rusty_lr@5.0.0
+- pkg:cargo/rusty_lr@5.1.0
