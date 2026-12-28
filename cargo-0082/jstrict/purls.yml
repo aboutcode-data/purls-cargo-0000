@@ -4,3 +4,5 @@
 - pkg:cargo/jstrict@0.16.0
 - pkg:cargo/jstrict@0.16.1
 - pkg:cargo/jstrict@0.16.2
+- pkg:cargo/jstrict@0.16.3
+- pkg:cargo/jstrict@1.0.0
