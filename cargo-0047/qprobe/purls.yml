@@ -1,1 +1,3 @@
 - pkg:cargo/qprobe@0.1.0
+- pkg:cargo/qprobe@0.1.1
+- pkg:cargo/qprobe@0.2.0
