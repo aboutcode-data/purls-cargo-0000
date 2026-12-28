@@ -10,3 +10,4 @@
 - pkg:cargo/roder-ext-anthropic@0.3.0
 - pkg:cargo/roder-ext-anthropic@0.3.2
 - pkg:cargo/roder-ext-anthropic@0.3.8
+- pkg:cargo/roder-ext-anthropic@0.3.9

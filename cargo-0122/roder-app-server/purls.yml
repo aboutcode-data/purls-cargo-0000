@@ -33,3 +33,5 @@
 - pkg:cargo/roder-app-server@0.7.7
 - pkg:cargo/roder-app-server@0.7.9
 - pkg:cargo/roder-app-server@0.9.13
+- pkg:cargo/roder-app-server@0.9.14
+- pkg:cargo/roder-app-server@0.9.15
