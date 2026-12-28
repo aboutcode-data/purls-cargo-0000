@@ -12,4 +12,6 @@
 - pkg:cargo/hyperlane-plugin-rbac@24.47.0
 - pkg:cargo/hyperlane-plugin-rbac@24.57.0
 - pkg:cargo/hyperlane-plugin-rbac@24.69.0
+- pkg:cargo/hyperlane-plugin-rbac@24.77.0
+- pkg:cargo/hyperlane-plugin-rbac@24.89.0
 - pkg:cargo/hyperlane-plugin-rbac@24.9.0
