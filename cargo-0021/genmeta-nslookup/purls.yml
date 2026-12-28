@@ -15,3 +15,4 @@
 - pkg:cargo/genmeta-nslookup@0.6.1
 - pkg:cargo/genmeta-nslookup@0.6.1-preview.1
 - pkg:cargo/genmeta-nslookup@0.6.2
+- pkg:cargo/genmeta-nslookup@0.6.3
