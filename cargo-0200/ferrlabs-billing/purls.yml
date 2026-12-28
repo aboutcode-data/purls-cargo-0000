@@ -3,3 +3,4 @@
 - pkg:cargo/ferrlabs-billing@2.6.1
 - pkg:cargo/ferrlabs-billing@3.0.0
 - pkg:cargo/ferrlabs-billing@4.0.0
+- pkg:cargo/ferrlabs-billing@5.0.0
