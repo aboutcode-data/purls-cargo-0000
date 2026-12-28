@@ -3,7 +3,9 @@
 - pkg:cargo/rootcause-internals@0.11.1
 - pkg:cargo/rootcause-internals@0.12.0
 - pkg:cargo/rootcause-internals@0.12.1
+- pkg:cargo/rootcause-internals@0.12.2
 - pkg:cargo/rootcause-internals@0.13.0
+- pkg:cargo/rootcause-internals@0.13.1
 - pkg:cargo/rootcause-internals@0.2.0
 - pkg:cargo/rootcause-internals@0.3.0
 - pkg:cargo/rootcause-internals@0.4.0
@@ -17,3 +19,4 @@
 - pkg:cargo/rootcause-internals@0.8.1
 - pkg:cargo/rootcause-internals@0.9.0
 - pkg:cargo/rootcause-internals@0.9.1
+- pkg:cargo/rootcause-internals@1.0.0
