@@ -1,0 +1,2 @@
+- pkg:cargo/docker-embed-python-interpreter-service-macros@0.2.0-alpha
+- pkg:cargo/docker-embed-python-interpreter-service-macros@0.2.1-alpha
