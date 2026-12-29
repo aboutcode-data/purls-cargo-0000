@@ -51,6 +51,7 @@
 - pkg:cargo/vastlint-core@0.16.9
 - pkg:cargo/vastlint-core@0.17.0
 - pkg:cargo/vastlint-core@0.18.0
+- pkg:cargo/vastlint-core@0.18.1
 - pkg:cargo/vastlint-core@0.2.6
 - pkg:cargo/vastlint-core@0.3.0
 - pkg:cargo/vastlint-core@0.3.1
