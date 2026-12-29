@@ -3,3 +3,6 @@
 - pkg:cargo/bitg-core@0.5.0
 - pkg:cargo/bitg-core@0.5.2
 - pkg:cargo/bitg-core@0.6.0
+- pkg:cargo/bitg-core@0.7.0
+- pkg:cargo/bitg-core@0.7.2
+- pkg:cargo/bitg-core@0.7.3
