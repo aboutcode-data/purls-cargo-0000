@@ -1,2 +1,3 @@
 - pkg:cargo/bitview_plugin_derive@0.13.0
 - pkg:cargo/bitview_plugin_derive@0.14.0
+- pkg:cargo/bitview_plugin_derive@2026.12.6
