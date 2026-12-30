@@ -1,1 +1,4 @@
 - pkg:cargo/cpclib-z80flow@0.12.0
+- pkg:cargo/cpclib-z80flow@0.12.1
+- pkg:cargo/cpclib-z80flow@0.12.2
+- pkg:cargo/cpclib-z80flow@0.13.1
