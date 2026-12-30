@@ -6,3 +6,4 @@
 - pkg:cargo/globetrotter-llm-judge@0.0.17
 - pkg:cargo/globetrotter-llm-judge@0.0.18
 - pkg:cargo/globetrotter-llm-judge@0.1.0
+- pkg:cargo/globetrotter-llm-judge@0.2.0
