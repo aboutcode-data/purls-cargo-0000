@@ -15,6 +15,10 @@
 - pkg:cargo/mzizi-ui@0.22.0
 - pkg:cargo/mzizi-ui@0.23.0
 - pkg:cargo/mzizi-ui@0.24.0
+- pkg:cargo/mzizi-ui@0.25.0
+- pkg:cargo/mzizi-ui@0.26.0
+- pkg:cargo/mzizi-ui@0.27.0
+- pkg:cargo/mzizi-ui@0.28.0
 - pkg:cargo/mzizi-ui@0.3.0
 - pkg:cargo/mzizi-ui@0.4.0
 - pkg:cargo/mzizi-ui@0.5.0
