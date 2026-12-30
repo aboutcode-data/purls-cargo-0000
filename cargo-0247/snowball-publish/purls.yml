@@ -1,1 +1,2 @@
 - pkg:cargo/snowball-publish@0.4.0
+- pkg:cargo/snowball-publish@0.9.2
