@@ -8,3 +8,4 @@
 - pkg:cargo/snomed-fake@0.67.0
 - pkg:cargo/snomed-fake@0.67.1
 - pkg:cargo/snomed-fake@0.68.0
+- pkg:cargo/snomed-fake@0.69.0
