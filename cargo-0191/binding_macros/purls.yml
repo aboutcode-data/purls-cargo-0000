@@ -992,4 +992,5 @@
 - pkg:cargo/binding_macros@83.0.0
 - pkg:cargo/binding_macros@84.0.0
 - pkg:cargo/binding_macros@85.0.0
+- pkg:cargo/binding_macros@86.0.0
 - pkg:cargo/binding_macros@9.0.0
