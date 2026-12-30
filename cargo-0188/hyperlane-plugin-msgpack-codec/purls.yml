@@ -1,0 +1,5 @@
+- pkg:cargo/hyperlane-plugin-msgpack-codec@24.133.0
+- pkg:cargo/hyperlane-plugin-msgpack-codec@24.134.0
+- pkg:cargo/hyperlane-plugin-msgpack-codec@24.135.0
+- pkg:cargo/hyperlane-plugin-msgpack-codec@24.136.0
+- pkg:cargo/hyperlane-plugin-msgpack-codec@24.137.0
