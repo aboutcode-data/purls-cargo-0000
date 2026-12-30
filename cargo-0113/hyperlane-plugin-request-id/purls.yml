@@ -1,5 +1,9 @@
 - pkg:cargo/hyperlane-plugin-request-id@24.102.0
 - pkg:cargo/hyperlane-plugin-request-id@24.117.0
+- pkg:cargo/hyperlane-plugin-request-id@24.134.0
+- pkg:cargo/hyperlane-plugin-request-id@24.135.0
+- pkg:cargo/hyperlane-plugin-request-id@24.136.0
+- pkg:cargo/hyperlane-plugin-request-id@24.137.0
 - pkg:cargo/hyperlane-plugin-request-id@24.34.0
 - pkg:cargo/hyperlane-plugin-request-id@24.40.0
 - pkg:cargo/hyperlane-plugin-request-id@24.47.0

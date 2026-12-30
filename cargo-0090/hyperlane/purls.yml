@@ -358,6 +358,11 @@
 - pkg:cargo/hyperlane@24.117.0
 - pkg:cargo/hyperlane@24.12.0
 - pkg:cargo/hyperlane@24.13.0
+- pkg:cargo/hyperlane@24.133.0
+- pkg:cargo/hyperlane@24.134.0
+- pkg:cargo/hyperlane@24.135.0
+- pkg:cargo/hyperlane@24.136.0
+- pkg:cargo/hyperlane@24.137.0
 - pkg:cargo/hyperlane@24.14.0
 - pkg:cargo/hyperlane@24.15.0
 - pkg:cargo/hyperlane@24.16.0
