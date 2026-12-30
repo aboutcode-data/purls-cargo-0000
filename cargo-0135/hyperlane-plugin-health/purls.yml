@@ -31,6 +31,11 @@
 - pkg:cargo/hyperlane-plugin-health@24.117.0
 - pkg:cargo/hyperlane-plugin-health@24.12.0
 - pkg:cargo/hyperlane-plugin-health@24.13.0
+- pkg:cargo/hyperlane-plugin-health@24.133.0
+- pkg:cargo/hyperlane-plugin-health@24.134.0
+- pkg:cargo/hyperlane-plugin-health@24.135.0
+- pkg:cargo/hyperlane-plugin-health@24.136.0
+- pkg:cargo/hyperlane-plugin-health@24.137.0
 - pkg:cargo/hyperlane-plugin-health@24.14.0
 - pkg:cargo/hyperlane-plugin-health@24.15.0
 - pkg:cargo/hyperlane-plugin-health@24.16.0

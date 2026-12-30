@@ -12,6 +12,7 @@
 - pkg:cargo/hyperdb-compile-check@0.7.1
 - pkg:cargo/hyperdb-compile-check@0.7.2
 - pkg:cargo/hyperdb-compile-check@0.7.3
+- pkg:cargo/hyperdb-compile-check@1.0.0
 - pkg:cargo/hyperdb-compile-check@1.0.0-rc.1
 - pkg:cargo/hyperdb-compile-check@1.0.0-rc.2
 - pkg:cargo/hyperdb-compile-check@1.0.0-rc.3
@@ -19,3 +20,4 @@
 - pkg:cargo/hyperdb-compile-check@1.0.0-rc.5
 - pkg:cargo/hyperdb-compile-check@1.0.0-rc.6
 - pkg:cargo/hyperdb-compile-check@1.0.0-rc.7
+- pkg:cargo/hyperdb-compile-check@1.0.0-rc.8
