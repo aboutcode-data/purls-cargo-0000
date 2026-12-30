@@ -65,6 +65,7 @@
 - pkg:cargo/flowrs-tui@0.18.9
 - pkg:cargo/flowrs-tui@0.19.0
 - pkg:cargo/flowrs-tui@0.2.0
+- pkg:cargo/flowrs-tui@0.20.0
 - pkg:cargo/flowrs-tui@0.3.0
 - pkg:cargo/flowrs-tui@0.3.1
 - pkg:cargo/flowrs-tui@0.3.2
