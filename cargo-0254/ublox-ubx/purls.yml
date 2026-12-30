@@ -2,3 +2,5 @@
 - pkg:cargo/ublox-ubx@0.2.3
 - pkg:cargo/ublox-ubx@0.3.0
 - pkg:cargo/ublox-ubx@0.3.1
+- pkg:cargo/ublox-ubx@0.4.0
+- pkg:cargo/ublox-ubx@0.4.1
