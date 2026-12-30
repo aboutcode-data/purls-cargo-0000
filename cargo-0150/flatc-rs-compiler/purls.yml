@@ -1,1 +1,2 @@
 - pkg:cargo/flatc-rs-compiler@0.1.0
+- pkg:cargo/flatc-rs-compiler@0.2.0
