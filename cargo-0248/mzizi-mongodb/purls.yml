@@ -17,6 +17,7 @@
 - pkg:cargo/mzizi-mongodb@0.26.0
 - pkg:cargo/mzizi-mongodb@0.27.0
 - pkg:cargo/mzizi-mongodb@0.28.0
+- pkg:cargo/mzizi-mongodb@0.29.0
 - pkg:cargo/mzizi-mongodb@0.4.0
 - pkg:cargo/mzizi-mongodb@0.5.0
 - pkg:cargo/mzizi-mongodb@0.6.0
