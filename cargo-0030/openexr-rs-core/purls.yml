@@ -1,1 +1,3 @@
 - pkg:cargo/openexr-rs-core@0.1.0%2Bopenexr.3.5.5
+- pkg:cargo/openexr-rs-core@0.1.1%2Bopenexr.3.5.5
+- pkg:cargo/openexr-rs-core@0.1.2%2Bopenexr.3.5.5
