@@ -70,6 +70,7 @@
 - pkg:cargo/vta-support@0.45.0
 - pkg:cargo/vta-support@0.45.1
 - pkg:cargo/vta-support@0.45.2
+- pkg:cargo/vta-support@0.45.3
 - pkg:cargo/vta-support@0.46.0
 - pkg:cargo/vta-support@0.47.0
 - pkg:cargo/vta-support@0.48.0
@@ -106,5 +107,8 @@
 - pkg:cargo/vta-support@0.69.0
 - pkg:cargo/vta-support@0.7.0
 - pkg:cargo/vta-support@0.70.0
+- pkg:cargo/vta-support@0.71.0
+- pkg:cargo/vta-support@0.72.0
+- pkg:cargo/vta-support@0.73.0
 - pkg:cargo/vta-support@0.8.0
 - pkg:cargo/vta-support@0.9.0

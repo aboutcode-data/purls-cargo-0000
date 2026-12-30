@@ -73,6 +73,7 @@
 - pkg:cargo/vta-backup@0.47.0
 - pkg:cargo/vta-backup@0.47.1
 - pkg:cargo/vta-backup@0.47.2
+- pkg:cargo/vta-backup@0.47.3
 - pkg:cargo/vta-backup@0.48.0
 - pkg:cargo/vta-backup@0.49.0
 - pkg:cargo/vta-backup@0.5.0
@@ -106,5 +107,8 @@
 - pkg:cargo/vta-backup@0.70.0
 - pkg:cargo/vta-backup@0.71.0
 - pkg:cargo/vta-backup@0.72.0
+- pkg:cargo/vta-backup@0.73.0
+- pkg:cargo/vta-backup@0.74.0
+- pkg:cargo/vta-backup@0.75.0
 - pkg:cargo/vta-backup@0.8.0
 - pkg:cargo/vta-backup@0.9.0
