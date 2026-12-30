@@ -5,3 +5,4 @@
 - pkg:cargo/opensearch@2.2.0
 - pkg:cargo/opensearch@2.3.0
 - pkg:cargo/opensearch@2.4.0
+- pkg:cargo/opensearch@3.0.0
