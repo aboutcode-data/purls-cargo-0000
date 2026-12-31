@@ -3,6 +3,7 @@
 - pkg:cargo/cf-gears-credstore@0.1.24
 - pkg:cargo/cf-gears-credstore@0.1.25
 - pkg:cargo/cf-gears-credstore@0.1.26
+- pkg:cargo/cf-gears-credstore@0.10.0
 - pkg:cargo/cf-gears-credstore@0.2.0
 - pkg:cargo/cf-gears-credstore@0.2.1
 - pkg:cargo/cf-gears-credstore@0.2.2
