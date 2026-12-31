@@ -118,3 +118,4 @@
 - pkg:cargo/rusty_lr_core@4.9.0
 - pkg:cargo/rusty_lr_core@5.0.0
 - pkg:cargo/rusty_lr_core@5.1.0
+- pkg:cargo/rusty_lr_core@5.2.0
