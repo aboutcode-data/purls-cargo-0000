@@ -1,3 +1,9 @@
 - pkg:cargo/rustfm-scraper@0.1.0
 - pkg:cargo/rustfm-scraper@0.2.0
 - pkg:cargo/rustfm-scraper@0.2.23
+- pkg:cargo/rustfm-scraper@1.0.0
+- pkg:cargo/rustfm-scraper@1.0.1
+- pkg:cargo/rustfm-scraper@2.0.0
+- pkg:cargo/rustfm-scraper@2.0.1
+- pkg:cargo/rustfm-scraper@2.0.2
+- pkg:cargo/rustfm-scraper@3.0.0
