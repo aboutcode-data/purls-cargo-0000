@@ -4,6 +4,7 @@
 - pkg:cargo/ruapc-macro@0.2.0-alpha.1
 - pkg:cargo/ruapc-macro@0.2.0-alpha.10
 - pkg:cargo/ruapc-macro@0.2.0-alpha.11
+- pkg:cargo/ruapc-macro@0.2.0-alpha.12
 - pkg:cargo/ruapc-macro@0.2.0-alpha.2
 - pkg:cargo/ruapc-macro@0.2.0-alpha.3
 - pkg:cargo/ruapc-macro@0.2.0-alpha.4
