@@ -13,3 +13,4 @@
 - pkg:cargo/plana-dispatch-client@0.7.0
 - pkg:cargo/plana-dispatch-client@0.8.0
 - pkg:cargo/plana-dispatch-client@0.8.1
+- pkg:cargo/plana-dispatch-client@0.8.2
