@@ -6,3 +6,4 @@
 - pkg:cargo/hyperion-transport@0.6.0
 - pkg:cargo/hyperion-transport@0.7.0
 - pkg:cargo/hyperion-transport@0.8.0
+- pkg:cargo/hyperion-transport@0.8.1
