@@ -1,1 +1,2 @@
 - pkg:cargo/rootcause-types-derive@0.1.0
+- pkg:cargo/rootcause-types-derive@1.0.0
