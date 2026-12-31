@@ -211,3 +211,5 @@
 - pkg:cargo/euv-example@0.77.8
 - pkg:cargo/euv-example@0.77.9
 - pkg:cargo/euv-example@0.78.0
+- pkg:cargo/euv-example@0.78.1
+- pkg:cargo/euv-example@0.78.3
