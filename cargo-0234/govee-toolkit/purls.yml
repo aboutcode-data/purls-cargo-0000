@@ -23,3 +23,5 @@
 - pkg:cargo/govee-toolkit@1.22.0
 - pkg:cargo/govee-toolkit@1.23.0
 - pkg:cargo/govee-toolkit@1.24.0
+- pkg:cargo/govee-toolkit@1.25.0
+- pkg:cargo/govee-toolkit@1.25.1
