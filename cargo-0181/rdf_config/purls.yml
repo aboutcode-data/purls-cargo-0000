@@ -65,6 +65,7 @@
 - pkg:cargo/rdf_config@0.3.54
 - pkg:cargo/rdf_config@0.3.55
 - pkg:cargo/rdf_config@0.3.56
+- pkg:cargo/rdf_config@0.3.57
 - pkg:cargo/rdf_config@0.3.6
 - pkg:cargo/rdf_config@0.3.7
 - pkg:cargo/rdf_config@0.3.8
