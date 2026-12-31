@@ -28,6 +28,8 @@
 - pkg:cargo/vta-sdk@0.120.0
 - pkg:cargo/vta-sdk@0.121.0
 - pkg:cargo/vta-sdk@0.122.0
+- pkg:cargo/vta-sdk@0.123.0
+- pkg:cargo/vta-sdk@0.124.0
 - pkg:cargo/vta-sdk@0.13.1
 - pkg:cargo/vta-sdk@0.13.2
 - pkg:cargo/vta-sdk@0.14.0
@@ -261,6 +263,8 @@
 - pkg:cargo/vta-sdk@0.94.2
 - pkg:cargo/vta-sdk@0.94.3
 - pkg:cargo/vta-sdk@0.94.4
+- pkg:cargo/vta-sdk@0.94.5
+- pkg:cargo/vta-sdk@0.94.6
 - pkg:cargo/vta-sdk@0.95.0
 - pkg:cargo/vta-sdk@0.96.0
 - pkg:cargo/vta-sdk@0.97.0
