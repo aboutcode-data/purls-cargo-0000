@@ -16,3 +16,4 @@
 - pkg:cargo/roder-config@0.4.2
 - pkg:cargo/roder-config@0.7.6
 - pkg:cargo/roder-config@0.8.0
+- pkg:cargo/roder-config@0.8.1

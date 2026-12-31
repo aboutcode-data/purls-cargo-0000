@@ -27,5 +27,8 @@
 - pkg:cargo/roder-extension-host@0.9.10
 - pkg:cargo/roder-extension-host@0.9.11
 - pkg:cargo/roder-extension-host@0.9.12
+- pkg:cargo/roder-extension-host@0.9.13
+- pkg:cargo/roder-extension-host@0.9.14
+- pkg:cargo/roder-extension-host@0.9.15
 - pkg:cargo/roder-extension-host@0.9.8
 - pkg:cargo/roder-extension-host@0.9.9
