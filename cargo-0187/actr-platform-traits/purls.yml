@@ -4,6 +4,8 @@
 - pkg:cargo/actr-platform-traits@0.14.0
 - pkg:cargo/actr-platform-traits@0.15.0
 - pkg:cargo/actr-platform-traits@0.16.0
+- pkg:cargo/actr-platform-traits@0.17.0
+- pkg:cargo/actr-platform-traits@0.18.0
 - pkg:cargo/actr-platform-traits@0.2.1
 - pkg:cargo/actr-platform-traits@0.3.0
 - pkg:cargo/actr-platform-traits@0.3.1
