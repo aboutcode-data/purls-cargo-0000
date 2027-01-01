@@ -5,3 +5,4 @@
 - pkg:cargo/rplc_opcua@0.12.4
 - pkg:cargo/rplc_opcua@0.12.5
 - pkg:cargo/rplc_opcua@0.12.6
+- pkg:cargo/rplc_opcua@0.13.0
