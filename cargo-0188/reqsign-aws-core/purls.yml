@@ -6,3 +6,4 @@
 - pkg:cargo/reqsign-aws-core@3.3.0
 - pkg:cargo/reqsign-aws-core@3.4.0
 - pkg:cargo/reqsign-aws-core@4.0.0
+- pkg:cargo/reqsign-aws-core@4.1.0

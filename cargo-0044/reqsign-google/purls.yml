@@ -13,3 +13,4 @@
 - pkg:cargo/reqsign-google@3.3.0
 - pkg:cargo/reqsign-google@3.4.0
 - pkg:cargo/reqsign-google@4.0.0
+- pkg:cargo/reqsign-google@5.0.0
