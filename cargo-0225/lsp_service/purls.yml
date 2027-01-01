@@ -49,3 +49,4 @@
 - pkg:cargo/lsp_service@0.0.45-canary.202612290319
 - pkg:cargo/lsp_service@0.0.45-canary.202612300314
 - pkg:cargo/lsp_service@0.0.45-canary.202612310314
+- pkg:cargo/lsp_service@0.0.45-canary.202701010314
