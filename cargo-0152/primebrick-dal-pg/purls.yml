@@ -1,3 +1,4 @@
 - pkg:cargo/primebrick-dal-pg@3.0.0
 - pkg:cargo/primebrick-dal-pg@3.0.1
 - pkg:cargo/primebrick-dal-pg@3.0.2
+- pkg:cargo/primebrick-dal-pg@3.1.0
