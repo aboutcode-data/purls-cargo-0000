@@ -65,5 +65,7 @@
 - pkg:cargo/rdf-turtle-codec@0.0.68
 - pkg:cargo/rdf-turtle-codec@0.0.69
 - pkg:cargo/rdf-turtle-codec@0.0.7
+- pkg:cargo/rdf-turtle-codec@0.0.70
+- pkg:cargo/rdf-turtle-codec@0.0.71
 - pkg:cargo/rdf-turtle-codec@0.0.8
 - pkg:cargo/rdf-turtle-codec@0.0.9
