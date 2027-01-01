@@ -155,6 +155,7 @@
 - pkg:cargo/docling-onnx@2.126.7
 - pkg:cargo/docling-onnx@2.127.1
 - pkg:cargo/docling-onnx@2.13.0
+- pkg:cargo/docling-onnx@2.132.1
 - pkg:cargo/docling-onnx@2.14.0
 - pkg:cargo/docling-onnx@2.15.0
 - pkg:cargo/docling-onnx@2.15.1
