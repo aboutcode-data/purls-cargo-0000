@@ -1,5 +1,7 @@
 - pkg:cargo/rightkit-tauri-shell@0.10.0
 - pkg:cargo/rightkit-tauri-shell@0.10.1
+- pkg:cargo/rightkit-tauri-shell@0.10.11
+- pkg:cargo/rightkit-tauri-shell@0.10.12
 - pkg:cargo/rightkit-tauri-shell@0.10.3
 - pkg:cargo/rightkit-tauri-shell@0.10.4
 - pkg:cargo/rightkit-tauri-shell@0.10.5
