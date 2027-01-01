@@ -1,1 +1,2 @@
 - pkg:cargo/kista-crypto@3.3.0
+- pkg:cargo/kista-crypto@5.5.1
