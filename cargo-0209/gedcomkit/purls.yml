@@ -20,3 +20,4 @@
 - pkg:cargo/gedcomkit@0.1.7
 - pkg:cargo/gedcomkit@0.1.8
 - pkg:cargo/gedcomkit@0.1.9
+- pkg:cargo/gedcomkit@0.2.0
