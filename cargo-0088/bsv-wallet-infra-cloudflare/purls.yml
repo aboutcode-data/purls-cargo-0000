@@ -18,6 +18,13 @@
 - pkg:cargo/bsv-wallet-infra-cloudflare@0.7.9
 - pkg:cargo/bsv-wallet-infra-cloudflare@0.8.0
 - pkg:cargo/bsv-wallet-infra-cloudflare@0.8.1
+- pkg:cargo/bsv-wallet-infra-cloudflare@0.8.10
+- pkg:cargo/bsv-wallet-infra-cloudflare@0.8.11
+- pkg:cargo/bsv-wallet-infra-cloudflare@0.8.12
 - pkg:cargo/bsv-wallet-infra-cloudflare@0.8.3
 - pkg:cargo/bsv-wallet-infra-cloudflare@0.8.4
 - pkg:cargo/bsv-wallet-infra-cloudflare@0.8.5
+- pkg:cargo/bsv-wallet-infra-cloudflare@0.8.6
+- pkg:cargo/bsv-wallet-infra-cloudflare@0.8.7
+- pkg:cargo/bsv-wallet-infra-cloudflare@0.8.8
+- pkg:cargo/bsv-wallet-infra-cloudflare@0.8.9
