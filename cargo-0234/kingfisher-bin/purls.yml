@@ -14,5 +14,6 @@
 - pkg:cargo/kingfisher-bin@2.23.0
 - pkg:cargo/kingfisher-bin@2.24.0
 - pkg:cargo/kingfisher-bin@2.25.0
+- pkg:cargo/kingfisher-bin@2.26.0
 - pkg:cargo/kingfisher-bin@2.8.0
 - pkg:cargo/kingfisher-bin@2.9.1
